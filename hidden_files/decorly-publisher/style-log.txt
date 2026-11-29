@@ -143,3 +143,7 @@ greenery-decor: B Guide (2026-11-27 calathea-care-small-apartments); also C Roun
 small-spaces: B Guide (2026-11-28 organize-small-apartment-closet-budget-guide); also C Roundup storage-ottomans-small-apartments-under-25 same day
 rental-friendly: A Listicle (2026-11-28 renter-friendly-ways-make-rental-feel-like-home); also B Guide soundproof-rental-apartment-budget-guide same day
 greenery-decor: A Listicle (2026-11-28 pet-safe-plants-small-apartments)
+# 2026-11-29 run (1/2/2 split):
+small-spaces: B Guide (2026-11-29 style-antique-bar-cart-small-apartment-guide)
+rental-friendly: A Listicle (2026-11-29 renter-friendly-new-years-resolutions-home-ideas); also C Roundup renter-friendly-christmas-stockings-under-25 same day
+greenery-decor: B Guide (2026-11-29 propagate-pothos-winter-guide); also C Roundup small-humidifiers-houseplants-under-25 same day
