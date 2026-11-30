@@ -38,7 +38,7 @@ Find it on Amazon: [round tufted storage ottoman cream](https://www.amazon.com/s
 
 The folding ottoman is the one for renters who move often or host rarely: it collapses flat to a couple of inches thick, slides under a bed or behind a wardrobe, and pops open in seconds when you need an extra seat. It is also the cheapest type on this list, often under $15, which makes it the easiest to justify buying two of.
 
-Why it works: it gives you extra seating on demand without permanently taking up floor space, which is exactly what a small flat needs. Where it fits: stashed under the bed for guests, or unfolded as a footrest during a film night and folded away after. The trade-off is sturdiness: folding ottomans are light by design, so they are better as footrests and occasional seats than as everyday furniture for heavier sitters.
+Why it works: it gives you extra seating on demand without permanently taking up floor space, which is exactly what a small flat needs. Where it fits: stashed [under the bed](/under-bed-storage-small-apartments-under-25/) for guests, or unfolded as a footrest during a film night and folded away after. The trade-off is sturdiness: folding ottomans are light by design, so they are better as footrests and occasional seats than as everyday furniture for heavier sitters.
 
 Find it on Amazon: [folding collapsible ottoman footrest storage](https://www.amazon.com/s?k=folding+collapsible+ottoman+footrest+storage&tag={{AMAZON_TAG}})
 
@@ -68,7 +68,7 @@ Find it on Amazon: [faux leather storage ottoman cube](https://www.amazon.com/s?
 
 A velvet pouf is the softest, most decorative pick on this list — a low, round, squishy seat that reads as pure comfort. The storage versions have a zip-off top or a lift-off lid hiding a small compartment, enough for a throw blanket or a couple of books. Sage, blush and mustard are the colours that work hardest in a small space, adding a pop of colour without shouting.
 
-Why it works: it adds colour and texture to a neutral room for very little money, and it is genuinely comfortable to sit on. Where it fits: as an accent seat in a reading corner, or pulled up to the coffee table when you need a fourth seat. The trade-off is that velvet shows marks and needs a quick brush now and then, and the storage space is the smallest on this list — think one blanket, not a whole linen cupboard.
+Why it works: it adds colour and texture to a neutral room for very little money, and it is genuinely comfortable to sit on. Where it fits: as an accent seat in a [reading corner](/cozy-reading-nook-small-apartment-guide/), or pulled up to the coffee table when you need a fourth seat. The trade-off is that velvet shows marks and needs a quick brush now and then, and the storage space is the smallest on this list — think one blanket, not a whole linen cupboard.
 
 Find it on Amazon: [velvet pouf ottoman with storage sage green](https://www.amazon.com/s?k=velvet+pouf+ottoman+storage&tag={{AMAZON_TAG}})
 
@@ -126,4 +126,4 @@ Faux leather is the easiest to clean after muddy paws, and tightly woven fabric 
 
 ### How do I keep a storage ottoman from looking cheap?
 
-Match it to your room on purpose: pick a colour already in your rug or cushions, add a folded throw draped over one corner, and put a tray or a small stack of books on top. An ottoman that looks styled reads as a design choice; an ottoman sitting bare in the middle of the floor reads as a storage box.
+Match it to your room on purpose: pick a colour already in your rug or cushions, add [a folded throw](/cozy-throw-blankets-renters-under-25/) draped over one corner, and put a tray or a small stack of books on top. An ottoman that looks styled reads as a design choice; an ottoman sitting bare in the middle of the floor reads as a storage box.

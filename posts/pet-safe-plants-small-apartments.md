@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🐾
 ---
 
-The hardest part of keeping plants in a flat shared with a cat or a dog is not the light or the watering — it is the worry. So many of the most popular houseplants are toxic if chewed: lilies, pothos, snake plants, peace lilies, and monstera all carry some risk, and in a small apartment your pet is never more than a few steps from every plant you own. A curious cat that nibbles a leaf while you are at work can turn into a vet visit by the evening.
+The hardest part of keeping plants in a flat shared with a cat or a dog is not the light or the watering — it is the worry. So many of the most popular houseplants are toxic if chewed: lilies, [pothos](/pothos-care-ideas-small-apartments/), [snake plants](/snake-plant-care-ideas-small-apartments-winter/), peace lilies, and monstera all carry some risk, and in a small apartment your pet is never more than a few steps from every plant you own. A curious cat that nibbles a leaf while you are at work can turn into a vet visit by the evening.
 
 The good news is that plenty of beautiful, easy plants are genuinely non-toxic to cats and dogs, and this list has ten of the best of them — all verified against the ASPCA's list of non-toxic plants, all suited to small spaces, and all forgiving enough for a busy renter. A note of honesty: "non-toxic" does not mean "good to eat" — a cat that eats a whole plant will still get an upset stomach, and any plant chewed to pieces will look terrible. But with these ten, a curious nibble is a mess, not a medical emergency, and that is the difference that matters.
 
@@ -16,7 +16,7 @@ The good news is that plenty of beautiful, easy plants are genuinely non-toxic t
 
 ![A spider plant with cascading baby plantlets in a hanging planter in a small apartment, soft natural light](/assets/pet-safe-plants-small-apartments/idea-01.jpg)
 
-The spider plant is the classic pet-safe houseplant for a reason: it is completely non-toxic to cats and dogs, it is almost impossible to kill, and it produces baby plantlets that dangle like a green waterfall. Cats are famously attracted to it — some vets think the leaves contain a mild hallucinogenic compound cats enjoy — so expect yours to get nibbled, and the good news is that nibbling is harmless to the cat and the plant bounces back fast.
+The [spider plant](/spider-plant-care-small-apartments/) is the classic pet-safe houseplant for a reason: it is completely non-toxic to cats and dogs, it is almost impossible to kill, and it produces baby plantlets that dangle like a green waterfall. Cats are famously attracted to it — some vets think the leaves contain a mild hallucinogenic compound cats enjoy — so expect yours to get nibbled, and the good news is that nibbling is harmless to the cat and the plant bounces back fast.
 
 Give it bright indirect light and water when the top soil dries out, usually weekly. Brown leaf tips are its one common complaint, caused by fluoride in tap water — let your tap water sit uncovered overnight before watering and the new leaves come in clean. Hang it where the plantlets can dangle, and within a year one plant becomes a whole collection, because every baby is a free new plant.
 
@@ -36,7 +36,7 @@ Find it on Amazon: [Boston fern plant in pot indoor](https://www.amazon.com/s?k=
 
 ![A calathea with patterned leaves in a terracotta pot on a side table in a small apartment, soft natural light](/assets/pet-safe-plants-small-apartments/idea-03.jpg)
 
-Calathea is the plant for renters who want something that looks like a design object: bold patterned leaves in greens, purples and pinks, each one different, with the charming habit of folding its leaves up at night and opening them again in the morning. It is completely non-toxic to cats and dogs, and it is one of the best low-light plants there is — it genuinely prefers a shady spot to a sunny one.
+[Calathea](/calathea-care-small-apartments/) is the plant for renters who want something that looks like a design object: bold patterned leaves in greens, purples and pinks, each one different, with the charming habit of folding its leaves up at night and opening them again in the morning. It is completely non-toxic to cats and dogs, and it is one of the best low-light plants there is — it genuinely prefers a shady spot to a sunny one.
 
 The trade-off is that calathea is fussier than the other plants here: it wants consistent moisture, high humidity, and filtered or rain water rather than hard tap water, which can brown the leaf edges. A pebble tray under the pot and a weekly wipe of the leaves keep it happy, and the reward is a plant that looks like it cost three times what it did. If your flat is dry and you forget to water, start with a spider plant instead — calathea is a second plant, not a first.
 
@@ -46,7 +46,7 @@ Find it on Amazon: [calathea plant patterned leaves indoor](https://www.amazon.c
 
 ![A tall areca palm in a woven basket planter in the corner of a small apartment living room, soft natural light](/assets/pet-safe-plants-small-apartments/idea-04.jpg)
 
-The areca palm is the pet-safe way to get the tall, tropical, "holiday" look in a flat: feathery fronds on slender stems that can reach a metre or more indoors, turning an empty corner into a green focal point. It is non-toxic to cats and dogs, it is one of the few palms that tolerates indoor life well, and it is also one of the best-studied air-cleaning houseplants.
+The areca palm is the pet-safe way to get the tall, tropical, "holiday" look in a flat: feathery fronds on slender stems that can reach a metre or more indoors, turning an empty corner into a green focal point. It is non-toxic to cats and dogs, it is one of the few palms that tolerates indoor life well, and it is also one of the best-studied [air-cleaning houseplants](/air-purifying-plants-small-apartments/).
 
 Give it bright indirect light — within a metre or two of a window — and water when the top few centimetres of soil dry out. It likes a little more water than the average houseplant, and it appreciates a misting now and then. The one thing it dislikes is being moved: find its spot and leave it there, because areca palms sulk for weeks after a relocation. In a small flat, one areca palm in a corner does the work of five small plants.
 

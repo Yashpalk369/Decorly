@@ -76,7 +76,7 @@ Find it on Amazon: [slim velvet hangers non-slip pack of 50](https://www.amazon.
 
 ![Labelled fabric storage bins and baskets on a closet shelf holding accessories and folded clothes, soft natural light](/assets/organize-small-apartment-closet-budget-guide/idea-06.jpg)
 
-Everything that does not hang needs a home with a label on it, or it will end up in a pile on the closet floor. Fabric bins and small baskets are the answer: scarves and belts in one, hats and gloves in another, gym kit in a third, out-of-season clothes in the big one on the top shelf. The label is not optional — an unlabelled bin is just a box you have to open to check, and you will stop opening it.
+Everything that does not hang needs a home with a label on it, or it will end up in a pile on the closet floor. Fabric bins and [small baskets](/woven-storage-baskets-small-rentals-under-25/) are the answer: scarves and belts in one, hats and gloves in another, gym kit in a third, out-of-season clothes in the big one on the top shelf. The label is not optional — an unlabelled bin is just a box you have to open to check, and you will stop opening it.
 
 Use fabric bins rather than hard plastic where you can: they are lighter, they squash a little to fit awkward gaps, they look softer in a small space, and they fold flat when you move. Clear bins have their place too, for the things you want to see at a glance. Whatever you choose, keep the sizes consistent — two or three sizes, repeated — because a shelf of matching bins looks intentional and a shelf of random boxes looks like storage overflow.
 

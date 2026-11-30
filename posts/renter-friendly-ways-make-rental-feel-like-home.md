@@ -28,7 +28,7 @@ Find it on Amazon: [warm white floor lamp for living room](https://www.amazon.co
 
 Rental floors are usually the cheapest option the landlord could find: cold laminate, thin carpet, or tiles that echo. A rug changes the whole feeling of a room in the time it takes to unroll it — it warms the floor, deadens the echo, defines the seating area, and adds the first layer of colour and pattern. It is also the largest single piece of "your taste" you can put in a room without touching a wall.
 
-Go bigger than you think: a rug that sits under the front legs of the sofa and the chairs, rather than floating in the middle, makes the seating area feel intentional and the room feel larger. Layer a smaller patterned rug over a larger plain one if you want the look without the price of a big statement rug. And in a bedroom, a rug beside the bed means your feet never touch cold floor first thing in the morning — a small luxury that changes how a rental feels every day.
+Go bigger than you think: a rug that sits under the front legs of the sofa and the chairs, rather than floating in the middle, makes the seating area feel intentional and the room feel larger. [Layer a smaller patterned rug over a larger plain one](/layer-rugs-small-apartment-winter-guide/) if you want the look without the price of a big statement rug. And in a bedroom, a rug beside the bed means your feet never touch cold floor first thing in the morning — a small luxury that changes how a rental feels every day.
 
 Find it on Amazon: [large area rug for living room washable](https://www.amazon.com/s?k=large+area+rug+living+room+washable&tag={{AMAZON_TAG}})
 
@@ -38,7 +38,7 @@ Find it on Amazon: [large area rug for living room washable](https://www.amazon.
 
 Blank walls are the biggest reason a rental feels temporary, and they are also the easiest thing to fix. Removable adhesive strips hold framed prints, canvases and even light mirrors without a single hole, and they come off cleanly when you move — provided you follow the instructions and use the right weight rating for each frame.
 
-Do not stop at one picture. A gallery wall of six or eight prints, mixed sizes, hung in a loose grid above the sofa, has ten times the impact of a single frame, and it is the single most personal thing you can put in a room: your photos, your prints, your taste. Start with what you already own — prints from old calendars, postcards, photos in cheap frames — and add to it over time. The wall that shows what you love is the wall that makes a rental yours.
+Do not stop at one picture. A [gallery wall](/winter-gallery-wall-small-apartment-guide/) of six or eight prints, mixed sizes, hung in a loose grid above the sofa, has ten times the impact of a single frame, and it is the single most personal thing you can put in a room: your photos, your prints, your taste. Start with what you already own — prints from old calendars, postcards, photos in cheap frames — and add to it over time. The wall that shows what you love is the wall that makes a rental yours.
 
 Find it on Amazon: [picture hanging strips removable no damage](https://www.amazon.com/s?k=picture+hanging+strips+removable&tag={{AMAZON_TAG}})
 
@@ -56,7 +56,7 @@ Find it on Amazon: [tension rod for curtains no drilling](https://www.amazon.com
 
 ![Several potted houseplants on a windowsill and shelf in a rental apartment, soft natural light](/assets/renter-friendly-ways-make-rental-feel-like-home/idea-05.jpg)
 
-A plant is the cheapest living thing you can put in a rental, and it does something no object can: it makes a room feel alive and cared for. A trailing pothos on a shelf, a snake plant in the corner, a small herb pot on the windowsill — each one adds green, softens a hard corner, and gives you something to tend, which is itself a way of putting down roots in a place that is not technically yours.
+A plant is the cheapest living thing you can put in a rental, and it does something no object can: it makes a room feel alive and cared for. A trailing [pothos](/pothos-care-ideas-small-apartments/) on a shelf, a [snake plant](/snake-plant-care-ideas-small-apartments-winter/) in the corner, a small herb pot on the windowsill — each one adds green, softens a hard corner, and gives you something to tend, which is itself a way of putting down roots in a place that is not technically yours.
 
 If you are worried about killing them, start with the unkillable three: pothos, snake plant, and ZZ plant, all of which survive low light and forgotten watering. Put them where you will see them daily — the kitchen windowsill, beside the sofa, on the desk — because a plant you see is a plant you remember to water. And if real plants genuinely will not survive your schedule, good faux plants in real pots still add the green and the softness, and nobody checks.
 
@@ -68,7 +68,7 @@ Find it on Amazon: [pothos plant in pot low light indoor](https://www.amazon.com
 
 Cabinet knobs, drawer pulls, and even a shower head are the things your hands touch dozens of times a day, and in a rental they are usually the cheapest, most worn-out version available. Swapping them is a five-minute job with a screwdriver, it is fully reversible — keep the originals in a labelled bag and put them back when you leave — and it changes how the kitchen and bathroom feel out of all proportion to the cost.
 
-Pick one finish and use it everywhere: matte black, brushed brass, or warm wood all work, and consistency is what makes it look intentional rather than random. A matching set of knobs across the kitchen, plus a new shower head that actually gives decent pressure, costs less than a takeaway for two and is the upgrade renters most often say they wish they had done on day one.
+Pick one finish and use it everywhere: matte black, brushed brass, or warm wood all work, and consistency is what makes it look intentional rather than random. A matching set of knobs across the kitchen, plus a new [shower head](/renter-friendly-bathroom-upgrades/) that actually gives decent pressure, costs less than a takeaway for two and is the upgrade renters most often say they wish they had done on day one.
 
 Find it on Amazon: [matte black cabinet knobs pack](https://www.amazon.com/s?k=matte+black+cabinet+knobs+pack&tag={{AMAZON_TAG}})
 

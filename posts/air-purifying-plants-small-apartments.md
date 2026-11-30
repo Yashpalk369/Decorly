@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🌬️
 ---
 
-There is a famous NASA study from 1989 that everyone quotes when they call a plant "air-purifying," and it deserves an honest reading before you buy anything. In that study, plants in sealed chambers did remove volatile organic compounds — the chemicals that drift off paint, furniture, cleaning products and new carpets — from the air. What gets left out of the retelling is that the chambers were tiny and airtight, the plants were lit for 24 hours a day, and the effect needed far more plants per square metre than any flat could hold. One snake plant on your windowsill is not going to replace opening a window, and no honest plant guide should tell you it will.
+There is a famous NASA study from 1989 that everyone quotes when they call a plant "air-purifying," and it deserves an honest reading before you buy anything. In that study, plants in sealed chambers did remove volatile organic compounds — the chemicals that drift off paint, furniture, cleaning products and new carpets — from the air. What gets left out of the retelling is that the chambers were tiny and airtight, the plants were lit for 24 hours a day, and the effect needed far more plants per square metre than any flat could hold. One [snake plant](/snake-plant-care-ideas-small-apartments-winter/) on your windowsill is not going to replace opening a window, and no honest plant guide should tell you it will.
 
 That said, the plants in this roundup do genuinely help, in modest but real ways. Their leaves absorb small amounts of common indoor pollutants like formaldehyde and benzene, their roots and soil microbes break down some of those compounds, and — the benefit you will actually notice — they raise the humidity of a dry, centrally heated flat by a few per cent, which makes the air feel softer on your skin and sinuses in winter. Think of them as a complement to fresh air and ventilation, not a substitute for it: open the windows, keep the flat ventilated, and let the plants do their quiet, slow work on top of that.
 
@@ -18,7 +18,7 @@ What makes these nine special for small apartments is that they were chosen on t
 
 ![Snake plant in a terracotta pot beside a bed in a small apartment bedroom, soft morning light](/assets/air-purifying-plants-small-apartments/idea-01.jpg)
 
-The snake plant is the obvious first pick, and for good reason: it is one of the toughest houseplants in existence and one of the most studied for air cleaning. Its tall, upright, sword-shaped leaves take up almost no floor space, which is exactly what a small apartment needs, and it was one of the strongest performers in the NASA study at removing formaldehyde and benzene from sealed air. It also does something almost no other houseplant does — it releases oxygen at night, taking in carbon dioxide while you sleep, which makes it the classic bedroom plant.
+The snake plant is the obvious first pick, and for good reason: it is one of the toughest houseplants in existence and one of the most studied for air cleaning. Its tall, upright, sword-shaped leaves take up almost no floor space, which is exactly what a small apartment needs, and it was one of the strongest performers in the NASA study at removing formaldehyde and benzene from sealed air. It also does something almost no other houseplant does — it releases oxygen at night, taking in carbon dioxide while you sleep, which makes it the classic [bedroom plant](/bedroom-plant-styling-ideas/).
 
 Care is about as simple as houseplants get. A snake plant wants bright indirect light but will survive happily in a dim corner, and it actually prefers to be left alone: water it only when the soil has dried out completely, which is usually every two to three weeks, and less in winter. The one thing it cannot forgive is wet feet, so always let the pot drain fully and never let it sit in standing water. It grows slowly, needs repotting only every couple of years, and a small plant in a 6-inch pot will happily fill a bedside table or a narrow shelf for years.
 
@@ -54,7 +54,7 @@ Find it on Amazon: [peace lily plant in ceramic pot for indoor air](https://www.
 
 ![Spider plant with baby plantlets cascading from a hanging planter in a small apartment living room](/assets/air-purifying-plants-small-apartments/idea-04.jpg)
 
-The spider plant was one of the stars of the original NASA study, and decades of testing since have confirmed it: few houseplants remove formaldehyde and xylene from the air as reliably, and none does it while being quite so easy to keep alive. Its arching striped leaves and dangling baby plantlets look like a green waterfall, and a single plant becomes a whole collection within a year, because every baby is a free new plant. It is also completely pet-safe, which matters in a small flat shared with a cat or a dog.
+The [spider plant](/spider-plant-care-small-apartments/) was one of the stars of the original NASA study, and decades of testing since have confirmed it: few houseplants remove formaldehyde and xylene from the air as reliably, and none does it while being quite so easy to keep alive. Its arching striped leaves and dangling baby plantlets look like a green waterfall, and a single plant becomes a whole collection within a year, because every baby is a free new plant. It is also completely [pet-safe](/pet-safe-plants-small-apartments/), which matters in a small flat shared with a cat or a dog.
 
 Give it bright indirect light — within a metre or two of a window is ideal — and water when the top soil dries out, usually every week or so in summer and less in winter. The most common complaint is brown leaf tips, caused by fluoride or salts in tap water; let your tap water sit uncovered overnight before watering, or use filtered water, and the new leaves come in clean. It likes a slightly snug pot and produces the most babies when it is a little root-bound, so do not rush to repot it.
 
@@ -140,7 +140,7 @@ The snake plant is the classic bedroom pick because it releases oxygen at night 
 
 ### Are air-purifying plants safe for cats and dogs?
 
-It depends on the plant. Spider plants, Boston ferns and rubber plants are safe for pets, though the rubber plant's sap can irritate skin if a leaf is broken. Pothos, peace lilies, snake plants, ZZ plants, English ivy and dracaena are all toxic if eaten, so keep them on high shelves or in hanging planters where pets cannot reach them. If your cat chews plants, choose the pet-safe ones first and keep the toxic varieties out of reach.
+It depends on the plant. Spider plants, Boston ferns and rubber plants are safe for pets, though the rubber plant's sap can irritate skin if a leaf is broken. Pothos, peace lilies, snake plants, ZZ plants, English ivy and dracaena are all toxic if eaten, so keep them on high shelves or in [hanging planters](/hanging-planters-small-apartments-under-25/) where pets cannot reach them. If your cat chews plants, choose the pet-safe ones first and keep the toxic varieties out of reach.
 
 ### Can air-purifying plants survive in low light?
 

@@ -96,7 +96,7 @@ Find it on Amazon: [can organizer dispenser rack pantry](https://www.amazon.com/
 
 ![A small woven basket holding the weekly grocery shop items on a pantry shelf in a small apartment kitchen](/assets/small-apartment-pantry-organization-ideas/idea-09.jpg)
 
-Every pantry has a category that never quite fits: the new things from this week's shop that have not been decanted yet, the half-used bag you are working through, the item you bought on offer that has no zone yet. Without a home, these drift across shelves and start the mess all over again. Give them one: a single small basket, labelled "new" or "use first", that holds everything not yet filed away.
+Every pantry has a category that never quite fits: the new things from this week's shop that have not been decanted yet, the half-used bag you are working through, the item you bought on offer that has no zone yet. Without a home, these drift across shelves and start the mess all over again. Give them one: a single [small basket](/woven-storage-baskets-small-rentals-under-25/), labelled "new" or "use first", that holds everything not yet filed away.
 
 The basket is also your waste-reduction tool. When you plan meals, you look in the basket first, because everything in it is the food that needs using soonest. It turns "what should I cook?" into "what is in the basket?" — and it keeps the rest of the pantry pristine, because nothing unfiled ever touches a shelf. Empty it once a week when you put the new shop away, and the system resets itself.
 

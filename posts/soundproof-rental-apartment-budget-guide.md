@@ -18,7 +18,7 @@ Here is the honest part first: you cannot make a rental apartment truly soundpro
 
 Sound behaves like water: it finds the gaps. The biggest gap in almost every rental is the one under the front door and around the door frame, and it is also the cheapest to fix. Hold a torch on one side of the door at night and look from the other — if you can see light, sound is getting through that gap too.
 
-A self-adhesive door seal strip around the frame and a draft excluder or door sweep at the bottom can cut hallway noise dramatically, and both are removable: the strips peel off, and the sweep hangs on the door or slides under it. Do the bedroom door too if noise from the rest of the flat bothers you. This step costs a few dollars, takes ten minutes, and is the highest-impact soundproofing you can do in a rental — skip it and everything else you add will underperform, because the sound is still pouring in through the gaps.
+A self-adhesive door seal strip around the frame and a [draft excluder](/winter-proof-drafty-rental-guide/) or door sweep at the bottom can cut hallway noise dramatically, and both are removable: the strips peel off, and the sweep hangs on the door or slides under it. Do the bedroom door too if noise from the rest of the flat bothers you. This step costs a few dollars, takes ten minutes, and is the highest-impact soundproofing you can do in a rental — skip it and everything else you add will underperform, because the sound is still pouring in through the gaps.
 
 Find it on Amazon: [self adhesive door seal strip soundproof](https://www.amazon.com/s?k=self+adhesive+door+seal+strip+soundproof&tag={{AMAZON_TAG}})
 
@@ -26,7 +26,7 @@ Find it on Amazon: [self adhesive door seal strip soundproof](https://www.amazon
 
 ![Heavy blackout curtains hung over a window in a rental apartment living room, soft natural light](/assets/soundproof-rental-apartment-budget-guide/idea-02.jpg)
 
-Windows are the second-biggest leak: single glazing and thin frames let street noise straight in. Heavy curtains are the renter's answer, because they add mass and absorption right where the noise enters, and they need no drilling — a tension rod inside the frame or a removable adhesive-hook rod above it will hold them.
+Windows are the second-biggest leak: single glazing and thin frames let street noise straight in. [Heavy curtains](/renter-friendly-winter-curtain-ideas-keep-heat-in/) are the renter's answer, because they add mass and absorption right where the noise enters, and they need no drilling — a tension rod inside the frame or a removable adhesive-hook rod above it will hold them.
 
 Choose the heaviest curtains you can find — blackout curtains are ideal, because the dense, multi-layer fabric that blocks light also absorbs sound far better than a sheer or a light cotton. Hang them floor to ceiling and wider than the window, so they cover the frame edges where sound leaks around the glass. The same trick works on a thin shared wall: a heavy curtain hung on the wall, like a tapestry, adds a layer of absorption between you and the neighbour's television. It looks like decor, which is the point — nobody needs to know it is soundproofing.
 
@@ -46,7 +46,7 @@ Find it on Amazon: [thick rug pad underlay sound absorbing](https://www.amazon.c
 
 ![A rental living room with cushions, throws and upholstered furniture softening the space, soft natural light](/assets/soundproof-rental-apartment-budget-guide/idea-04.jpg)
 
-Empty rooms echo because sound has nothing to land on — it bounces from wall to wall until it fades. Every soft surface you add absorbs a little of it: cushions on the sofa, a throw over the armchair, an upholstered headboard, a fabric storage ottoman, even a pile of books on a shelf. It is not dramatic on its own, but combined with rugs and curtains it is what takes a flat from echoey to calm.
+Empty rooms echo because sound has nothing to land on — it bounces from wall to wall until it fades. Every soft surface you add absorbs a little of it: cushions on the sofa, a throw over the armchair, an upholstered headboard, a [fabric storage ottoman](/storage-ottomans-small-apartments-under-25/), even a pile of books on a shelf. It is not dramatic on its own, but combined with rugs and curtains it is what takes a flat from echoey to calm.
 
 The most effective pieces are the big, soft ones: a fabric sofa absorbs far more than a leather one, a padded headboard quiets a bedroom noticeably, and a bookshelf full of books against a shared wall is one of the best sound absorbers a renter can own — the books add mass and the uneven spines break up sound waves. If you have a bare wall facing the noisy neighbour, a full bookcase against it is soundproofing disguised as furniture.
 

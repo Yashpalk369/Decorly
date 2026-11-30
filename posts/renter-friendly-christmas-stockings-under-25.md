@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🧦
 ---
 
-A mantel is lovely, but most rentals do not have one — and even if yours does, drilling into it or hammering nails into the wall above it is a fast way to lose part of your deposit. The good news is that a Christmas stocking does not need a mantel at all. It needs a hook, a rail, a shelf edge or a door, and there are plenty of damage-free ways to give it one. Command hooks hold a surprising amount of weight on painted walls and peel off cleanly in January. A weighted stocking holder sits on a shelf or sideboard and needs no fixing at all. A stair rail, a curtain rod, a bedpost or even the back of a door will hold a stocking beautifully if you hang it with a ribbon loop instead of a nail.
+A mantel is lovely, but most rentals do not have one — and even if yours does, drilling into it or hammering nails into the wall above it is a fast way to lose part of your deposit. The good news is that a Christmas stocking does not need a mantel at all. It needs a hook, a rail, a shelf edge or a door, and there are plenty of damage-free ways to give it one. [Command hooks](/command-hook-christmas-decor-renters-under-20/) hold a surprising amount of weight on painted walls and peel off cleanly in January. A [weighted stocking holder](/christmas-stocking-holders-no-mantel/) sits on a shelf or sideboard and needs no fixing at all. A stair rail, a curtain rod, a bedpost or even the back of a door will hold a stocking beautifully if you hang it with a ribbon loop instead of a nail.
 
 This roundup gathers nine renter-friendly Christmas stockings, every one of them under $25, that hang anywhere and look far more expensive than they are. Each pick earns its place for a different job, from the classic knit that suits a traditional scheme to the mini stocking that fits a windowsill when wall space is tight. Here are the nine worth your money.
 
@@ -26,7 +26,7 @@ Find it on Amazon: [classic chunky knit Christmas stocking](https://www.amazon.c
 
 ![Deep burgundy velvet Christmas stocking with gold trim hanging on a small apartment wall with warm fairy lights](/assets/renter-friendly-christmas-stockings-under-25/idea-02.jpg)
 
-Velvet is the fabric that makes a small room feel expensive, and a velvet stocking does more work than any other single decoration in December. The plush pile catches the light from the fairy lights, the deep burgundy or forest green reads as properly festive without a single bauble, and the soft weight of the fabric means the stocking hangs straight and full rather than flopping sideways. Look for a velvet stocking with a contrasting cuff — cream faux fur or gold trim — because the contrast is what stops a dark stocking from disappearing against a dark wall in the evening.
+Velvet is the fabric that makes a small room feel expensive, and a velvet stocking does more work than any other single decoration in December. The plush pile catches the light from the [fairy lights](/hang-christmas-lights-rental-guide/), the deep burgundy or forest green reads as properly festive without a single bauble, and the soft weight of the fabric means the stocking hangs straight and full rather than flopping sideways. Look for a velvet stocking with a contrasting cuff — cream faux fur or gold trim — because the contrast is what stops a dark stocking from disappearing against a dark wall in the evening.
 
 Where it fits best is on the wall itself, hung from a Command hook beside the television or the sofa, where the fairy lights can catch it. Choose a stocking with a lined interior if you plan to fill it with heavier gifts, since an unlined velvet stocking can stretch under weight. Expect to pay around $15 to $24 for a good velvet stocking, and treat it gently in the wash — a cold hand wash keeps the pile soft for years.
 
@@ -36,7 +36,7 @@ Find it on Amazon: [velvet Christmas stocking burgundy gold trim](https://www.am
 
 ![Red and cream plaid Christmas stocking hanging from a curtain rod in a small cozy rental living room](/assets/renter-friendly-christmas-stockings-under-25/idea-03.jpg)
 
-Plaid is the pattern that says Christmas before anything else in the room does, and a plaid stocking is the fastest way to bring that feeling into a rental that has no fireplace, no mantel and no room for a tree. The red and cream check works with wooden furniture, neutral sofas and even a sage-green accent wall, . Look for a plaid with a faux-fur cuff and a sturdy loop — the cuff softens the bold pattern and the loop is what carries the weight on a hook.
+Plaid is the pattern that says Christmas before anything else in the room does, and a plaid stocking is the fastest way to bring that feeling into a rental that has no fireplace, no mantel and [no room for a tree](/renter-friendly-christmas-tree-alternatives-under-25/). The red and cream check works with wooden furniture, neutral sofas and even a sage-green accent wall, . Look for a plaid with a faux-fur cuff and a sturdy loop — the cuff softens the bold pattern and the loop is what carries the weight on a hook.
 
 Where it fits best is on a curtain rod or a picture rail, hung by its loop so it sways gently instead of sitting flat against the wall. In a small living room, a row of plaid stockings along the curtain rod frames the window and turns it into the focal point of the room. Expect to pay around $10 to $18 for a plaid stocking, making it one of the cheapest ways to make a rental feel properly festive.
 
@@ -126,4 +126,4 @@ Yes, if you choose the right ones. A stocking under $25 can be well made from kn
 
 ### How do I store Christmas stockings after the holidays?
 
-Fold each stocking flat, tuck a sheet of tissue paper inside to hold its shape, and store it in a labelled bag or box with the rest of the Christmas decorations. Keep sequin stockings in their own soft bag so the sequins do not catch on other fabrics, and store velvet and linen stockings away from damp.
+Fold each stocking flat, tuck a sheet of tissue paper inside to hold its shape, and store it in a labelled bag or box with [the rest of the Christmas decorations](/store-christmas-decor-small-rental-ideas/). Keep sequin stockings in their own soft bag so the sequins do not catch on other fabrics, and store velvet and linen stockings away from damp.

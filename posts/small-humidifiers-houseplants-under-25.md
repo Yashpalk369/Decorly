@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 💧
 ---
 
-Winter is the season tropical houseplants hate most. The moment the heating comes on, indoor humidity can drop to 20 or 25 percent, while most tropical plants — monstera, calathea, ferns, peace lilies — evolved in air at 50 to 60 percent humidity or higher. The result: brown, crispy leaf edges and curling new growth. The fix does not have to be a big, expensive machine. A small humidifier, parked right beside your plants, raises the humidity exactly where it matters, in the little pocket of air around the leaves.
+Winter is the season tropical houseplants hate most. The moment the heating comes on, indoor humidity can drop to 20 or 25 percent, while most tropical plants — [monstera](/monstera-care-essentials-small-apartments-under-25/), [calathea](/calathea-care-small-apartments/), ferns, peace lilies — evolved in air at 50 to 60 percent humidity or higher. The result: brown, crispy leaf edges and curling new growth. The fix does not have to be a big, expensive machine. A small humidifier, parked right beside your plants, raises the humidity exactly where it matters, in the little pocket of air around the leaves.
 
 The nine humidifiers in this roundup are all under $25, small enough for a shelf or a windowsill, and quiet enough for a bedroom. Most are USB-powered, plugging into a laptop, a phone charger, or a power bank — no permanent installation, no drilling, no landlord permission. They are safe around plants and pets too: cool mist only, no hot steam, and most switch themselves off when the water runs out. Pick one per plant group, not one per plant, and your tropicals will make it through winter looking like they never noticed the heating was on.
 
@@ -28,7 +28,7 @@ Find it on Amazon: [USB mini cool-mist humidifier for houseplants](https://www.a
 
 Why it works: a 300 ml tank is the sweet spot for a desktop plant setup. It runs for six to eight hours on a single fill, which covers a full workday or a whole night, and it is still small enough to sit beside a monstera without crowding it off the desk. The cool mist is fine and even, so it settles on the leaves as a light dew rather than soaking the soil. Many models at this size offer two mist modes — a steady stream and an intermittent puff — so you can match the output to how dry the room feels.
 
-Where it fits: on a home-office desk with one or two medium plants, on a plant stand next to a reading chair, or on a sideboard where a group of small pots lives. It pairs well with a pebble tray underneath for extra ambient moisture, and because it looks like a small piece of decor rather than an appliance, it blends into a living room without drawing attention.
+Where it fits: on a home-office desk with one or two medium plants, on a plant stand next to a reading chair, or on a sideboard where a group of small pots lives. It pairs well with a [pebble tray](/humidify-houseplants-without-humidifier/) underneath for extra ambient moisture, and because it looks like a small piece of decor rather than an appliance, it blends into a living room without drawing attention.
 
 Find it on Amazon: [300ml desktop cool-mist humidifier for indoor plants](https://www.amazon.com/s?k=small+cool+mist+humidifier+300ml+plants&tag={{AMAZON_TAG}})
 
@@ -48,7 +48,7 @@ Find it on Amazon: [ultrasonic whisper-quiet humidifier for houseplants](https:/
 
 Why it works: a 500 ml tank runs for ten to twelve hours, which means one fill in the morning carries your plants through the entire day, including the driest afternoon hours when the heating has been running for hours. That long run time is the real advantage: a humidifier you forget to refill is a humidifier that is not helping, and a bigger tank forgives a busy schedule. Most 500 ml models are still compact — about the height of a water bottle — and they usually include a low-water indicator light so you can see at a glance when it needs a top-up.
 
-Where it fits: on a plant shelf serving a whole cluster of pots, in the middle of a windowsill garden, or on the floor beside a large floor plant like a fiddle-leaf fig. One 500 ml unit can cover three or four small pots grouped together, which makes it the cheapest way to humidify a collection rather than a single plant.
+Where it fits: on a plant shelf serving a whole cluster of pots, in the middle of a [windowsill garden](/winter-windowsill-garden-guide/), or on the floor beside a large floor plant like a [fiddle-leaf fig](/keep-fiddle-leaf-fig-alive-winter-guide/). One 500 ml unit can cover three or four small pots grouped together, which makes it the cheapest way to humidify a collection rather than a single plant.
 
 Find it on Amazon: [500ml small humidifier for houseplants all day mist](https://www.amazon.com/s?k=500ml+small+humidifier+houseplants&tag={{AMAZON_TAG}})
 

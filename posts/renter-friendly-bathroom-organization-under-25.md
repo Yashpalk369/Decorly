@@ -16,7 +16,7 @@ The nine finds below are all under $25 and all renter-safe: no drilling, no scre
 
 ![An over-door towel rack with folded towels hanging on a bathroom door in a small rental apartment](/assets/renter-friendly-bathroom-organization-under-25/idea-01.jpg)
 
-The back of the bathroom door is the biggest unused surface in most rental bathrooms, and an over-door towel rack turns it into proper storage. The rack hooks over the top of the door with no fixing at all, and holds two or three towels, a robe, and a hand towel — the things that otherwise live on a hook screwed into a wall you do not own, or draped over the shower rail. It keeps towels off the floor, aired out, and out of the way.
+The back of the bathroom door is the biggest unused surface in most rental bathrooms, and an [over-door towel rack](/renter-friendly-bathroom-upgrades/) turns it into proper storage. The rack hooks over the top of the door with no fixing at all, and holds two or three towels, a robe, and a hand towel — the things that otherwise live on a hook screwed into a wall you do not own, or draped over the shower rail. It keeps towels off the floor, aired out, and out of the way.
 
 Why it works: it adds a full towel rail without a single hole, and it uses space that is otherwise completely dead. Where it fits: any standard interior door with enough clearance to close over the hooks. The trade-off is that it only works if the door closes cleanly — measure the gap above the door first, and keep the heaviest towels on the lower rungs so the rack does not swing.
 
@@ -114,7 +114,7 @@ On smooth, glossy tiles, yes — a good suction cup holds firmly for months. Cle
 
 ### What is the best way to store towels in a tiny bathroom?
 
-An over-door towel rack holds the daily towels, and an over-toilet unit or a rolling cart holds the spares. Roll towels instead of folding them — rolled towels take up less shelf space and look neater — and keep only two sets per person in the bathroom, with the rest in a bedroom cupboard.
+An over-door towel rack holds the daily towels, and an over-toilet unit or a rolling cart holds the spares. Roll towels instead of folding them — rolled towels take up less shelf space and look neater — and keep only two sets per person in the bathroom, with the rest in [a bedroom cupboard](/organize-small-apartment-closet-budget-guide/).
 
 ### How do I keep a small bathroom counter clear?
 

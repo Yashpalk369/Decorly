@@ -8,7 +8,7 @@ hero: hero-blush
 motif: 🎨
 ---
 
-Dopamine decor is the feel-good trend taking over small bedrooms — and it is exactly what it sounds like: color, pattern and playful pieces chosen purely because they make you smile when you walk in. No rules about matching, no beige minimalism, no waiting until you own a home. Just joyful color, layered in small, affordable doses, in the room where you start and end every day.
+[Dopamine decor](/dopamine-decor-living-room-ideas-small-apartments/) is the feel-good trend taking over small bedrooms — and it is exactly what it sounds like: color, pattern and playful pieces chosen purely because they make you smile when you walk in. No rules about matching, no beige minimalism, no waiting until you own a home. Just joyful color, layered in small, affordable doses, in the room where you start and end every day.
 
 Small bedrooms are actually the perfect place for dopamine decor. A big room can swallow color; a small one lets a single bright pillow, a rainbow print or a glowing neon sign do the work of a whole redesign. And because the style is built from small, movable pieces — textiles, prints, lights, little accents — it is made for renters. Nothing here needs a drill, a paintbrush or your landlord's permission. Everything moves with you when you move.
 
@@ -18,7 +18,7 @@ The secret is choosing color on purpose. Dopamine decor is not random clutter; i
 
 Color affects mood more than almost any other decor choice, and in a bedroom you feel it twice a day: the first thing you see in the morning and the last thing you see at night. A bright, cheerful bedroom makes waking up easier and winding down warmer. Studies of color and mood consistently find that warm, saturated colors lift energy, while a room full of grey and white can feel flat — especially in a small rental with plain walls and builder-grade lighting.
 
-Small bedrooms also forgive bold color in a way living rooms sometimes do not. You are the only audience. If a rainbow throw blanket makes you happy, it belongs on your bed. And because every piece below is small and cheap, you can experiment without commitment: swap a pillow cover, move a print, change the fairy lights and the whole mood of the room shifts in ten minutes.
+Small bedrooms also forgive bold color in a way living rooms sometimes do not. You are the only audience. If a rainbow [throw blanket](/cozy-throw-blankets-renters-under-25/) makes you happy, it belongs on your bed. And because every piece below is small and cheap, you can experiment without commitment: swap a pillow cover, move a print, change the fairy lights and the whole mood of the room shifts in ten minutes.
 
 ## How to pick your dopamine palette
 
@@ -96,7 +96,7 @@ Peel-and-stick wall decals ($9–16 a pack) are dopamine decor's secret weapon f
 ### 8. Colorful storage baskets (set of 2–3)
 ![Colorful woven storage baskets holding blankets and books in a small bedroom corner](/assets/dopamine-decor-small-bedroom-ideas/idea-08.jpg)
 
-Small bedrooms have a storage problem, and dopamine decor solves it in color: a set of bright woven or fabric storage baskets ($14–22 for two or three) corrals blankets, books, chargers and clutter while adding pops of pink, yellow or turquoise to a corner that would otherwise be dead space.
+Small bedrooms have a storage problem, and dopamine decor solves it in color: a set of bright woven or fabric [storage baskets](/woven-storage-baskets-small-rentals-under-25/) ($14–22 for two or three) corrals blankets, books, chargers and clutter while adding pops of pink, yellow or turquoise to a corner that would otherwise be dead space.
 
 **Why it works:** clutter kills a cheerful room faster than anything, and baskets hide it in plain sight. Colorful baskets do double duty — they organize and they decorate — which is exactly the kind of hard-working piece a small bedroom needs. A tidy room with bright baskets feels joyful; the same room with piles on the floor feels stressful.
 

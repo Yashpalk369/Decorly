@@ -36,7 +36,7 @@ Find it on Amazon: [rolling under bed storage box with wheels](https://www.amazo
 
 ![Vacuum sealed storage bags with winter clothes compressed flat under a bed in a small apartment](/assets/under-bed-storage-small-apartments-under-25/idea-03.jpg)
 
-Vacuum bags are the space miracle of small-apartment storage: a bulky winter duvet or a pile of jumpers compresses to a third of its size once the air is sucked out. They are ideal for the bulkiest things you own — duvets, pillows, winter coats — and they protect against dust, damp and moths while they are sealed. A set of four to six bags costs less than a dinner out and frees up a whole shelf elsewhere.
+Vacuum bags are the space miracle of small-apartment storage: a bulky [winter duvet](/cozy-winter-bedding-small-apartments-under-25/) or a pile of jumpers compresses to a third of its size once the air is sucked out. They are ideal for the bulkiest things you own — duvets, pillows, winter coats — and they protect against dust, damp and moths while they are sealed. A set of four to six bags costs less than a dinner out and frees up a whole shelf elsewhere.
 
 Why it works: nothing else shrinks soft things as dramatically, and the sealed bag is its own dust cover. Where it fits: inside a flat under-bed bag or a rolling box, for out-of-season bedding and coats. The trade-off is that vacuum bags need re-sealing every few months as air slowly creeps back in, and they wrinkle clothes — fine for duvets, less ideal for anything you will wear straight from the bag.
 
@@ -56,7 +56,7 @@ Find it on Amazon: [under bed shoe organizer 12 pairs](https://www.amazon.com/s?
 
 ![A long slim storage box holding wrapping paper rolls and gift bags under a bed in a small apartment](/assets/under-bed-storage-small-apartments-under-25/idea-05.jpg)
 
-Long, awkward items — wrapping paper rolls, gift bags, posters, the yoga mat — have no good home in a small flat, so they end up leaning in a corner or balanced on top of a wardrobe. A slim under-bed box, the kind made for wrapping paper, is the answer: it is long and low, it slides under the bed out of sight, and it keeps rolls from unravelling and tearing. One box holds the wrapping paper, the gift bags, the ribbon and the tape, so gift-wrapping becomes a five-minute job instead of a hunt through three cupboards.
+Long, awkward items — wrapping paper rolls, gift bags, posters, the yoga mat — have no good home in a small flat, so they end up leaning in a corner or balanced on top of a wardrobe. A slim under-bed box, the kind made for wrapping paper, is the answer: it is long and low, it slides under the bed out of sight, and it keeps rolls from unravelling and tearing. One box holds the wrapping paper, the gift bags, the ribbon and the tape, so [gift-wrapping](/holiday-gift-wrapping-station-small-apartment-guide/) becomes a five-minute job instead of a hunt through three cupboards.
 
 Why it works: it gives a home to the long, thin things that fit nowhere else, and it keeps them flat and undamaged. Where it fits: under the bed, obviously — but it also slides behind a sofa or on top of a wardrobe. The trade-off is that it is a single-purpose box, so only buy it if you actually wrap gifts regularly.
 

@@ -10,7 +10,7 @@ motif: 🌱
 
 Winter feels like the wrong season for growing things, but for propagation it is quietly the right one. You are indoors, the plants are resting, and you have time to watch a cutting root in a jar on the windowsill — the slow, free way to turn one plant into five. A propagation station also costs almost nothing: a few jars, some water, a sharp pair of scissors, and the plants you already own. By spring, the cuttings you start now will be full plants ready for new pots.
 
-The ten ideas below cover every easy method — water, soil, leaf cuttings and division — and every plant that roots happily in winter. All of them work in a small apartment with a single windowsill and no special equipment, and all of them are renter-friendly: no mess that damages a deposit, no smell, and nothing that needs a garden. Start with the pothos, because it forgives everything, then work through the list.
+The ten ideas below cover every easy method — water, soil, leaf cuttings and division — and every plant that roots happily in winter. All of them work in a small apartment with a single windowsill and no special equipment, and all of them are renter-friendly: no mess that damages a deposit, no smell, and nothing that needs a garden. Start with the [pothos](/pothos-care-ideas-small-apartments/), because it forgives everything, then work through the list.
 
 ### 1. Start a Pothos Water Propagation Station
 
@@ -26,7 +26,7 @@ Find it on Amazon: [glass propagation station jars with stand](https://www.amazo
 
 ![A snake plant leaf cut into sections rooting in soil in small pots on a windowsill](/assets/winter-plant-propagation-ideas-small-apartments/idea-02.jpg)
 
-A snake plant leaf can become a whole new plant, and winter is a good time to do it because the plant is dormant and the cutting is undisturbed for weeks while it roots. Cut a healthy leaf into three-inch sections, let the cut ends dry for a day so they callous over, then push them an inch deep into damp potting mix. Keep the soil lightly moist and the pot warm, and in six to eight weeks tiny new shoots will appear at the base.
+A [snake plant](/snake-plant-care-ideas-small-apartments-winter/) leaf can become a whole new plant, and winter is a good time to do it because the plant is dormant and the cutting is undisturbed for weeks while it roots. Cut a healthy leaf into three-inch sections, let the cut ends dry for a day so they callous over, then push them an inch deep into damp potting mix. Keep the soil lightly moist and the pot warm, and in six to eight weeks tiny new shoots will appear at the base.
 
 Snake plant cuttings are slow — this is a patience project, not a quick win — but they are almost impossible to kill, which makes them ideal for a windowsill you only check once a week. Note that cuttings from a variegated snake plant usually grow back plain green, because the variegation does not carry through leaf cuttings. If you want an exact copy, divide the plant instead.
 
@@ -36,7 +36,7 @@ Find it on Amazon: [small terracotta pots for propagation](https://www.amazon.co
 
 ![A spider plant with baby plantlets hanging down, ready for propagation in a small apartment](/assets/winter-plant-propagation-ideas-small-apartments/idea-03.jpg)
 
-Spider plants do half the propagation work for you: they grow baby plantlets on long stems, complete with tiny roots already formed, just waiting to be potted. In winter, when the mother plant is not growing fast, snip a plantlet with its stem, pot it in damp mix, and keep it warm and bright. It will establish in a couple of weeks and start growing on its own by the time spring arrives.
+[Spider plants](/spider-plant-care-small-apartments/) do half the propagation work for you: they grow baby plantlets on long stems, complete with tiny roots already formed, just waiting to be potted. In winter, when the mother plant is not growing fast, snip a plantlet with its stem, pot it in damp mix, and keep it warm and bright. It will establish in a couple of weeks and start growing on its own by the time spring arrives.
 
 Division is the other half of the spider plant trick. If the mother plant is crowded, tip it out of its pot, gently pull the root ball apart into two or three sections, and pot each one separately. Each division is instantly a full-sized plant, which makes this the fastest propagation method on the list — no waiting for roots, no water stage, just a bigger plant collection by the end of an afternoon.
 
@@ -66,7 +66,7 @@ Find it on Amazon: [african violet potting mix small bag](https://www.amazon.com
 
 ![Fresh herb cuttings rooting in glasses of water on a kitchen windowsill in a small apartment](/assets/winter-plant-propagation-ideas-small-apartments/idea-06.jpg)
 
-Herbs are the most useful plants to propagate in winter, because you can use the results in the kitchen within weeks. Mint, basil and rosemary all root in water: snip a four-inch stem, strip the lower leaves, and stand it in a glass on the kitchen windowsill. Roots appear in a week for mint, two for basil, and three for rosemary. Pot them up in small pots and you have a fresh herb supply that cost nothing and tastes better than anything from a supermarket packet.
+[Herbs](/keep-herbs-alive-indoors-winter-guide/) are the most useful plants to propagate in winter, because you can use the results in the kitchen within weeks. Mint, basil and rosemary all root in water: snip a four-inch stem, strip the lower leaves, and stand it in a glass on the kitchen windowsill. Roots appear in a week for mint, two for basil, and three for rosemary. Pot them up in small pots and you have a fresh herb supply that cost nothing and tastes better than anything from a supermarket packet.
 
 The kitchen windowsill is the perfect propagation spot — warm, bright, and right where you will see the cuttings every day and remember to change the water. Keep one jar per herb so you can track them separately, and harvest by snipping the top leaves, which encourages the plant to bush out instead of growing leggy. By spring, a single supermarket basil plant can become four pots of basil.
 
@@ -76,7 +76,7 @@ Find it on Amazon: [small herb pots with drainage windowsill](https://www.amazon
 
 ![A clear plastic box used as a mini greenhouse for plant cuttings on a small apartment shelf](/assets/winter-plant-propagation-ideas-small-apartments/idea-07.jpg)
 
-Winter air indoors is dry, and dry air is the enemy of cuttings — they lose water through their leaves faster than their unformed roots can replace it. A clear plastic box, the kind sold for food storage, solves this completely: put your cuttings inside, put the lid on, and you have a mini greenhouse that holds humidity around the leaves. The cuttings stay moist, the soil stays damp longer, and rooting speeds up noticeably.
+Winter air indoors is dry, and dry air is the enemy of cuttings — they lose water through their leaves faster than their unformed roots can replace it. A clear plastic box, the kind sold for food storage, solves this completely: put your cuttings inside, put the lid on, and you have a [mini greenhouse](/mini-greenhouses-plant-cloches-under-25/) that holds humidity around the leaves. The cuttings stay moist, the soil stays damp longer, and rooting speeds up noticeably.
 
 A mini greenhouse costs almost nothing — any clear box with a lid works, or a large clear plastic bag over a pot — and it is the single biggest improvement you can make to winter propagation success. Open the lid for a few minutes every couple of days to let fresh air in and stop mould, and keep the box in bright indirect light rather than direct sun, which cooks the cuttings inside. When the cuttings have rooted, open the lid gradually over a week so they adjust to normal air.
 

@@ -26,7 +26,7 @@ Find it on Amazon: [small drawer organizer set](https://www.amazon.com/s?k=drawe
 
 ![A small rental living room rearranged with the sofa moved to a new wall, cozy rug and cushions in warm terracotta tones](/assets/renter-friendly-new-years-resolutions-home-ideas/idea-02.jpg)
 
-Nothing makes a room feel new faster than moving the furniture, and in a rental it is the closest thing to a renovation you are allowed to do. A sofa pulled away from the wall, a bed turned to face the window, a desk swapped to the other side of the room — each change rewires how you use the space, and each one costs nothing. Resolve to rearrange one room a month: January the living room, February the bedroom, March the workspace.
+Nothing makes a room feel new faster than [moving the furniture](/small-living-room-layout-ideas-renters/), and in a rental it is the closest thing to a renovation you are allowed to do. A sofa pulled away from the wall, a bed turned to face the window, a desk swapped to the other side of the room — each change rewires how you use the space, and each one costs nothing. Resolve to rearrange one room a month: January the living room, February the bedroom, March the workspace.
 
 Before you start, photograph the room and measure the big pieces and the doorways they must pass through. Sketch two or three layouts on paper first. Move the largest piece first, live with the new layout for a few days before judging it, and if it does not work, move it back. Felt pads under sofa and table legs let you slide heavy pieces without scratching wooden floors — exactly what a deposit deduction is made of.
 
@@ -46,7 +46,7 @@ Find it on Amazon: [microfiber cleaning cloths bulk pack](https://www.amazon.com
 
 ![A healthy green houseplant in a terracotta pot on a small apartment windowsill in soft January light](/assets/renter-friendly-new-years-resolutions-home-ideas/idea-04.jpg)
 
-A living plant changes a rented room more than almost any object you can buy: it adds colour to beige walls, softens hard corners, and makes the place feel cared for. It is also the resolution most renters quietly give up on by March. So this year, make the resolution smaller: keep one plant alive for twelve months. Just one. Choose a forgiving species — a pothos, a snake plant or a ZZ plant.
+A living plant changes a rented room more than almost any object you can buy: it adds colour to beige walls, softens hard corners, and makes the place feel cared for. It is also the resolution most renters quietly give up on by March. So this year, make the resolution smaller: keep one plant alive for twelve months. Just one. Choose a forgiving species — a [pothos](/pothos-care-ideas-small-apartments/), a [snake plant](/snake-plant-care-ideas-small-apartments-winter/) or a ZZ plant.
 
 The habit that keeps a plant alive is a weekly check, not daily fussing. Pick a day — Sunday works — poke the soil, and water only if the top inch is dry. Most houseplants die from overwatering, not neglect, so when in doubt, wait another few days. Once a month, wipe the leaves and turn the pot a quarter-turn. A small watering can with a narrow spout makes the weekly water precise and spill-free.
 
@@ -76,7 +76,7 @@ Find it on Amazon: [warm white LED bulbs 2700K](https://www.amazon.com/s?k=warm+
 
 ![A tidy small apartment entryway with hooks, a shoe tray and a woven basket, coats hung neatly by the door](/assets/renter-friendly-new-years-resolutions-home-ideas/idea-07.jpg)
 
-The entryway is the smallest space in most rented apartments and the one that sets the tone for the whole home — and it is usually where chaos lives: coats on the floor, shoes in a pile, keys lost in a bag. A January entryway reset takes an afternoon and pays off every single day. Clear everything out, keep only what you actually use daily, and give the rest a proper home elsewhere. Then build a simple landing zone: somewhere for keys, somewhere for shoes, somewhere for the bag, and a hook for the coat you reach for most.
+The entryway is the smallest space in most rented apartments and the one that sets the tone for the whole home — and it is usually where chaos lives: coats on the floor, shoes in a pile, keys lost in a bag. A January [entryway reset](/renter-friendly-entryway-ideas-small-apartments/) takes an afternoon and pays off every single day. Clear everything out, keep only what you actually use daily, and give the rest a proper home elsewhere. Then build a simple landing zone: somewhere for keys, somewhere for shoes, somewhere for the bag, and a hook for the coat you reach for most.
 
 In a rental, the entryway has to work without screws or wall damage, so lean on freestanding and adhesive solutions. A narrow shoe rack or a simple tray keeps shoes off the floor and stops mud travelling in. Removable adhesive hooks hold coats and bags, and peel off cleanly when you move. A small tray by the door for keys means you stop losing them, and a woven basket keeps the winter pile contained. The habit is what keeps it working: shoes on the tray, coat on the hook, keys in the dish, bag on its spot.
 
@@ -108,7 +108,7 @@ Find it on Amazon: [terracotta cushion covers set of 4](https://www.amazon.com/s
 
 Every home needs one spot that exists for no practical purpose at all — a corner just for sitting, reading, drinking tea and doing nothing. In a small rental, that corner is usually the first thing sacrificed to practicality, which is exactly why it deserves to be a resolution. Claim a corner this January: an armchair by the window, a cushion on the floor by the bookshelf, even the end of the sofa dressed up properly. Give it a soft throw, a small side table for a mug, and a warm light. That is all it takes.
 
-The point of a cozy corner is not the furniture, it is the permission. When a spot in your home is set up for rest, you actually rest there instead of scrolling on the sofa with the television on. Keep a book or two within reach, keep the phone charger somewhere else, and let the corner be the place where the day ends properly. Best of all, you almost certainly own everything it needs.
+The point of a [cozy corner](/cozy-reading-nook-small-apartment-guide/) is not the furniture, it is the permission. When a spot in your home is set up for rest, you actually rest there instead of scrolling on the sofa with the television on. Keep a book or two within reach, keep the phone charger somewhere else, and let the corner be the place where the day ends properly. Best of all, you almost certainly own everything it needs.
 
 Find it on Amazon: [soft chunky knit throw blanket](https://www.amazon.com/s?k=chunky+knit+throw+blanket&tag={{AMAZON_TAG}})
 
