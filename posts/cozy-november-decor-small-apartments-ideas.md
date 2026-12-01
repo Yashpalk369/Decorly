@@ -8,7 +8,7 @@ hero: hero-terra
 motif: 🍂
 ---
 
-November is the awkward month for small apartments. The pumpkins have gone soft, the Christmas boxes feel premature, and the flat sits in a grey in-between that looks unfinished rather than seasonal. The fix is not more stuff — in a small space, more stuff is the problem — it is a handful of warm, autumn-into-winter touches that make the flat feel finished right now, without a single Christmas bauble. Every idea below costs little or nothing, comes down or transitions easily when December arrives, and works in a rental with no drilling, no damage, and no storage unit required.
+November is the awkward month for small apartments. The pumpkins have gone soft, the Christmas boxes feel premature, and the flat sits in a grey in-between that looks unfinished rather than seasonal. The fix is not more stuff — in a small space, more stuff is the problem — it is a handful of warm, autumn-into-winter touches that make the flat feel finished right now, without a single Christmas bauble. Every idea below costs little or nothing, comes down or transitions easily when December comes round, and works in a rental with no drilling, no damage, and no storage unit required.
 
 ### 1. Swap in one chunky knit throw
 
