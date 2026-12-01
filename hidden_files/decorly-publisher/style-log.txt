@@ -151,3 +151,7 @@ greenery-decor: B Guide (2026-11-29 propagate-pothos-winter-guide); also C Round
 small-spaces: A Listicle (2026-11-30 small-apartment-pantry-organization-ideas); also C Roundup under-bed-storage-small-apartments-under-25 same day
 rental-friendly: B Guide (2026-11-30 organize-rental-laundry-area-budget-guide); also C Roundup renter-friendly-bathroom-organization-under-25 same day
 greenery-decor: A Listicle (2026-11-30 winter-plant-propagation-ideas-small-apartments)
+# 2026-12-01 run (2/1/2 split):
+small-spaces: A Listicle (2026-12-01 christmas-mantel-decor-ideas-small-apartments); also B Guide december-deep-clean-small-apartment-guide same day
+rental-friendly: B Guide (2026-12-01 protect-rental-deposit-christmas-holidays-guide)
+greenery-decor: B Guide (2026-12-01 propagate-snake-plant-winter-guide); also C Roundup small-plants-christmas-table-centrepiece-under-25 same day
