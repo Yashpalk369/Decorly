@@ -98,3 +98,16 @@ idea-07.jpg done 1200x630 160958 bytes
 idea-08.jpg done 1200x630 143589 bytes
 idea-09.jpg done 1200x630 115317 bytes
 idea-10.jpg done 1200x630 120793 bytes
+2026-12-01 christmas-mantel-decor-ideas-small-apartments run:
+hero.jpg OK
+idea-01.jpg OK
+idea-02.jpg OK
+idea-03.jpg OK
+idea-04.jpg OK
+idea-05.jpg OK
+idea-06.jpg OK
+idea-07.jpg OK
+idea-08.jpg OK
+idea-09.jpg OK
+idea-10.jpg OK
+verify: 11/11 JPEG 1200x630, no duplicate md5, no .json sidecars — ALL OK
