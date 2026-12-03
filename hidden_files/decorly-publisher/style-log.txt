@@ -159,3 +159,7 @@ greenery-decor: B Guide (2026-12-01 propagate-snake-plant-winter-guide); also C 
 small-spaces: C Roundup (2026-12-02 secret-santa-gifts-home-decor-lovers-under-25)
 rental-friendly: A Listicle (2026-12-02 mini-mudroom-ideas-small-rentals); also C Roundup winter-doormats-small-rentals-under-25 same day
 greenery-decor: A Listicle (2026-12-02 fragrant-houseplants-small-apartments); also B Guide keep-christmas-plants-alive-after-holidays-guide same day
+# 2026-12-03 run (2/2/1 split):
+small-spaces: B Guide (2026-12-03 hot-chocolate-station-small-apartment-guide); also A Listicle last-minute-christmas-decor-ideas-small-apartments same day
+rental-friendly: C Roundup (2026-12-03 holiday-guest-essentials-small-rentals-under-25); also B Guide create-guest-bed-small-rental-christmas-guide same day
+greenery-decor: C Roundup (2026-12-03 faux-winter-greenery-picks-under-25)

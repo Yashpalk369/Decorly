@@ -115,3 +115,4 @@ idea-08: OK media-generation-idea-08-0-473f338b-6f52-4fbf-9967-13c7b823ddeb.webp
 idea-09: OK media-generation-idea-09-0-b93b20cd-32c7-4396-bbe2-b82897b2a8b0.webp
 2026-12-02 E: post written (3072 words incl frontmatter), desc 150 chars, 8 Amazon links, 8 section images wired, 13 ### headings (8 steps + 5 FAQ)
 2026-12-02 E: images done — hero + idea-01..08 all 1200x630 JPEG, md5s unique, 0 .json sidecars; post complete, ready for parent build/commit/push
+2026-12-03 child-E faux-winter-greenery-picks-under-25 COMPLETE words=1793 images_verified=10/10 (1200x630 JPEG, md5-unique) description_len=137 amazon_links=9 faq_questions=5

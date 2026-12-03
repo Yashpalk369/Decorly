@@ -196,3 +196,8 @@
 2026-12-02 | winter-doormats-small-rentals-under-25 | 9 Winter Doormats for Small Rentals Under $25 | C Roundup | rental-friendly
 2026-12-02 | fragrant-houseplants-small-apartments | 10 Fragrant Houseplants for Small Apartments | A Listicle | greenery-decor
 2026-12-02 | keep-christmas-plants-alive-after-holidays-guide | How to Keep Christmas Plants Alive After the Holidays | B Guide | greenery-decor
+2026-12-03 | last-minute-christmas-decor-ideas-small-apartments | 10 Last-Minute Christmas Decor Ideas for Small Apartments | A Listicle | small-spaces
+2026-12-03 | hot-chocolate-station-small-apartment-guide | How to Set Up a Hot Chocolate Station in a Small Apartment | B Guide | small-spaces
+2026-12-03 | create-guest-bed-small-rental-christmas-guide | How to Create a Guest Bed in a Small Rental for Christmas Visitors | B Guide | rental-friendly
+2026-12-03 | holiday-guest-essentials-small-rentals-under-25 | 9 Holiday Guest Essentials for Small Rentals Under $25 | C Roundup | rental-friendly
+2026-12-03 | faux-winter-greenery-picks-under-25 | 9 Faux Winter Greenery Picks Under $25 | C Roundup | greenery-decor

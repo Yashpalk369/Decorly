@@ -4,3 +4,4 @@ post written 2026-12-02
 images: 11/11 generated (hero + idea-01..09), all verified JPEG 1200x630, md5 unique, 0 .json sidecars
 word count: 2729 incl frontmatter; 9 Amazon links ({{AMAZON_TAG}}); description 130 chars; FAQ 6 ### questions; 0 bold lines
 note: ImageMagick 'convert' missing on VM — resized with ffmpeg + PIL normalize instead
+2026-12-03 last-minute-christmas-decor-ideas-small-apartments completed words=2021 images_verified=11 description_length=155 amazon_links=20 faq_count=5
