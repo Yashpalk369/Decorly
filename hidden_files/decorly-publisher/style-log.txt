@@ -163,3 +163,7 @@ greenery-decor: A Listicle (2026-12-02 fragrant-houseplants-small-apartments); a
 small-spaces: B Guide (2026-12-03 hot-chocolate-station-small-apartment-guide); also A Listicle last-minute-christmas-decor-ideas-small-apartments same day
 rental-friendly: C Roundup (2026-12-03 holiday-guest-essentials-small-rentals-under-25); also B Guide create-guest-bed-small-rental-christmas-guide same day
 greenery-decor: C Roundup (2026-12-03 faux-winter-greenery-picks-under-25)
+# 2026-12-04 run (2/1/2 split):
+small-spaces: C Roundup (2026-12-04 christmas-baking-essentials-small-kitchens-under-25); also A Listicle january-reset-ideas-small-apartments same day
+rental-friendly: A Listicle (2026-12-04 renter-friendly-christmas-staircase-decor-ideas)
+greenery-decor: A Listicle (2026-12-04 indoor-plants-north-facing-window-winter); also B Guide clean-houseplant-leaves-winter-guide same day

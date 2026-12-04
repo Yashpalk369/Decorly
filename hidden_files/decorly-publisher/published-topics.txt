@@ -201,3 +201,8 @@
 2026-12-03 | create-guest-bed-small-rental-christmas-guide | How to Create a Guest Bed in a Small Rental for Christmas Visitors | B Guide | rental-friendly
 2026-12-03 | holiday-guest-essentials-small-rentals-under-25 | 9 Holiday Guest Essentials for Small Rentals Under $25 | C Roundup | rental-friendly
 2026-12-03 | faux-winter-greenery-picks-under-25 | 9 Faux Winter Greenery Picks Under $25 | C Roundup | greenery-decor
+2026-12-04 | christmas-baking-essentials-small-kitchens-under-25 | 9 Christmas Baking Essentials for Small Kitchens Under $25 | C Roundup | small-spaces
+2026-12-04 | january-reset-ideas-small-apartments | 10 January Reset Ideas for Small Apartments | A Listicle | small-spaces
+2026-12-04 | renter-friendly-christmas-staircase-decor-ideas | 10 Renter-Friendly Christmas Staircase Decor Ideas | A Listicle | rental-friendly
+2026-12-04 | indoor-plants-north-facing-window-winter | 10 Indoor Plants for a North-Facing Window in Winter | A Listicle | greenery-decor
+2026-12-04 | clean-houseplant-leaves-winter-guide | How to Clean Houseplant Leaves in Winter | B Guide | greenery-decor
