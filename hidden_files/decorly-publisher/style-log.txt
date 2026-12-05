@@ -167,3 +167,7 @@ greenery-decor: C Roundup (2026-12-03 faux-winter-greenery-picks-under-25)
 small-spaces: C Roundup (2026-12-04 christmas-baking-essentials-small-kitchens-under-25); also A Listicle january-reset-ideas-small-apartments same day
 rental-friendly: A Listicle (2026-12-04 renter-friendly-christmas-staircase-decor-ideas)
 greenery-decor: A Listicle (2026-12-04 indoor-plants-north-facing-window-winter); also B Guide clean-houseplant-leaves-winter-guide same day
+# 2026-12-05 run (1/2/2 split):
+small-spaces: B Guide (2026-12-05 christmas-cookie-decorating-station-small-kitchen-guide)
+rental-friendly: C Roundup (2026-12-05 battery-christmas-lights-rentals-under-20); also B Guide host-white-elephant-gift-exchange-small-rental-guide same day
+greenery-decor: C Roundup (2026-12-05 christmas-cactus-care-essentials-under-20); also B Guide grow-lemon-tree-indoors-winter-guide same day
