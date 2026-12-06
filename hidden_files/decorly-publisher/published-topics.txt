@@ -211,3 +211,8 @@
 2026-12-05 | battery-christmas-lights-rentals-under-20 | 9 Battery-Operated Christmas Lights for Rentals Under $20 | C Roundup | rental-friendly
 2026-12-05 | christmas-cactus-care-essentials-under-20 | 9 Christmas Cactus Care Essentials Under $20 | C Roundup | greenery-decor
 2026-12-05 | grow-lemon-tree-indoors-winter-guide | How to Grow a Lemon Tree Indoors in Winter | B Guide | greenery-decor
+2026-12-06 | gingerbread-house-display-ideas-small-apartments | 10 Gingerbread House Display Ideas for Small Apartments | A Listicle | small-spaces
+2026-12-06 | christmas-charcuterie-board-essentials-small-kitchens-under-25 | 9 Christmas Charcuterie Board Essentials for Small Kitchens Under $25 | C Roundup | small-spaces
+2026-12-06 | dried-orange-garland-ideas-renters | 7 Dried Orange Garland Ideas for Renters | A Listicle | rental-friendly
+2026-12-06 | christmas-simmer-pot-small-rental-kitchen-guide | How to Make a Christmas Simmer Pot in a Small Rental Kitchen | B Guide | rental-friendly
+2026-12-06 | mistletoe-holly-alternatives-small-apartments | 10 Mistletoe and Holly Alternatives for Small Apartments | A Listicle | greenery-decor
