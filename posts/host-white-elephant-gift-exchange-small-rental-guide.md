@@ -32,7 +32,7 @@ Protect rental floors before you start dragging furniture. Felt pads under chair
 
 ![Cozy rental apartment Christmas decor with garland on a bookshelf, cream candles and wrapped gifts, no wall damage](/assets/host-white-elephant-gift-exchange-small-rental-guide/idea-03.jpg)
 
-Festive does not have to mean permanent. In a rental, lean on things that sit, drape or lean rather than stick, pin or nail: a garland laid along a bookshelf or TV stand, battery candles grouped on a tray, a small tabletop tree, and throw blankets in cream, sage or terracotta over the sofa. Warm lamplight does more for atmosphere than any single decoration, so turn off the overhead light and let two or three lamps carry the room.
+Festive does not have to mean permanent. In a rental, lean on things that sit, drape or lean rather than stick, pin or nail: a garland laid along a bookshelf or TV stand, [battery candles](/battery-christmas-candles-small-apartments-under-20/) grouped on a tray, a small tabletop tree, and throw blankets in cream, sage or terracotta over the sofa. Warm lamplight does more for atmosphere than any single decoration, so turn off the overhead light and let two or three lamps carry the room.
 
 If you want something on the walls, use removable adhesive hooks rated for the weight, test one in a hidden spot first, and remove them slowly the next day exactly as the instructions say. Skip tape on painted walls and real candles near curtains or wrapping paper — both are classic deposit deductions. [Shop removable adhesive hooks and battery candles for renters](https://www.amazon.com/s?k=removable+adhesive+hooks+battery+candles+renters&tag={{AMAZON_TAG}})
 
@@ -50,7 +50,7 @@ Number the players, not the gifts. Drawing numbers from a bowl or hat keeps the 
 
 Skip the sit-down dinner entirely. A White Elephant night runs best on grazing food guests can eat from a small plate on their lap: a cheese and cracker board, warm dip in a slow cooker, cookies, clementines, and one signature drink plus something non-alcoholic. Set it all on one counter or side table outside the circle so traffic flows in one direction and nobody reaches across the gift pile with a full glass.
 
-Budget-wise, ask each guest to bring a drink or a sweet to share and you provide the savoury base — that keeps your spend modest and the table varied. Use a washable table runner or kraft paper under the food to protect rental counters from rings and spills, and put a small bin and recycling bag where guests can actually see them. [Shop compostable party plates and serving boards for small gatherings](https://www.amazon.com/s?k=compostable+party+plates+serving+board&tag={{AMAZON_TAG}})
+Budget-wise, ask each guest to bring a drink or a sweet to share and you provide the savoury base — that keeps your spend modest and the table varied. Use a washable [table runner](/christmas-table-runners-small-apartments-under-25/) or kraft paper under the food to protect rental counters from rings and spills, and put a small bin and recycling bag where guests can actually see them. [Shop compostable party plates and serving boards for small gatherings](https://www.amazon.com/s?k=compostable+party+plates+serving+board&tag={{AMAZON_TAG}})
 
 ### 6. Run the game with clear, kind stealing rules
 
@@ -88,7 +88,7 @@ A $15 to $25 cap works for most groups — high enough for genuinely useful gift
 
 ### How do I decorate a rental for a party without damage?
 
-Choose decor that sits, drapes or leans: garlands on shelves, battery candles on trays, throws, and a tabletop tree. If you hang anything, use removable adhesive hooks, test one first, and avoid tape or pins on painted walls to protect your deposit.
+Choose decor that sits, drapes or leans: garlands on shelves, battery candles on trays, throws, and a tabletop tree. If you hang anything, use removable adhesive hooks, test one first, and avoid tape or pins on painted walls to [protect your deposit](/protect-rental-deposit-christmas-holidays-guide/).
 
 ### What food should I serve at a White Elephant party?
 

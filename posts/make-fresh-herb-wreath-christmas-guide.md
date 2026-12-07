@@ -43,14 +43,14 @@ Keep the tension firm but not crushing, and pause every few bundles to turn the 
 ### 5. Fill Gaps and Shape the Wreath
 ![Finished herb wreath being shaped by hand with extra sage and rosemary sprigs tucked into gaps](/assets/make-fresh-herb-wreath-christmas-guide/idea-05.jpg)
 
-Hang the wreath on a door handle or hold it at arm's length and look for thin spots, especially around the inner circle where bundles can pull apart. Tuck single sprigs of rosemary or sage into any gaps, pushing the stems under the existing wire so they are held without extra wrapping. A few longer rosemary tips left deliberately loose give the wreath movement and stop it looking too tidy or artificial.
+[Hang the wreath](/no-drill-christmas-wreath-hanging-renters/) on a door handle or hold it at arm's length and look for thin spots, especially around the inner circle where bundles can pull apart. Tuck single sprigs of rosemary or sage into any gaps, pushing the stems under the existing wire so they are held without extra wrapping. A few longer rosemary tips left deliberately loose give the wreath movement and stop it looking too tidy or artificial.
 
 Use scissors to snip any stems poking out at the back so the wreath sits flat against the door, and trim any leaf that is badly damaged or discoloured. Step back again and check the overall silhouette: it should read as a soft, full circle with a clear hole in the middle. Small adjustments now make a big difference, because fresh herbs hold the shape you set as they begin to dry. [Shop small pruning snips for herbs](https://www.amazon.com/s?k=small+pruning+snips+for+herbs&tag={{AMAZON_TAG}}) for clean, precise trimming.
 
 ### 6. Add Dried Orange, Cinnamon, and Ribbon Accents
 ![Fresh herb wreath decorated with dried orange slices, cinnamon sticks and a cream linen ribbon bow](/assets/make-fresh-herb-wreath-christmas-guide/idea-06.jpg)
 
-Accents are where a simple herb wreath becomes unmistakably Christmassy, and they cost very little. Wire in three or five dried orange slices for warm amber colour, cluster two or three cinnamon sticks at one side, and add a small handful of pinecones or faux berries if you have them. Odd numbers and one clear focal cluster usually look better than scattering decorations evenly all the way around.
+Accents are where a simple herb wreath becomes unmistakably Christmassy, and they cost very little. Wire in three or five [dried orange slices](/dry-citrus-flowers-winter-decor-guide/) for warm amber colour, cluster two or three cinnamon sticks at one side, and add a small handful of pinecones or faux berries if you have them. Odd numbers and one clear focal cluster usually look better than scattering decorations evenly all the way around.
 
 Finish with a bow of cream linen ribbon, natural twine, or a strip torn from an old cotton shirt for a soft, budget-friendly touch. Tie it at the top or slightly off-centre at the bottom, and let the tails hang unevenly for a relaxed feel. Keep the palette to terracotta, cream, and sage tones so the wreath sits happily with the rest of a small apartment's decor. [Shop dried orange slices for Christmas crafts](https://www.amazon.com/s?k=dried+orange+slices+for+crafts&tag={{AMAZON_TAG}}) to save oven time in a busy week.
 
@@ -66,7 +66,7 @@ Think beyond the front door, too: a herb wreath looks lovely above a kitchen she
 
 For the first week, mist the wreath lightly with water every day or two and keep it out of strong sun and away from heating vents. Rosemary and bay hold their colour well as they dry, while sage fades to a soft grey-green that still looks pretty against cream walls. Expect the fragrance to be strongest in the first few days, then mellow into a gentle herbal scent whenever you brush past it.
 
-Once the herbs are fully dry, the wreath can stay up through January as winter greenery, and the bay leaves and rosemary can even be crumbled into soups if they were food-safe and unsprayed. When you are ready to take it down, compost the herbs, save the hoop, ribbon, and cinnamon sticks, and store them flat for next year. That reuse is what makes this a genuinely budget tradition rather than a one-off purchase. [Shop a fine mist spray bottle for plants](https://www.amazon.com/s?k=fine+mist+spray+bottle+for+plants&tag={{AMAZON_TAG}}) to keep the leaves fresh for longer.
+Once the herbs are fully dry, the wreath can stay up through January as [winter greenery](/winter-greenery-decor-ideas-not-christmas/), and the bay leaves and rosemary can even be crumbled into soups if they were food-safe and unsprayed. When you are ready to take it down, compost the herbs, save the hoop, ribbon, and cinnamon sticks, and store them flat for next year. That reuse is what makes this a genuinely budget tradition rather than a one-off purchase. [Shop a fine mist spray bottle for plants](https://www.amazon.com/s?k=fine+mist+spray+bottle+for+plants&tag={{AMAZON_TAG}}) to keep the leaves fresh for longer.
 
 ## Frequently Asked Questions
 
@@ -80,7 +80,7 @@ Yes, grocery store herb packs are ideal for this project and usually the cheapes
 
 ### What size wreath works best for a small apartment?
 
-A ten or twelve inch hoop is the sweet spot for most apartment doors and walls. It reads clearly from across a small room, needs only a handful of herb bunches, and stays light enough for removable hooks and over-door hangers, which keeps everything renter friendly.
+A ten or twelve inch hoop is the sweet spot for most apartment doors and walls. It reads clearly from across a small room, needs only a handful of herb bunches, and stays light enough for [removable hooks](/command-hook-christmas-decor-renters-under-20/) and over-door hangers, which keeps everything renter friendly.
 
 ### How do I hang a wreath without damaging rental walls?
 

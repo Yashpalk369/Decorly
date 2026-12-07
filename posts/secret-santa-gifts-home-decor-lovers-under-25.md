@@ -40,7 +40,7 @@ Find it on Amazon: [scented candle amber glass jar vanilla cedar](https://www.am
 
 A throw pillow cover is a Secret Santa gift with a hidden advantage: it changes the look of a whole sofa for the price of one small item, and it takes up almost no space in a gift bag. Look for a linen-look cover in a warm neutral — cream, oatmeal, sage or a soft terracotta — with a hidden zip and a texture that reads as natural fabric rather than shiny polyester. A cover rather than a full pillow is the smart buy, because the recipient can slip it over a pillow they already own, and it packs flat for the exchange.
 
-Where it fits best is on the sofa or an armchair, layered with a throw blanket in a contrasting tone. In a small flat, one new pillow cover can refresh the whole living room without buying a single piece of furniture, which is exactly the kind of low-effort, high-impact change renters love. Choose a standard square size so it fits the cushions most people already have, and skip bold patterns — a solid neutral is the safe pick when you do not know the recipient's colour scheme.
+Where it fits best is on the sofa or an armchair, layered with a [throw blanket](/cozy-throw-blankets-renters-under-25/) in a contrasting tone. In a small flat, one new pillow cover can refresh the whole living room without buying a single piece of furniture, which is exactly the kind of low-effort, high-impact change renters love. Choose a standard square size so it fits the cushions most people already have, and skip bold patterns — a solid neutral is the safe pick when you do not know the recipient's colour scheme.
 
 Find it on Amazon: [linen throw pillow cover cream sage](https://www.amazon.com/s?k=linen+throw+pillow+cover+cream+sage&tag={{AMAZON_TAG}})
 
@@ -98,7 +98,7 @@ Find it on Amazon: [waffle weave hand towels cream set](https://www.amazon.com/s
 
 ![Small woven storage basket with a folded throw blanket beside a sofa in a cozy small apartment](/assets/secret-santa-gifts-home-decor-lovers-under-25/idea-09.jpg)
 
-A small woven basket is the gift that solves a problem every small flat has: somewhere to put the things that never quite have a home. A basket in seagrass, cotton rope or jute holds a throw blanket, a stack of magazines, a handful of scarves or the remote controls that migrate around a living room, and it does it while looking like a deliberate decor choice. Look for a basket with a sturdy, even weave and handles that are actually attached, not decorative, and pick a natural tone that works with wood, cream and sage.
+A small [woven basket](/woven-storage-baskets-small-rentals-under-25/) is the gift that solves a problem every small flat has: somewhere to put the things that never quite have a home. A basket in seagrass, cotton rope or jute holds a throw blanket, a stack of magazines, a handful of scarves or the remote controls that migrate around a living room, and it does it while looking like a deliberate decor choice. Look for a basket with a sturdy, even weave and handles that are actually attached, not decorative, and pick a natural tone that works with wood, cream and sage.
 
 Where it fits best is beside the sofa, under a console table or at the foot of the bed — the in-between spots in a small flat where clutter gathers. For a renter, a basket is storage that needs no screws, no shelves and no landlord approval, and it moves to the next flat as easily as it arrived. As a Secret Santa gift it is the most generous-feeling pick on this list, because it is big enough to look substantial when unwrapped, yet it still comes in under the $25 cap.
 
@@ -116,7 +116,7 @@ Set the cap in your head before you start shopping and filter by it. Every pick 
 
 ### Are home decor gifts safe for a white elephant exchange?
 
-Yes, decor is one of the safest white elephant categories. A candle, a fairy light jar or a woven basket appeals to almost everyone in the room, which makes it a gift people actually want to steal — and that is the whole point of a white elephant exchange. Avoid anything too personal, like a framed photo of your own, or anything that only works in a specific room.
+Yes, decor is one of the safest [white elephant](/host-white-elephant-gift-exchange-small-rental-guide/) categories. A candle, a fairy light jar or a woven basket appeals to almost everyone in the room, which makes it a gift people actually want to steal — and that is the whole point of a white elephant exchange. Avoid anything too personal, like a framed photo of your own, or anything that only works in a specific room.
 
 ### What if I do not know the recipient's taste at all?
 

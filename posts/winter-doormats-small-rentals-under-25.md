@@ -8,7 +8,7 @@ hero: hero-umber
 motif: 🚪
 ---
 
-Winter is the season that tests a doormat. In summer a mat is mostly decoration; in winter it is a workhorse. Wet boots, muddy paws, salty slush, gritty sand from treated pavements — all of it arrives at your front door every single day, and whatever the mat does not catch ends up on a floor you do not own. For renters, that matters twice over: a stained hallway floor can come out of your deposit, and a mat that slides, bunches up, or blocks the door is a daily annoyance in an entryway that is already too small.
+Winter is the season that tests a doormat. In summer a mat is mostly decoration; in winter it is a workhorse. Wet boots, muddy paws, salty slush, gritty sand from treated pavements — all of it arrives at your front door every single day, and whatever the mat does not catch ends up on a floor you do not own. For renters, that matters twice over: a stained hallway floor can come out of your deposit, and a mat that slides, bunches up, or blocks the door is a daily annoyance in an [entryway](/renter-friendly-entryway-ideas-small-apartments/) that is already too small.
 
 The nine picks below are all under $25 and all chosen for rental life. They are low-profile enough to clear apartment doors, sized for small entryways rather than sprawling porches, and made from materials that actually handle winter — coir that scrapes, rubber that grips, microfiber that absorbs. None of them are festive prints. These are everyday winter mats: plain, warm, and good-looking enough to stay down from November through March, long after the Christmas decorations are boxed away. If you are building out the whole entryway, pair your mat with our [mini mudroom ideas](/mini-mudroom-ideas-small-rentals/) for a full small-space setup.
 

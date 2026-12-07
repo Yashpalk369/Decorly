@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🪴
 ---
 
-Snake plants are the easiest houseplants to multiply, and winter is a surprisingly good time to do it. The plant is not growing fast in the cold months, but it is also not stressed — and a snake plant cutting is so tough that it will root in a glass of water on a windowsill while the snow falls outside. One healthy leaf can become three or four new plants, which means free plants for every room, or a handmade Christmas gift that costs nothing at all.
+Snake plants are the [easiest houseplants](/easiest-houseplants-small-apartments-under-25/) to multiply, and winter is a surprisingly good time to do it. The plant is not growing fast in the cold months, but it is also not stressed — and a snake plant cutting is so tough that it will root in a glass of water on a windowsill while the snow falls outside. One healthy leaf can become three or four new plants, which means free plants for every room, or a handmade Christmas gift that costs nothing at all.
 
 There are two ways to do it: leaf cuttings in water, which lets you watch the roots grow, or leaf cuttings in soil, which is slower to show results but gives stronger plants. Both work in winter, with one adjustment — everything is slower in the cold, so patience is part of the method. The seven steps below cover the water method first, then the soil method, then the winter-specific care that keeps your cuttings from rotting in the cold months.
 
@@ -16,7 +16,7 @@ There are two ways to do it: leaf cuttings in water, which lets you watch the ro
 
 ![A healthy tall snake plant leaf being selected for propagation in a bright small apartment](/assets/propagate-snake-plant-winter-guide/idea-01.jpg)
 
-Start with a healthy, mature snake plant — one that has been growing well for at least a year. Choose a tall, firm leaf from the outer edge of the plant, one that is thick, upright and unblemished. Avoid leaves that are soft, wrinkled or yellowing: they are already struggling, and a struggling leaf makes a struggling cutting. The outer leaves are the best choice because removing one does not disturb the centre of the plant, where new growth comes from.
+Start with a healthy, mature [snake plant](/snake-plant-care-ideas-small-apartments-winter/) — one that has been growing well for at least a year. Choose a tall, firm leaf from the outer edge of the plant, one that is thick, upright and unblemished. Avoid leaves that are soft, wrinkled or yellowing: they are already struggling, and a struggling leaf makes a struggling cutting. The outer leaves are the best choice because removing one does not disturb the centre of the plant, where new growth comes from.
 
 One leaf gives you several cuttings, so you rarely need more than one or two leaves even if you want a whole shelf of new plants. If your snake plant is small, wait — a plant with fewer than six leaves should be left alone to grow. A mature plant will not miss one leaf, and it will replace it in spring. Check the roots first if you are unsure the plant is healthy: a snake plant that is rootbound or sitting in wet soil should be repotted before you take cuttings from it.
 
@@ -58,7 +58,7 @@ Find it on Amazon: [cactus succulent soil mix bag](https://www.amazon.com/s?k=ca
 
 Winter light is the limiting factor for propagation, so placement matters more than in summer. Put your cuttings on your brightest windowsill — a south-facing window if you have one, east-facing if not — but keep them a few inches back from the glass, because a cold window at night can chill a cutting enough to stall it. If your windows are draughty, move the cuttings to a bright shelf a foot or two into the room instead.
 
-Warmth matters just as much. Snake plants root best above 18°C, and a cold flat in the 15°C range will slow rooting to a crawl. The top of a fridge, a shelf above a radiator, or any warm spot with good light is ideal — just not directly on a radiator, which dries the cutting out. A cheap grow light on a timer, a few hours a day, makes a real difference in the darkest weeks of December and January, and it costs pennies to run.
+Warmth matters just as much. Snake plants root best above 18°C, and a cold flat in the 15°C range will slow rooting to a crawl. The top of a fridge, a shelf above a radiator, or any warm spot with good light is ideal — just not directly on a radiator, which dries the cutting out. A cheap [grow light](/grow-lights-dark-winter-apartments-under-25/) on a timer, a few hours a day, makes a real difference in the darkest weeks of December and January, and it costs pennies to run.
 
 Find it on Amazon: [small grow light indoor plants clip](https://www.amazon.com/s?k=small+grow+light+indoor+plants+clip+on&tag={{AMAZON_TAG}})
 
@@ -76,7 +76,7 @@ Find it on Amazon: [small terracotta pots drainage hole set](https://www.amazon.
 
 ![A healthy snake plant pup growing beside its parent cutting in a small pot, no rot or yellowing](/assets/propagate-snake-plant-winter-guide/idea-07.jpg)
 
-Most winter propagation failures come down to the same three mistakes, and all of them are avoidable. The first is overwatering: a cutting in cold, wet soil rots, so water sparingly and always let the soil dry out between waterings. The second is skipping the callus step: a fresh cut put straight into water or wet soil is an open wound, and it rots from the cut upwards. The third is cold: a cutting on a freezing windowsill or in a cold draughty corner will sit there doing nothing for months, or worse, go soft and die.
+Most [winter propagation](/winter-plant-propagation-ideas-small-apartments/) failures come down to the same three mistakes, and all of them are avoidable. The first is overwatering: a cutting in cold, wet soil rots, so water sparingly and always let the soil dry out between waterings. The second is skipping the callus step: a fresh cut put straight into water or wet soil is an open wound, and it rots from the cut upwards. The third is cold: a cutting on a freezing windowsill or in a cold draughty corner will sit there doing nothing for months, or worse, go soft and die.
 
 If a cutting does start to rot, act fast: pull it out, cut away all the soft, translucent tissue until you reach firm green flesh, let the fresh cut callus for two days, and start again. You lose a week, not the cutting. And remember that winter propagation is slow by nature — eight weeks to roots is normal in December, and the plant is not failing just because it is not hurrying. Spring will speed everything up.
 

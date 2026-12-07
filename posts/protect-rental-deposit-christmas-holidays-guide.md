@@ -26,7 +26,7 @@ Find it on Amazon: [phone tripod stand small](https://www.amazon.com/s?k=phone+t
 
 ![Command hooks holding a christmas garland on a rental apartment wall with no holes or damage](/assets/protect-rental-deposit-christmas-holidays-guide/idea-02.jpg)
 
-The single biggest deposit risk at Christmas is also the most avoidable: holes in the walls. Every nail, pin and screw you put in to hang a wreath, a garland or a string of lights is a repair your landlord can charge for, and a wall full of pinholes from a dozen decorations adds up fast. Use adhesive hooks instead — the removable kind designed to peel off cleanly — for everything, from the lightest fairy light to the heaviest wreath.
+The single biggest deposit risk at Christmas is also the most avoidable: holes in the walls. Every nail, pin and screw you put in to hang a wreath, a garland or a string of lights is a repair your landlord can charge for, and a wall full of pinholes from a dozen decorations adds up fast. Use [adhesive hooks](/command-hook-christmas-decor-renters-under-20/) instead — the removable kind designed to peel off cleanly — for everything, from the lightest fairy light to the heaviest wreath.
 
 Match the hook to the weight: a light garland needs a small hook every foot or so, a heavy wreath needs a large hook rated for several kilos. Press each hook on firmly, wait the full hour the packet recommends before hanging anything, and when January comes, pull the tab straight down slowly instead of ripping it off sideways. Done right, adhesive hooks leave nothing behind — no holes, no paint pulled off, no marks at all. That is the whole point.
 
@@ -56,7 +56,7 @@ Find it on Amazon: [flameless LED pillar candles with timer](https://www.amazon.
 
 ![A doormat and shoe tray by the door of a rental apartment protecting floors from wet winter shoes](/assets/protect-rental-deposit-christmas-holidays-guide/idea-05.jpg)
 
-December floors take a beating: wet shoes from winter streets, pine needles ground into carpet, red wine at the Christmas party, and a tree stand leaking quietly for three weeks. Start at the door: a doormat inside and a shoe tray beside it, and ask guests to take their shoes off. It feels awkward the first time and normal by the second — and it stops the salt and grit that scratches wooden floors and stains carpets.
+December floors take a beating: wet shoes from winter streets, pine needles ground into carpet, red wine at the Christmas party, and a tree stand leaking quietly for three weeks. Start at the door: a [doormat](/winter-doormats-small-rentals-under-25/) inside and a shoe tray beside it, and ask guests to take their shoes off. It feels awkward the first time and normal by the second — and it stops the salt and grit that scratches wooden floors and stains carpets.
 
 For the party itself, put a cheap rug or a washable runner under the drinks table and the food table, where spills happen. If you have carpet, keep a bottle of carpet stain remover and a stack of clean cloths within reach, and deal with any spill immediately — red wine that is blotted within minutes comes out, red wine that sits overnight does not. And if your tree is real, water it over a tray, never over the floor, and check the stand daily for leaks.
 
@@ -104,7 +104,7 @@ Yes, when used correctly: choose a hook rated for the weight you are hanging, pr
 
 ### What is the most common Christmas damage in rentals?
 
-Wall damage from nails and pins is the most common, followed by carpet stains from tree water and red wine, and heat damage from candles placed directly on wooden surfaces. All three are preventable with adhesive hooks, a tray under the tree, and flameless candles or glass hurricanes.
+Wall damage from nails and pins is the most common, followed by carpet stains from tree water and red wine, and heat damage from candles placed directly on wooden surfaces. All three are preventable with adhesive hooks, a tray under the tree, and [flameless candles](/battery-christmas-candles-small-apartments-under-20/) or glass hurricanes.
 
 ### Should I tell my landlord I am putting up Christmas decorations?
 

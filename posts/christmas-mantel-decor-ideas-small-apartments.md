@@ -16,7 +16,7 @@ The ten ideas below work on any mantel-length surface, real or improvised, and n
 
 ![A lush green Christmas garland with warm fairy lights draped along a small apartment mantel shelf above a sofa](/assets/christmas-mantel-decor-ideas-small-apartments/idea-01.jpg)
 
-A garland is the mantel in miniature: one long green line that instantly says Christmas, even before anything else goes on the shelf. Drape a faux evergreen garland along the front edge of your shelf or mantel, let it swoop slightly in the middle, and weave a string of warm-white fairy lights through it. The lights do the heavy lifting after dark — they make the whole corner of the room glow — and battery-operated lights mean no trailing cables and no plug to hunt for.
+A garland is the mantel in miniature: one long green line that instantly says Christmas, even before anything else goes on the shelf. Drape a faux evergreen garland along the front edge of your shelf or mantel, let it swoop slightly in the middle, and weave a string of warm-white fairy lights through it. The lights do the heavy lifting after dark — they make the whole corner of the room glow — and [battery-operated lights](/battery-christmas-lights-rentals-under-20/) mean no trailing cables and no plug to hunt for.
 
 Choose a garland that matches your space: a slim one for a narrow shelf, a full one for a wide console. Fluff the branches out when you unbox it — a squashed garland looks sad, a fluffed one looks twice as expensive. If your garland is plain, tuck in a few pinecones or a sprig of eucalyptus for texture. Command hooks or small adhesive clips hold it in place with no damage, and it comes down in January without a trace.
 
@@ -26,7 +26,7 @@ Find it on Amazon: [pre-lit christmas garland battery operated](https://www.amaz
 
 ![Christmas stockings hanging from a white floating shelf mantel in a small apartment living room with garland](/assets/christmas-mantel-decor-ideas-small-apartments/idea-02.jpg)
 
-Stockings are the heart of a mantel, and they do not need a real fireplace to hang from. A simple floating shelf — or even a sturdy picture ledge — becomes a faux mantel the moment you hang stockings from its front edge with small stocking holders or adhesive hooks. Each stocking gets its own holder, spaced evenly along the shelf, and the garland draped behind them finishes the picture.
+[Stockings](/renter-friendly-christmas-stockings-under-25/) are the heart of a mantel, and they do not need a real fireplace to hang from. A simple floating shelf — or even a sturdy picture ledge — becomes a faux mantel the moment you hang stockings from its front edge with small stocking holders or adhesive hooks. Each stocking gets its own holder, spaced evenly along the shelf, and the garland draped behind them finishes the picture.
 
 This is the single most renter-friendly mantel idea there is: a floating shelf held by two screws in plasterboard, or a tension-rod trick on an existing shelf, and the whole display is up in ten minutes. Pick stockings in one colour family so the row reads as a set — cream and red, or all cream with different textures — and keep the holders weighted so a full stocking does not pull the shelf forward. If you have no shelf at all, a [stocking holder](/christmas-stocking-holders-no-mantel/) weighted with a book works on any flat surface.
 
@@ -66,9 +66,9 @@ Find it on Amazon: [miniature christmas village houses lighted](https://www.amaz
 
 ![Dried orange slices and cinnamon sticks tied with twine along a christmas garland on a small apartment mantel](/assets/christmas-mantel-decor-ideas-small-apartments/idea-06.jpg)
 
-The cheapest mantel decoration is also one of the prettiest: dried orange slices and cinnamon sticks, tied with twine and tucked into the garland. The oranges dry to a translucent amber that glows when the fairy lights hit it, the cinnamon adds a scent that no candle can match, and the whole thing costs less than a coffee. Slice oranges thin, dry them low and slow in the oven, and thread them onto twine with a few cinnamon sticks bundled in threes.
+The cheapest mantel decoration is also one of the prettiest: [dried orange slices](/dry-citrus-flowers-winter-decor-guide/) and cinnamon sticks, tied with twine and tucked into the garland. The oranges dry to a translucent amber that glows when the fairy lights hit it, the cinnamon adds a scent that no candle can match, and the whole thing costs less than a coffee. Slice oranges thin, dry them low and slow in the oven, and thread them onto twine with a few cinnamon sticks bundled in threes.
 
-This is the mantel idea for people who like their Christmas to smell like Christmas. The slices last the whole season if they are fully dried, and they compost afterwards — no storage, no landfill, no January box to find room for. Hang a short strand of them from the front of the shelf like bunting, or scatter them along the top of the garland. Either way, they add the handmade, homespun note that makes a small-space mantel feel personal rather than shop-bought.
+This is the mantel idea for people who like their Christmas to [smell like Christmas](/renter-friendly-christmas-scent-ideas/). The slices last the whole season if they are fully dried, and they compost afterwards — no storage, no landfill, no January box to find room for. Hang a short strand of them from the front of the shelf like bunting, or scatter them along the top of the garland. Either way, they add the handmade, homespun note that makes a small-space mantel feel personal rather than shop-bought.
 
 Find it on Amazon: [dried orange slices for christmas decor](https://www.amazon.com/s?k=dried+orange+slices+christmas+decor&tag={{AMAZON_TAG}})
 
@@ -96,7 +96,7 @@ Find it on Amazon: [eucalyptus garland christmas mantel](https://www.amazon.com/
 
 ![Two wooden nutcracker figurines standing at each end of a small apartment christmas mantel shelf](/assets/christmas-mantel-decor-ideas-small-apartments/idea-09.jpg)
 
-Height at the ends is what stops a mantel from looking flat. A pair of nutcrackers — one at each end of the shelf — frames the whole display like bookends, and their height draws the eye up to the mirror or print above. Nutcrackers are the classic choice, but any tall figurine works: a wooden reindeer, a ceramic angel, a pair of bottle-brush trees in different heights.
+Height at the ends is what stops a mantel from looking flat. A pair of [nutcrackers](/nutcracker-decor-small-apartments-under-25/) — one at each end of the shelf — frames the whole display like bookends, and their height draws the eye up to the mirror or print above. Nutcrackers are the classic choice, but any tall figurine works: a wooden reindeer, a ceramic angel, a pair of bottle-brush trees in different heights.
 
 The trick is symmetry without matching exactly: two pieces of similar height and weight at the ends, different enough to be interesting, similar enough to balance. Keep them at the very ends so they do not crowd the centrepiece, and make sure they are stable — a nutcracker knocked off a narrow shelf is a broken nutcracker, so a small adhesive dot underneath is cheap insurance. One good pair, bought once, comes out every December for years.
 

@@ -18,7 +18,7 @@ Every pick in this roundup is a generic, easy-to-find style that regularly sells
 
 This is the rental workhorse. A fine copper wire strung with tiny warm-white LEDs bends around anything — a bookshelf edge, a mirror frame, a headboard, the rim of a bowl of pinecones — and holds its shape without a single hook or nail. Because the wire is nearly invisible, the lights appear to float, which looks far more expensive than a sub-$20 string has any right to.
 
-Tuck the small battery pack behind books or inside a basket and nobody will ever see it. One string across a mantel or around a tabletop tree is usually enough for a small living room, and the gentle glow doubles as evening mood lighting long after Christmas. [Shop warm white copper wire fairy lights battery operated](https://www.amazon.com/s?k=warm+white+copper+wire+fairy+lights+battery+operated&tag={{AMAZON_TAG}})
+Tuck the small battery pack behind books or inside a basket and nobody will ever see it. One string across a [mantel](/christmas-mantel-decor-ideas-small-apartments/) or around a tabletop tree is usually enough for a small living room, and the gentle glow doubles as evening mood lighting long after Christmas. [Shop warm white copper wire fairy lights battery operated](https://www.amazon.com/s?k=warm+white+copper+wire+fairy+lights+battery+operated&tag={{AMAZON_TAG}})
 
 ### 2. Curtain fairy lights with a remote timer
 
@@ -32,9 +32,9 @@ Choose a set with a remote and timer so you can switch it from the sofa and let 
 
 ![Pre-lit battery pine garland with warm lights draped along a rental mantel with cream candles](/assets/battery-christmas-lights-rentals-under-20/idea-03.jpg)
 
-A pre-lit garland gives you greenery and glow in one purchase, which matters when storage space is a single closet. Drape it along a mantel, over a door frame on removable hooks, down the centre of a dining table, or around a TV stand to soften all that black plastic. The battery pack hides easily inside the foliage.
+A pre-lit garland gives you greenery and glow in one purchase, which matters when storage space is a single closet. Drape it along a mantel, over a door frame on [removable hooks](/command-hook-christmas-decor-renters-under-20/), down the centre of a dining table, or around a TV stand to soften all that black plastic. The battery pack hides easily inside the foliage.
 
-Look for mixed pine and eucalyptus-style leaves rather than shiny tinsel versions; matte greenery photographs better and suits a cream and sage palette. Because there is no cord, you can run it along a hallway console or stair banister where an outlet would never reach. [Shop battery operated pre-lit Christmas garland](https://www.amazon.com/s?k=battery+operated+pre+lit+christmas+garland&tag={{AMAZON_TAG}})
+Look for mixed pine and eucalyptus-style leaves rather than shiny tinsel versions; matte greenery photographs better and suits a cream and sage palette. Because there is no cord, you can run it along a hallway console or stair [banister](/renter-friendly-christmas-staircase-decor-ideas/) where an outlet would never reach. [Shop battery operated pre-lit Christmas garland](https://www.amazon.com/s?k=battery+operated+pre+lit+christmas+garland&tag={{AMAZON_TAG}})
 
 ### 4. Pre-lit battery Christmas wreath
 
@@ -72,7 +72,7 @@ Clean the glass first so the cups grip properly, and press them on firmly on a m
 
 ![Mason jars with battery fairy lights glowing on a small rental dining table with greenery](/assets/battery-christmas-lights-rentals-under-20/idea-08.jpg)
 
-Sometimes the best Christmas light is one you put inside something you already own. Cork-shaped battery inserts drop into empty wine bottles, and short fairy strings coil into mason jars, glass vases or a large hurricane candle holder. Group three at different heights on a dining table, sideboard or windowsill and you have a centrepiece for the price of the lights alone.
+Sometimes the best Christmas light is one you put inside something you already own. Cork-shaped battery inserts drop into empty wine bottles, and short fairy strings coil into mason jars, glass vases or a large hurricane [candle holder](/winter-candle-holders-small-apartments-under-25/). Group three at different heights on a dining table, sideboard or windowsill and you have a centrepiece for the price of the lights alone.
 
 This is the pick for renters who hate hanging anything: nothing touches the walls, everything packs into a shoebox in January, and the jars go back to holding flowers. Warm white through amber or green glass looks especially rich against cream table linen. [Shop battery fairy lights for mason jars and bottles](https://www.amazon.com/s?k=battery+fairy+lights+mason+jars+bottles&tag={{AMAZON_TAG}})
 
@@ -80,7 +80,7 @@ This is the pick for renters who hate hanging anything: nothing touches the wall
 
 ![Battery clip string lights holding Christmas cards along a rental apartment wall](/assets/battery-christmas-lights-rentals-under-20/idea-09.jpg)
 
-Christmas cards deserve better than a pile on the counter, and clip string lights display them while lighting the wall at the same time. Each bulb has a small clear clip for a card, photo or paper ornament. Hang the string from two removable adhesive hooks above a desk, along a hallway, or over a bed, and let the cards become the decoration.
+[Christmas cards](/renter-friendly-christmas-card-display-ideas/) deserve better than a pile on the counter, and clip string lights display them while lighting the wall at the same time. Each bulb has a small clear clip for a card, photo or paper ornament. Hang the string from two removable adhesive hooks above a desk, along a hallway, or over a bed, and let the cards become the decoration.
 
 It is a lovely solution for small apartments because it uses vertical wall space that would otherwise sit empty, and it grows as cards arrive through December. After the holidays, swap in photos or prints and keep the glow going all year. [Shop battery operated clip string lights for photos](https://www.amazon.com/s?k=battery+operated+clip+string+lights+photos&tag={{AMAZON_TAG}})
 

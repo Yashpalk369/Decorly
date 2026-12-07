@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🧺
 ---
 
-Most renters do not have a laundry room. They have a laundry closet, a machine squeezed into a kitchen corner, a shared laundry in the basement, or a launderette down the street. What they all share is the same problem: detergent bottles, drying racks, pegs, stain remover and clean laundry with nowhere to live, so the whole area becomes a cluttered corner that makes wash day feel like a chore. The fix is not a renovation — it is a system built from freestanding, removable pieces that cost little and leave no trace.
+Most renters do not have a laundry room. They have a laundry [closet](/organize-small-apartment-closet-budget-guide/), a machine squeezed into a kitchen corner, a shared laundry in the basement, or a launderette down the street. What they all share is the same problem: detergent bottles, drying racks, pegs, stain remover and clean laundry with nowhere to live, so the whole area becomes a cluttered corner that makes wash day feel like a chore. The fix is not a renovation — it is a system built from freestanding, removable pieces that cost little and leave no trace.
 
 This guide walks through the whole job in seven steps, from measuring your space to building a routine that keeps it tidy. Every step is renter-safe: no drilling, no screws, no adhesive that damages paint, and everything moves with you when your lease ends. Budget for the whole project is under $50 if you buy everything new, and much less if you already own a basket or two.
 
@@ -46,7 +46,7 @@ Find it on Amazon: [over washing machine storage shelf freestanding](https://www
 
 ![Three labelled laundry baskets for lights, darks and delicates in a small rental laundry area](/assets/organize-rental-laundry-area-budget-guide/idea-04.jpg)
 
-Sorting laundry is the step most people skip, and it is the step that saves the most time — because a pre-sorted pile means you can start a wash the moment you have a full load, instead of sorting a mountain on wash day. The system is three baskets: lights, darks, and delicates. Each basket lives in the laundry area or the bedroom, and dirty clothes go straight into the right one. When a basket is full, that is a wash.
+Sorting laundry is the step most people skip, and it is the step that saves the most time — because a pre-sorted pile means you can start a wash the moment you have a full load, instead of sorting a mountain on wash day. The system is three [baskets](/woven-storage-baskets-small-rentals-under-25/): lights, darks, and delicates. Each basket lives in the laundry area or the bedroom, and dirty clothes go straight into the right one. When a basket is full, that is a wash.
 
 Three slim baskets fit where one big basket does not, and stackable or folding baskets work in the tightest corners. Label them, because the system only works if everyone in the flat uses it. The payoff is real: no more pink whites, no more re-washing, and wash day becomes loading the machine instead of a sorting session.
 

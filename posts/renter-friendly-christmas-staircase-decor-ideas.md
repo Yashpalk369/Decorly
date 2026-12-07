@@ -10,7 +10,7 @@ motif: 🎄
 
 A staircase is the first thing guests see when they walk into many rental homes, and at Christmas it is prime decorating real estate: a long banister, a row of spindles, a newel post, and a run of steps just waiting for a little greenery and glow. The catch, as every renter knows, is that you cannot drill into the wall, hammer nails into the banister, or glue anything to painted woodwork without risking your deposit. The good news is that you do not need to. Christmas staircase decor is naturally renter-friendly, because almost everything festive can be draped, tied, looped, or held with removable hooks.
 
-These ten ideas are budget-first and completely deposit-safe: draped faux garland, battery fairy lights, ribbon bows, stockings tied on with ribbon, and lanterns that simply sit on the steps. Nothing here needs a drill, a nail, or a landlord's permission, and everything comes down in January in about fifteen minutes, leaving the staircase exactly as you found it. Most ideas cost under $25, several reuse things you may already own, and they layer beautifully together if you want the full look. Start with one garland and a string of lights, then add bows or stockings until it feels like Christmas.
+These ten ideas are budget-first and completely deposit-safe: draped faux garland, [battery fairy lights](/battery-christmas-lights-rentals-under-20/), ribbon bows, stockings tied on with ribbon, and lanterns that simply sit on the steps. Nothing here needs a drill, a nail, or a landlord's permission, and everything comes down in January in about fifteen minutes, leaving the staircase exactly as you found it. Most ideas cost under $25, several reuse things you may already own, and they layer beautifully together if you want the full look. Start with one garland and a string of lights, then add bows or [stockings](/renter-friendly-christmas-stockings-under-25/) until it feels like Christmas.
 
 ### 1. Drape a faux pine garland in soft swags
 
@@ -36,7 +36,7 @@ Shop this style: [battery operated warm white fairy lights with timer on Amazon]
 
 ![Oversized terracotta and cream ribbon bows tied along a Christmas staircase banister](/assets/renter-friendly-christmas-staircase-decor-ideas/idea-03.jpg)
 
-Ribbon is the cheapest way to make a plain garland look styled, and bows need nothing but a knot. Tie oversized bows at each swag point along the banister — where the garland dips and rises — using wide wired ribbon in terracotta, cream, sage, or classic red. Wired edges hold their shape all season, so the bows stay perky instead of drooping by Boxing Day. Leave the tails long and let them cascade down the spindles for that generous, layered look you see in magazines.
+Ribbon is the cheapest way to make a plain garland look styled, and bows need nothing but a knot. Tie oversized bows at each swag point along the banister — where the garland dips and rises — using wide wired ribbon in terracotta, cream, sage, or classic red. Wired edges hold their shape all season, so the bows stay perky instead of drooping by [Boxing Day](/host-boxing-day-gathering-small-rental-guide/). Leave the tails long and let them cascade down the spindles for that generous, layered look you see in magazines.
 
 A single roll of ribbon makes six to eight large bows, so this whole idea often costs less than a takeaway coffee. No bows in your skill set? Pre-tied bows with twist ties loop straight onto the garland in seconds, and come off just as fast.
 
@@ -46,7 +46,7 @@ Shop this style: [wide wired Christmas ribbon for bows on Amazon](https://www.am
 
 ![Christmas stockings hanging from a staircase banister tied with cream ribbon](/assets/renter-friendly-christmas-staircase-decor-ideas/idea-04.jpg)
 
-No fireplace? No problem — the staircase banister is arguably a better stocking rail than a mantel, because everyone sees it and there is room for the whole household. Instead of stocking holders or nails, thread a length of ribbon or twine through each stocking's hanging loop and tie it around the handrail or a spindle. The ribbon becomes part of the decoration, especially if you match it to your bows, and the stockings hang at slightly varied heights for a relaxed, homely feel.
+No fireplace? No problem — the staircase banister is arguably a better stocking rail than a [mantel](/christmas-mantel-decor-ideas-small-apartments/), because everyone sees it and there is room for the whole household. Instead of stocking holders or nails, thread a length of ribbon or twine through each stocking's hanging loop and tie it around the handrail or a spindle. The ribbon becomes part of the decoration, especially if you match it to your bows, and the stockings hang at slightly varied heights for a relaxed, homely feel.
 
 This is also a lovely solution in a small rental where wall space is precious: the stockings decorate a surface that would otherwise sit empty all December. Keep them clear of the steps themselves so nobody catches a toe on the way down with a mug of tea.
 
@@ -106,7 +106,7 @@ Shop this style: [plaid Christmas throw blanket on Amazon](https://www.amazon.co
 
 ![Dried orange slice and wooden bead garland draped along a Christmas staircase banister](/assets/renter-friendly-christmas-staircase-decor-ideas/idea-10.jpg)
 
-For a handmade, budget-friendly finish, drape a garland of dried orange slices, cinnamon sticks, and wooden beads along the handrail. It hangs from a couple of command hooks or ribbon ties, weighs almost nothing, and smells faintly of Christmas every time you pass. The amber citrus and natural wood tones pair perfectly with cream and sage, and the look is charmingly old-fashioned next to twinkling fairy lights. Buy one ready-made, or make your own: slice oranges thinly, dry them low and slow in the oven, and thread them with beads on twine.
+For a handmade, budget-friendly finish, drape a garland of [dried orange slices](/dry-citrus-flowers-winter-decor-guide/), cinnamon sticks, and wooden beads along the handrail. It hangs from a couple of command hooks or ribbon ties, weighs almost nothing, and smells faintly of Christmas every time you pass. The amber citrus and natural wood tones pair perfectly with cream and sage, and the look is charmingly old-fashioned next to twinkling fairy lights. Buy one ready-made, or make your own: slice oranges thinly, dry them low and slow in the oven, and thread them with beads on twine.
 
 Because it is flat and light, this garland stores in an envelope-sized box and will not shed needles or scratch paint. It is also a sweet weekend project with kids or flatmates when the December budget is feeling tight.
 

@@ -8,7 +8,7 @@ hero: hero-olive
 motif: 🍃
 ---
 
-Winter is already the hardest season for the plants sharing your rental. Days are short, the sun sits low, heated air dries everything out, and the one bright windowsill is probably doing triple duty. Then a quiet layer of household dust settles over every leaf, dimming the little light your plants do get. Learning how to clean houseplant leaves in winter is one of the cheapest, fastest ways to help them through to spring — no new grow lights, no repotting, and nothing your landlord could object to.
+Winter is already the hardest season for the plants sharing your rental. Days are short, the sun sits low, heated air dries everything out, and the one bright windowsill is probably doing triple duty. Then a quiet layer of household dust settles over every leaf, dimming the little light your plants do get. Learning how to clean houseplant leaves in winter is one of the cheapest, fastest ways to help them through to spring — no new [grow lights](/grow-lights-dark-winter-apartments-under-25/), no repotting, and nothing your landlord could object to.
 
 This guide is built for small, budget-first apartments. You need a soft cloth, lukewarm water, and maybe a brush you already own. Work through the eight steps below plant by plant, go gently, and your monstera, pothos, calathea, and rubber plant will photosynthesize better, look instantly fresher, and give you a free pest check at the same time.
 
@@ -32,7 +32,7 @@ If you want one small upgrade, a dedicated [plant mister spray bottle](https://w
 
 ![Hands supporting a large leaf from underneath while wiping it with a damp cream cloth](/assets/clean-houseplant-leaves-winter-guide/idea-03.jpg)
 
-For monstera, fiddle leaf fig, rubber plant, bird of paradise, and other big-leafed plants, hand-wiping is the gold standard. Dampen your cloth with lukewarm water and wring it nearly dry. Slide one hand under the leaf to support it flat, then wipe the top surface gently from the stem outward with the other hand, following the direction of the leaf. Supporting the leaf matters: pressing down on an unsupported leaf can tear it or snap its stem, especially when winter growth is brittle.
+For monstera, [fiddle leaf fig](/keep-fiddle-leaf-fig-alive-winter-guide/), rubber plant, bird of paradise, and other big-leafed plants, hand-wiping is the gold standard. Dampen your cloth with lukewarm water and wring it nearly dry. Slide one hand under the leaf to support it flat, then wipe the top surface gently from the stem outward with the other hand, following the direction of the leaf. Supporting the leaf matters: pressing down on an unsupported leaf can tear it or snap its stem, especially when winter growth is brittle.
 
 Work one leaf at a time and rinse or refold the cloth as it picks up grime, so you are lifting dust off rather than smearing it around. A fresh [microfiber cloth pack](https://www.amazon.com/s?k=microfiber+cloths+pack&tag={{AMAZON_TAG}}) means you can swap to a clean one halfway through a big plant. When you finish, the leaf should look naturally glossy — if it still looks dull, a second pass with a clean, barely damp cloth usually does it.
 
@@ -40,7 +40,7 @@ Work one leaf at a time and rinse or refold the cloth as it picks up grime, so y
 
 ![Hands rinsing a small potted pothos under lukewarm water in a cozy apartment sink](/assets/clean-houseplant-leaves-winter-guide/idea-04.jpg)
 
-Plants with many small leaves — pothos, philodendron, spider plants, ferns — are tedious to wipe one by one. Instead, carry them to the kitchen sink or shower and rinse them with a gentle stream of lukewarm water, tilting the pot so water runs over the foliage rather than flooding the soil. Lukewarm is the key word: cold water can shock tropical leaves and leave marks, while hot water can scald them.
+Plants with many small leaves — [pothos](/pothos-care-ideas-small-apartments/), philodendron, spider plants, ferns — are tedious to wipe one by one. Instead, carry them to the kitchen sink or shower and rinse them with a gentle stream of lukewarm water, tilting the pot so water runs over the foliage rather than flooding the soil. Lukewarm is the key word: cold water can shock tropical leaves and leave marks, while hot water can scald them.
 
 Cover the soil surface with your hand or a plastic bag if you do not want to water the plant at the same time, since winter soil dries slowly and overwatering is the season's biggest killer. Let the plant drip-dry in the sink for ten minutes before returning it to its spot. A [gentle shower head attachment](https://www.amazon.com/s?k=handheld+shower+head+gentle+spray&tag={{AMAZON_TAG}}) makes this easier in a rental bathroom, and it unscrews cleanly when you move out.
 
@@ -48,7 +48,7 @@ Cover the soil surface with your hand or a plastic bag if you do not want to wat
 
 ![Soft makeup brush dusting small succulent leaves on a cozy windowsill](/assets/clean-houseplant-leaves-winter-guide/idea-05.jpg)
 
-Some leaves should never get wet. African violets, fuzzy-leafed plants, and many succulents trap moisture against their surface, which invites rot and ugly water spots in cool winter rooms. For these, dust dry with a very soft brush, sweeping gently from the center of the plant outward so dust falls away instead of settling deeper into the rosette.
+Some leaves should never get wet. African violets, fuzzy-leafed plants, and many [succulents](/winter-succulent-care-ideas-small-apartments/) trap moisture against their surface, which invites rot and ugly water spots in cool winter rooms. For these, dust dry with a very soft brush, sweeping gently from the center of the plant outward so dust falls away instead of settling deeper into the rosette.
 
 A clean, dedicated [soft makeup brush set](https://www.amazon.com/s?k=soft+makeup+brushes+set&tag={{AMAZON_TAG}}) is perfect for this and costs only a few dollars — just label one brush for plants so it never goes back into your makeup bag. For cacti, a puff of air from a [camera air blower](https://www.amazon.com/s?k=camera+air+blower+dust&tag={{AMAZON_TAG}}) clears dust from between spines without risking your fingers. Dry brushing will not remove sticky grime, but for these plants it is the safe, correct method.
 
@@ -72,7 +72,7 @@ Plain lukewarm water on a soft cloth is genuinely all most plants need. If a lea
 
 ![Freshly cleaned glossy houseplants grouped near a bright winter window in a cozy small apartment](/assets/clean-houseplant-leaves-winter-guide/idea-08.jpg)
 
-One deep clean helps, but a light routine carries plants through the whole season. In winter, wipe or rinse your plants every two to four weeks — more often if you cook a lot, burn candles, or share the space with a shedding pet. Tie it to something you already do, like the first weekend of the month, so it actually happens. Each session only takes a few minutes per plant once the supplies live together in one spot.
+One [deep clean](/december-deep-clean-small-apartment-guide/) helps, but a light routine carries plants through the whole season. In winter, wipe or rinse your plants every two to four weeks — more often if you cook a lot, burn candles, or share the space with a shedding pet. Tie it to something you already do, like the first weekend of the month, so it actually happens. Each session only takes a few minutes per plant once the supplies live together in one spot.
 
 While you are at it, rotate each pot a quarter turn so all sides take turns facing the window, and nudge plants as close to the glass as cold drafts allow. Clean leaves plus even light is the whole winter formula. If a corner is simply too dark, a small [LED grow light bulb](https://www.amazon.com/s?k=led+grow+light+bulb&tag={{AMAZON_TAG}}) in an existing lamp is a renter-friendly boost that pairs perfectly with freshly cleaned foliage. By spring, your plants will be ready to grow instead of spending weeks recovering.
 

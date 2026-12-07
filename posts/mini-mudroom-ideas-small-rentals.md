@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🧥
 ---
 
-No entryway? No problem. A mudroom is not a room — it is a system, and a system can live in one square metre of hallway, a strip of wall beside the front door, or even a corner of the living room. In winter, that system earns its keep: wet coats, slushy boots, dripping umbrellas, hats, gloves and scarves all arrive at once, and without a place to land they spread through the whole flat within a week.
+No [entryway](/renter-friendly-entryway-ideas-small-apartments/)? No problem. A mudroom is not a room — it is a system, and a system can live in one square metre of hallway, a strip of wall beside the front door, or even a corner of the living room. In winter, that system earns its keep: wet coats, slushy boots, dripping umbrellas, hats, gloves and scarves all arrive at once, and without a place to land they spread through the whole flat within a week.
 
 The good news for renters is that a mini mudroom needs no drilling, no built-ins and no landlord permission. Every idea below is freestanding, adhesive or over-door, so the wall stays untouched and the deposit stays safe. They are also cheap — most of them cost less than a takeaway — and they work together, so start with the two or three that solve your worst mess and add the rest as the slush season bites. If you want the wider winter picture, our [winter entryway ideas](/small-apartment-winter-entryway-ideas/) cover the cozy side of the same hallway.
 
@@ -48,7 +48,7 @@ Mount the rail at a height everyone in the flat can reach, and space the pegs 15
 
 ![Narrow bench with storage baskets underneath in a small rental entryway](/assets/mini-mudroom-ideas-small-rentals/idea-05.jpg)
 
-Sitting down to pull on winter boots is not a luxury — it is the difference between boots going on properly and being kicked off in the hallway. A bench no deeper than 30 cm with baskets underneath gives you a seat and a home for hats, gloves and scarves in one piece of furniture, and in a small rental that double duty is everything.
+Sitting down to pull on winter boots is not a luxury — it is the difference between boots going on properly and being kicked off in the hallway. A bench no deeper than 30 cm with [baskets](/woven-storage-baskets-small-rentals-under-25/) underneath gives you a seat and a home for hats, gloves and scarves in one piece of furniture, and in a small rental that double duty is everything.
 
 Look for a bench with an open base or slatted shelf rather than a closed cupboard, so damp gear gets airflow and dries instead of turning musty. The baskets are the key detail: one for hats and gloves, one for scarves, one for the dog lead and umbrella odds and ends. Shop [narrow entryway benches](https://www.amazon.com/s?k=narrow+entryway+bench+with+storage+baskets&tag={{AMAZON_TAG}}) and [woven storage baskets](https://www.amazon.com/s?k=woven+storage+baskets+for+entryway&tag={{AMAZON_TAG}}) that slide easily in and out of the space underneath.
 

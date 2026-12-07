@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🍪
 ---
 
-A Christmas cookie decorating station sounds like something that needs a farmhouse island, a spare dining table and a pantry full of matching jars. In a small kitchen, it needs something better: a plan. With one cleared counter run, a tray to corral the mess and toppings portioned before the first cookie comes out of the oven, even a galley kitchen or studio corner can host a proper decorating session without icing ending up on the sofa, the floor and every door handle you own.
+A Christmas cookie decorating station sounds like something that needs a farmhouse island, a spare dining table and a pantry full of matching jars. In a [small kitchen](/small-apartment-kitchen-decor-ideas-renters/), it needs something better: a plan. With one cleared counter run, a tray to corral the mess and toppings portioned before the first cookie comes out of the oven, even a galley kitchen or studio corner can host a proper decorating session without icing ending up on the sofa, the floor and every door handle you own.
 
 The secret is working in zones: plain cookies in one, icing and toppings in another, finished cookies drying in a third. Everything is renter-friendly, needs no screws or new furniture, and mostly uses trays, bowls and baking sheets you already own.
 
@@ -24,7 +24,7 @@ Put displaced items in one box so they do not creep back. If counters are very s
 
 ![Washable cream table runner and tray protecting a small kitchen counter during cookie decorating](/assets/christmas-cookie-decorating-station-small-kitchen-guide/idea-02.jpg)
 
-Cookie decorating is joyful and sticky in equal measure, so protect the surface before you start. A washable table runner, a large tea towel, parchment paper or a silicone baking mat under each person's spot catches drips, stray sprinkles and food colouring before they reach rental counters or a landlord's wooden table. Light colours look festive against terracotta and sage kitchen tones, but choose something you will not mourn if it takes a red icing stain.
+Cookie decorating is joyful and sticky in equal measure, so protect the surface before you start. A washable [table runner](/christmas-table-runners-small-apartments-under-25/), a large tea towel, parchment paper or a silicone baking mat under each person's spot catches drips, stray sprinkles and food colouring before they reach rental counters or a landlord's wooden table. Light colours look festive against terracotta and sage kitchen tones, but choose something you will not mourn if it takes a red icing stain.
 
 Trays are even better: one rimmed baking sheet per decorator defines their territory, stops sprinkles rolling away and makes cleanup one trip to the sink. [Shop rimmed baking sheet trays for cookie decorating](https://www.amazon.com/s?k=rimmed+baking+sheet+tray+cookie+decorating&tag={{AMAZON_TAG}})
 
@@ -72,7 +72,7 @@ Move finished cookies on their tray, not one by one, and let royal icing dry sev
 
 ![Cozy small Christmas kitchen with cookie decorating station garland and warm string lights](/assets/christmas-cookie-decorating-station-small-kitchen-guide/idea-08.jpg)
 
-Now the fun layer: a sprig of greenery along the backsplash, a small garland or string of warm lights above the station, a candle well away from paper and piping bags. Keep decor vertical and at the edges so it frames the station without stealing work space, and use removable adhesive hooks rather than nails so your deposit stays safe. A tiny tabletop tree or bowl of oranges and pinecones reads Christmas without clutter.
+Now the fun layer: a sprig of greenery along the backsplash, a small garland or string of warm lights above the station, a candle well away from paper and piping bags. Keep decor vertical and at the edges so it frames the station without stealing work space, and use removable [adhesive hooks](/command-hook-christmas-decor-renters-under-20/) rather than nails so your deposit stays safe. A tiny tabletop tree or bowl of oranges and pinecones reads Christmas without clutter.
 
 Agree the reset first: trays to the sink, toppings back into tubs, base layer shaken out then washed. Five planned minutes beats an hour of sticky archaeology later on. [Shop removable adhesive hooks for Christmas garland](https://www.amazon.com/s?k=removable+adhesive+hooks+christmas+garland&tag={{AMAZON_TAG}})
 

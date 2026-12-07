@@ -8,7 +8,7 @@ hero: hero-sage
 motif: 🛏️
 ---
 
-Christmas visitors are wonderful right up until bedtime, when a small rental with no spare room suddenly has to sleep one or two extra people. The sofa looks too short, the floor looks too hard, and nobody wants to be the guest who wakes up stiff on Boxing Day. The good news is that a proper guest bed does not need a spare room, a permanent bed frame or a landlord's permission — it needs a clear patch of floor, a decent temporary base and bedding that makes the whole thing feel intentional rather than improvised.
+Christmas visitors are wonderful right up until bedtime, when a small rental with no spare room suddenly has to sleep one or two extra people. The sofa looks too short, the floor looks too hard, and nobody wants to be the guest who wakes up stiff on [Boxing Day](/host-boxing-day-gathering-small-rental-guide/). The good news is that a proper guest bed does not need a spare room, a permanent bed frame or a landlord's permission — it needs a clear patch of floor, a decent temporary base and bedding that makes the whole thing feel intentional rather than improvised.
 
 This guide builds that bed step by step, renter-friendly and budget-first: everything is freestanding, foldable or adhesive, nothing is drilled, painted or fixed to a wall, and the whole setup packs away into a cupboard or under your own bed when your visitors go home. Start a few days before they arrive if you can, test the bed yourself for ten minutes, and you will host Christmas without anyone sleeping badly — including you.
 
@@ -72,7 +72,7 @@ Over-door hooks on the living-room or bathroom door give coats and tomorrow's cl
 
 ![Cozy Christmas guest bed corner with fairy lights and a small wreath in a rental](/assets/create-guest-bed-small-rental-christmas-guide/idea-08.jpg)
 
-Finally, make it feel like Christmas rather than overflow. A short string of warm fairy lights along the screen or headboard wall, a small wreath or garland nearby, a folded towel and a wrapped chocolate or handwritten note on the pillow — these cost almost nothing and tell your visitors the bed was made for them, not despite them. Keep scents gentle and flames out of the sleeping corner; battery candles give the glow without the worry near bedding.
+Finally, make it feel like Christmas rather than overflow. A short string of warm [fairy lights](/battery-christmas-lights-rentals-under-20/) along the screen or headboard wall, a small wreath or garland nearby, a folded towel and a wrapped chocolate or handwritten note on the pillow — these cost almost nothing and tell your visitors the bed was made for them, not despite them. Keep scents gentle and flames out of the sleeping corner; [battery candles](/battery-christmas-candles-small-apartments-under-20/) give the glow without the worry near bedding.
 
 Then plan the reset, because a guest bed in a living room only works if the room comes back each morning. Agree that bedding folds onto the sofa or into a basket after breakfast, the air mattress either deflates or stands on its side behind the screen, and the corner becomes living space again until bedtime. That daily rhythm is what makes a small rental feel spacious even with extra people in it. Shop [warm white fairy lights](https://www.amazon.com/s?k=warm+white+battery+fairy+lights&tag={{AMAZON_TAG}}) and [battery flameless candles](https://www.amazon.com/s?k=battery+flameless+candles+warm+glow&tag={{AMAZON_TAG}}) for a safe festive glow.
 

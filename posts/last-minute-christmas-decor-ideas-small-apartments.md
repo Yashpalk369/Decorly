@@ -10,7 +10,7 @@ motif: 🎄
 
 It is December, the calendar is suddenly very close to Christmas, and your small apartment still looks exactly as it did in October. Do not panic, and do not buy a seven-foot tree that will block the only walkway to the kitchen. Last-minute Christmas decor for a small apartment works best when it is concentrated: one glowing focal point, a few soft textile swaps, and small festive touches in the places your eye already lands — the sofa, the doorway, the windowsill and the coffee table.
 
-Every idea below is renter-friendly and budget-first. Nothing needs drilling, nothing leaves marks, and almost everything folds, rolls or stacks flat for storage in January, which matters when your whole seasonal cupboard is one box under the bed. Start with two or three ideas tonight — a mini tree, fairy lights and cushion covers will change the room in under an hour — then add the rest over the weekend as time and money allow.
+Every idea below is renter-friendly and budget-first. Nothing needs drilling, nothing leaves marks, and almost everything folds, rolls or stacks flat for storage in January, which matters when your whole seasonal cupboard is one box [under the bed](/under-bed-storage-small-apartments-under-25/). Start with two or three ideas tonight — a mini tree, fairy lights and cushion covers will change the room in under an hour — then add the rest over the weekend as time and money allow.
 
 ### 1. A Mini Tabletop Christmas Tree
 
@@ -26,7 +26,7 @@ Keep the decoration edited so the little tree looks intentional rather than over
 
 Garland does the work of a tree along a line your apartment already has. Drape it over the top of a bookshelf, along a curtain rod, across a headboard or around a doorway, and you get greenery, texture and a place to tuck in lights without using a single centimetre of floor. In a rental, removable adhesive hooks or simply resting the garland on top of furniture keeps every wall untouched.
 
-Choose a garland with a little fullness and mixed foliage rather than flat plastic pine, then weave in one strand of warm fairy lights and a few pinecones or dried orange slices for depth. Let the ends hang slightly unevenly — perfectly symmetrical garland looks like a shop display, while a gentle drape looks like home. Shop [artificial Christmas garland](https://www.amazon.com/s?k=artificial+christmas+garland+for+mantel&tag={{AMAZON_TAG}}) and [removable adhesive hooks](https://www.amazon.com/s?k=removable+adhesive+hooks+for+garland&tag={{AMAZON_TAG}}) rated for the garland's weight.
+Choose a garland with a little fullness and mixed foliage rather than flat plastic pine, then weave in one strand of warm fairy lights and a few pinecones or [dried orange slices](/dry-citrus-flowers-winter-decor-guide/) for depth. Let the ends hang slightly unevenly — perfectly symmetrical garland looks like a shop display, while a gentle drape looks like home. Shop [artificial Christmas garland](https://www.amazon.com/s?k=artificial+christmas+garland+for+mantel&tag={{AMAZON_TAG}}) and [removable adhesive hooks](https://www.amazon.com/s?k=removable+adhesive+hooks+for+garland&tag={{AMAZON_TAG}}) rated for the garland's weight.
 
 ### 3. Fairy Lights Around the Window
 
@@ -56,9 +56,9 @@ Choose covers in the same size as your existing cushion inserts so there is noth
 
 ![Christmas stockings hanging from removable hooks on a small apartment wall](/assets/last-minute-christmas-decor-ideas-small-apartments/idea-06.jpg)
 
-No fireplace is no obstacle. Stockings hang happily from removable adhesive hooks on a wall, the side of a bookshelf, a curtain rod or the back of a door, and they bring instant Christmas recognition to a bare stretch of wall. Two or three stockings in linen, knit or felt look charming in a small space; a row of eight looks like a department store.
+No fireplace is no obstacle. [Stockings](/renter-friendly-christmas-stockings-under-25/) hang happily from removable adhesive hooks on a wall, the side of a bookshelf, a curtain rod or the back of a door, and they bring instant Christmas recognition to a bare stretch of wall. Two or three stockings in linen, knit or felt look charming in a small space; a row of eight looks like a department store.
 
-Space them evenly and keep the palette tight — cream knit with one terracotta stocking, for example — then tuck a sprig of faux greenery or a candy cane into each cuff for detail. Because the hooks are removable, the whole display comes down in January with no trace. Shop [knit Christmas stockings](https://www.amazon.com/s?k=knit+christmas+stockings+cream&tag={{AMAZON_TAG}}) and [removable stocking hooks](https://www.amazon.com/s?k=removable+adhesive+hooks+christmas+stockings&tag={{AMAZON_TAG}}) strong enough for a filled stocking.
+Space them evenly and keep the palette tight — cream knit with one terracotta stocking, for example — then tuck a sprig of [faux greenery](/faux-winter-greenery-picks-under-25/) or a candy cane into each cuff for detail. Because the hooks are removable, the whole display comes down in January with no trace. Shop [knit Christmas stockings](https://www.amazon.com/s?k=knit+christmas+stockings+cream&tag={{AMAZON_TAG}}) and [removable stocking hooks](https://www.amazon.com/s?k=removable+adhesive+hooks+christmas+stockings&tag={{AMAZON_TAG}}) strong enough for a filled stocking.
 
 ### 7. A Bauble Bowl Centrepiece
 
@@ -98,7 +98,7 @@ Add a short strand of fairy lights or a few paper stars to the branch so it stil
 Concentrate on three high-impact moves: a pre-lit mini tabletop tree, warm fairy lights around a window, and Christmas cushion covers with a throw. Together they take under an hour, cost little, need no drilling, and make the whole room read as Christmas. Add garland, stockings and a bauble bowl over the following days if time allows.
 
 ### What Christmas decorations work best in a rental apartment?
-Anything freestanding, adhesive or over-door: tabletop trees, garland resting on furniture, removable hooks for stockings and wreaths, battery fairy lights on removable clips, and textile swaps like cushion covers. Avoid nails, screws and tape on painted walls, and keep every decoration flat-packing so January storage is one box.
+Anything freestanding, adhesive or over-door: tabletop trees, garland resting on furniture, removable hooks for stockings and wreaths, [battery fairy lights](/battery-christmas-lights-rentals-under-20/) on removable clips, and textile swaps like cushion covers. Avoid nails, screws and tape on painted walls, and keep every decoration flat-packing so January storage is one box.
 
 ### How do I make a small apartment feel festive without a big tree?
 Build one glowing focal point and repeat small touches around it. A mini tree or a lit garland gives the silhouette, fairy lights give the glow, and candles, baubles and festive textiles spread the feeling across the sofa, table and doorway. Scent helps too — one pine or cinnamon candle makes a small space feel instantly seasonal.

@@ -40,7 +40,7 @@ Rotate the pot a quarter turn every week or so, because the tree will lean towar
 
 ![Potted lemon tree under a warm LED grow light in a cozy apartment at winter dusk](/assets/grow-lemon-tree-indoors-winter-guide/idea-04.jpg)
 
-In most winters, even a good window delivers fewer hours than a lemon tree wants, and a simple grow light closes the gap for very little money. A full-spectrum LED bulb in a clamp lamp or an existing floor lamp works fine — no special fixture, no wiring, nothing a landlord could object to. Position it six to twelve inches above the leaves, close enough to matter but not so close it scorches them.
+In most winters, even a good window delivers fewer hours than a lemon tree wants, and a simple [grow light](/grow-lights-dark-winter-apartments-under-25/) closes the gap for very little money. A full-spectrum LED bulb in a clamp lamp or an existing floor lamp works fine — no special fixture, no wiring, nothing a landlord could object to. Position it six to twelve inches above the leaves, close enough to matter but not so close it scorches them.
 
 Run the light to stretch the day to roughly twelve hours total, ideally on an inexpensive timer so the routine survives busy weeks. Trees also need darkness to rest, so never leave the light on around the clock. If new growth comes in compact and deep green, your light levels are about right. [Shop full spectrum LED grow light bulbs](https://www.amazon.com/s?k=full+spectrum+led+grow+light+bulb&tag={{AMAZON_TAG}})
 
@@ -56,7 +56,7 @@ When you do water, water thoroughly until it runs from the drainage hole, then e
 
 ![Potted lemon tree on a pebble tray beside a small humidifier releasing gentle mist](/assets/grow-lemon-tree-indoors-winter-guide/idea-06.jpg)
 
-Heated indoor air is desert-dry, and lemon trees prefer humidity around forty to fifty percent. Low humidity shows up as curling leaves, dropped buds and a tree that simply looks tired. The budget fixes work well: group the tree with other houseplants, set the pot on a shallow tray of pebbles with water just below the pot's base, or run a small humidifier nearby for a few hours a day.
+Heated indoor air is desert-dry, and lemon trees prefer humidity around forty to fifty percent. Low humidity shows up as curling leaves, dropped buds and a tree that simply looks tired. The budget fixes work well: group the tree with other houseplants, set the pot on a shallow tray of pebbles with water just below the pot's base, or run a small [humidifier](/small-humidifiers-houseplants-under-25/) nearby for a few hours a day.
 
 Temperature matters just as much. Aim for roughly 65–70°F (18–21°C) by day, a little cooler at night, and never let the tree sit below about 50°F (10°C). Keep it away from radiators, heating vents and the cold draft of a frequently opened door — sudden swings stress citrus more than steady, modest warmth. [Shop small humidifiers for houseplants](https://www.amazon.com/s?k=small+humidifier+houseplants&tag={{AMAZON_TAG}})
 
@@ -84,7 +84,7 @@ Yes — a dwarf Meyer lemon in a pot is well suited to apartment life, as long a
 
 ### Why is my indoor lemon tree dropping leaves in winter?
 
-Leaf drop usually means stress from low light, overwatering, dry air or a sudden temperature change, such as moving the tree indoors or placing it near a heating vent. Check that the top few inches of soil dry between waterings, add a grow light, raise humidity, and give the tree a few weeks of steady conditions to recover.
+Leaf drop usually means stress from [low light](/low-light-indoor-plants-dark-apartments/), overwatering, dry air or a sudden temperature change, such as moving the tree indoors or placing it near a heating vent. Check that the top few inches of soil dry between waterings, add a grow light, raise humidity, and give the tree a few weeks of steady conditions to recover.
 
 ### How often should I water a lemon tree indoors in winter?
 

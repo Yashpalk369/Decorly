@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🧀
 ---
 
-A Christmas charcuterie board is the easiest festive centrepiece you can make in a small kitchen: no oven space, no complicated cooking, and guests happily graze while you actually enjoy the evening. The problem is rarely the cheese — it is the oversized board that will not fit in a cupboard, the single-purpose gadgets that colonise a drawer, and the serving pieces that only come out once a year. In a rental or studio kitchen, every essential has to earn its storage space twice over.
+A Christmas charcuterie board is the easiest [festive centrepiece](/renter-friendly-christmas-centerpiece-ideas/) you can make in a [small kitchen](/small-apartment-kitchen-decor-ideas-renters/): no oven space, no complicated cooking, and guests happily graze while you actually enjoy the evening. The problem is rarely the cheese — it is the oversized board that will not fit in a cupboard, the single-purpose gadgets that colonise a drawer, and the serving pieces that only come out once a year. In a rental or studio kitchen, every essential has to earn its storage space twice over.
 
 That is exactly how this roundup was chosen. Each of these nine Christmas charcuterie board essentials is a generic style that regularly sells for under $25, works hard beyond December, and stores flat, stacked, or nested when the party ends. Think compact boards, stackable ramekins, and small tools that make a modest spread of cheese, cured meat, crackers, fruit, and nuts look generous and intentional. Buy two or three now, add the rest over time, and you will host beautifully without surrendering a single precious shelf.
 

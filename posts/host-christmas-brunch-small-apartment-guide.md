@@ -18,7 +18,7 @@ This guide is built for renters on a budget. Every step uses furniture you alrea
 
 Start with honest numbers. Count the seats you can create with dining chairs, a sofa, floor cushions and a bench, then invite two fewer people than that total. A brunch for six in a studio feels generous, while eight guests with nowhere to set a mug feels stressful. Choose a late morning start time so guests arrive after breakfast rush and you have daylight for cooking and photos.
 
-Keep the menu to five items you can make ahead or reheat easily, such as a baked egg casserole, croissants, fruit, yogurt parfaits and coffee or cocoa. A short menu protects a small kitchen counter and a small budget. Write the shopping list early and order shelf-stable basics in advance. [Shop Christmas brunch serving platters](https://www.amazon.com/s?k=christmas+brunch+serving+platters&tag={{AMAZON_TAG}})
+Keep the menu to five items you can make ahead or reheat easily, such as a baked egg casserole, croissants, fruit, yogurt parfaits and coffee or cocoa. A short menu protects a [small kitchen](/small-apartment-kitchen-decor-ideas-renters/) counter and a small budget. Write the shopping list early and order shelf-stable basics in advance. [Shop Christmas brunch serving platters](https://www.amazon.com/s?k=christmas+brunch+serving+platters&tag={{AMAZON_TAG}})
 
 ### 2. Clear the floor and rearrange furniture for flow
 
@@ -26,7 +26,7 @@ Keep the menu to five items you can make ahead or reheat easily, such as a baked
 
 Small apartments host best when furniture moves to the edges. Push the sofa against the longest wall, slide the coffee table to one side, and roll up a bulky rug if it blocks chair legs. Create one clear path from the door to the kitchen and another to the bathroom, so guests never have to squeeze past each other with hot coffee in hand.
 
-Use what you have for extra seating. Floor cushions, a sturdy storage ottoman and a folding stool all count, especially for a relaxed brunch where some guests will happily sit low with a plate on their lap. Stash everyday clutter in a closet or under the bed for the morning. [Shop floor cushions for extra seating](https://www.amazon.com/s?k=floor+cushions+extra+seating&tag={{AMAZON_TAG}})
+Use what you have for extra seating. Floor cushions, a sturdy [storage ottoman](/storage-ottomans-small-apartments-under-25/) and a folding stool all count, especially for a relaxed brunch where some guests will happily sit low with a plate on their lap. Stash everyday clutter in a closet or under the bed for the morning. [Shop floor cushions for extra seating](https://www.amazon.com/s?k=floor+cushions+extra+seating&tag={{AMAZON_TAG}})
 
 ### 3. Build one flexible table instead of several small ones
 
@@ -50,7 +50,7 @@ Put drinks at the far end of the buffet, away from the food, so the line keeps m
 
 You do not need a full-size tree to make a rental feel Christmassy. Choose three focal points, such as the table center, a bookshelf and the entryway, and decorate only those. A short evergreen garland, a bowl of oranges and pinecones, and a few battery candles give you color, scent and glow for under twenty dollars in most cases.
 
-Hang garland and fairy lights with removable adhesive hooks, and drape lights over curtain rods or shelf edges instead of pinning anything into walls. Keep the palette to cream, sage and terracotta with small touches of gold, so the decor matches your everyday furnishings. Everything comes down cleanly in January. [Shop removable adhesive hooks for garland](https://www.amazon.com/s?k=removable+adhesive+hooks+garland&tag={{AMAZON_TAG}})
+Hang garland and [fairy lights](/battery-christmas-lights-rentals-under-20/) with removable adhesive hooks, and drape lights over curtain rods or shelf edges instead of pinning anything into walls. Keep the palette to cream, sage and terracotta with small touches of gold, so the decor matches your everyday furnishings. Everything comes down cleanly in January. [Shop removable adhesive hooks for garland](https://www.amazon.com/s?k=removable+adhesive+hooks+garland&tag={{AMAZON_TAG}})
 
 ### 6. Set the table with budget layers that look generous
 
@@ -72,7 +72,7 @@ Serve food in the dishes it baked in to save washing up, and keep extras warm in
 
 ![Warm candlelight and fairy lights in a small apartment living room during a cozy Christmas brunch with friends](/assets/host-christmas-brunch-small-apartment-guide/idea-08.jpg)
 
-Atmosphere is the cheapest decor you own. Turn off harsh overhead lights, switch on lamps and battery candles, and let morning window light do the rest. A quiet holiday playlist at conversation level fills silences without forcing anyone to shout, and a simmering pot of water with orange peel and cinnamon makes the whole apartment smell like Christmas.
+Atmosphere is the cheapest decor you own. Turn off harsh overhead lights, switch on lamps and battery candles, and let morning window light do the rest. A quiet holiday playlist at conversation level fills silences without forcing anyone to shout, and a [simmering pot](/christmas-simmer-pot-small-rental-kitchen-guide/) of water with orange peel and cinnamon makes the whole apartment smell like Christmas.
 
 Plan the unglamorous details before the doorbell rings. Clear a bed or a row of hooks for coats and bags, put a spare phone charger near an outlet, and keep paper towels within reach for spills. When guests can settle in without asking where things go, your small apartment feels effortlessly hospitable. [Shop battery operated flameless candles](https://www.amazon.com/s?k=battery+operated+flameless+candles&tag={{AMAZON_TAG}})
 
@@ -88,7 +88,7 @@ A make-ahead egg casserole, store-bought croissants, a fruit salad, yogurt with 
 
 ### How do I decorate a rental for Christmas without damaging walls?
 
-Use removable adhesive hooks for garland and lights, drape decor over shelves and curtain rods, and rely on tabletop pieces like bowls of pinecones and battery candles. Avoid nails, pins and tape on painted walls, and test any adhesive hook in a hidden spot before hanging anything heavier than a light garland.
+Use removable adhesive hooks for garland and lights, drape decor over shelves and curtain rods, and rely on tabletop pieces like bowls of pinecones and [battery candles](/battery-christmas-candles-small-apartments-under-20/). Avoid nails, pins and tape on painted walls, and test any adhesive hook in a hidden spot before hanging anything heavier than a light garland.
 
 ### Where should guests sit if my table only seats four?
 

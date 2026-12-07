@@ -66,7 +66,7 @@ Be honest about your habits before buying. If you make cocoa with water and a sp
 
 One seasonal detail is what turns storage into a station. A small sprig of greenery in a bud vase, a battery candle, a folded linen napkin under the mugs or a tiny string of warm lights along the back of the tray — pick one, maybe two, and stop. In a small apartment, restraint is what keeps the corner feeling cozy rather than cluttered, and it keeps the budget where it belongs: on the cocoa.
 
-Choose something you can reuse elsewhere in January. A bud vase moves to the table, a battery candle joins your winter lighting, and a linen cloth works under any tray. Avoid anything that sheds glitter or pine needles into open jars. Shop [battery candles](https://www.amazon.com/s?k=battery+operated+candles+warm+light&tag={{AMAZON_TAG}}) or [small bud vases](https://www.amazon.com/s?k=small+bud+vase+for+kitchen+counter&tag={{AMAZON_TAG}}) in cream or terracotta to sit comfortably with the rest of the station.
+Choose something you can reuse elsewhere in January. A bud vase moves to the table, a battery candle joins your [winter lighting](/renter-friendly-winter-lighting-ideas/), and a linen cloth works under any tray. Avoid anything that sheds glitter or pine needles into open jars. Shop [battery candles](https://www.amazon.com/s?k=battery+operated+candles+warm+light&tag={{AMAZON_TAG}}) or [small bud vases](https://www.amazon.com/s?k=small+bud+vase+for+kitchen+counter&tag={{AMAZON_TAG}}) in cream or terracotta to sit comfortably with the rest of the station.
 
 ### 8. Keep Refills in One Basket Nearby
 
@@ -79,7 +79,7 @@ Give the tray a thirty-second reset each evening: mugs washed or in the sink, sp
 ## Frequently Asked Questions
 
 ### How much counter space does a hot chocolate station need?
-Far less than most people expect. A tray around 40 by 30 centimetres — roughly the size of a chopping board — holds jars, mugs and toppings for two to four people, especially with a small riser for height. If even that is too much, a narrow tray on a sideboard, bookshelf or bar cart works just as well, as long as it sits near a kettle or a plug socket.
+Far less than most people expect. A tray around 40 by 30 centimetres — roughly the size of a chopping board — holds jars, mugs and toppings for two to four people, especially with a small riser for height. If even that is too much, a narrow tray on a sideboard, bookshelf or [bar cart](/style-antique-bar-cart-small-apartment-guide/) works just as well, as long as it sits near a kettle or a plug socket.
 
 ### What is the cheapest way to set one up?
 Start with what you own: any tray, two jars, your everyday mugs and one small basket for refills. The only purchases most people need are a riser for height and maybe a toppings caddy, and both are inexpensive. Spend the money you save on one good tin of cocoa rather than a pile of decorative extras — the drink itself is the point.

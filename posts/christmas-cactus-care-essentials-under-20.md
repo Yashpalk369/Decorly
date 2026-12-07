@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🌸
 ---
 
-A Christmas cactus in full bloom is one of the best winter sights a small apartment can offer — arching green stems tipped with pink, red or white flowers, right when every other plant is sulking. The catch is that these holiday plants are often sold as disposable decor, then quietly decline by February because nobody mentioned they are tropical forest cacti, not desert ones. They like bright indirect light, a little humidity, and soil that drains freely but never bakes bone dry for weeks.
+A Christmas cactus in full bloom is one of the best winter sights a small apartment can offer — arching green stems tipped with pink, red or white flowers, right when every other plant is sulking. The catch is that these holiday plants are often sold as disposable decor, then quietly decline by February because nobody mentioned they are tropical forest cacti, not desert ones. They like bright indirect light, a little [humidity](/humidify-houseplants-without-humidifier/), and soil that drains freely but never bakes bone dry for weeks.
 
 The good news is that keeping one happy for years, and coaxing it back into bloom next December, does not need expensive kit. These nine Christmas cactus care essentials are all under $20, all renter-friendly, and all sized for a windowsill, shelf or side table. Buy the first three if you buy nothing else, then add the rest as your plant settles in.
 
@@ -26,7 +26,7 @@ Terracotta also suits almost every small-apartment palette, from cream and sage 
 
 Regular houseplant soil often holds too much water for a Christmas cactus, especially in a cool apartment in winter. A cactus and succulent potting mix is blended to drain faster and let air reach the roots, which prevents the mushy stems that signal trouble. Repot after flowering finishes, usually in late winter or spring, rather than disturbing the plant while it is covered in buds.
 
-A small bag is plenty for one or two plants and stores easily under a sink or in a closet, which matters when storage is measured in inches. Keep the spare mix sealed and dry, and you will have enough for repotting rooted cuttings to share. [Shop cactus and succulent potting mix](https://www.amazon.com/s?k=cactus+succulent+potting+mix&tag={{AMAZON_TAG}})
+A small bag is plenty for one or two plants and stores easily under a sink or in a closet, which matters when storage is measured in inches. Keep the spare mix sealed and dry, and you will have enough for [repotting](/repot-houseplants-winter-guide/) rooted cuttings to share. [Shop cactus and succulent potting mix](https://www.amazon.com/s?k=cactus+succulent+potting+mix&tag={{AMAZON_TAG}})
 
 ### 3. Chunky perlite for extra drainage
 
@@ -34,7 +34,7 @@ A small bag is plenty for one or two plants and stores easily under a sink or in
 
 Perlite, those little white volcanic granules, is the cheapest insurance against overwatering. Stir a handful or two into your potting mix and the soil stays looser, drains faster, and resists compacting into a solid block. Christmas cacti come from humid forests where they grow in leaf litter and bark, so they appreciate that airy texture around their roots far more than dense, heavy soil.
 
-It is especially useful if your apartment runs cool or your only bright spot is a north-facing window where soil dries slowly. A small bag lasts through many repottings, takes almost no cupboard space, and also helps with propagating stem cuttings in spring. [Shop chunky perlite for houseplant soil](https://www.amazon.com/s?k=chunky+perlite+houseplant+soil&tag={{AMAZON_TAG}})
+It is especially useful if your apartment runs cool or your only bright spot is a [north-facing window](/indoor-plants-north-facing-window-winter/) where soil dries slowly. A small bag lasts through many repottings, takes almost no cupboard space, and also helps with propagating stem cuttings in spring. [Shop chunky perlite for houseplant soil](https://www.amazon.com/s?k=chunky+perlite+houseplant+soil&tag={{AMAZON_TAG}})
 
 ### 4. A small watering can with a narrow spout
 
@@ -56,7 +56,7 @@ For renters juggling a few plants on different shelves, one meter shared between
 
 ![Christmas cactus under a warm grow light bulb in a cozy lamp beside a sofa](/assets/christmas-cactus-care-essentials-under-20/idea-06.jpg)
 
-Christmas cacti want bright, indirect light, and a small apartment in December may simply not have enough of it — especially if your windows face another building. A grow light bulb that screws into a lamp you already own solves this without new furniture or landlord negotiations. Run it for several hours a day, keep it a comfortable distance from the leaves, and the plant holds its buds instead of dropping them.
+Christmas cacti want bright, indirect light, and a small apartment in December may simply not have enough of it — especially if your windows face another building. A [grow light](/grow-lights-dark-winter-apartments-under-25/) bulb that screws into a lamp you already own solves this without new furniture or landlord negotiations. Run it for several hours a day, keep it a comfortable distance from the leaves, and the plant holds its buds instead of dropping them.
 
 This is the most renter-friendly lighting upgrade there is: no fixtures, no holes, nothing to remove when you move. A warm-toned bulb also makes a reading corner feel cozier on long winter evenings. [Shop LED grow light bulbs for indoor plants](https://www.amazon.com/s?k=led+grow+light+bulb+indoor+plants&tag={{AMAZON_TAG}})
 
@@ -96,7 +96,7 @@ Bud drop is usually a reaction to sudden change: a move to a new spot, cold draf
 
 ### How do I get a Christmas cactus to bloom again next year?
 
-Give it bright indirect light and regular feeding through spring and summer, then cooler nights and longer darkness in autumn — around twelve to fourteen hours of uninterrupted dark each night for several weeks helps trigger buds. A spare bedroom or a spot away from evening lamps works well in a small apartment.
+Give it bright indirect light and regular feeding through spring and summer, then cooler nights and longer darkness in autumn — around twelve to fourteen hours of uninterrupted dark each night for several weeks helps trigger buds. A [spare bedroom](/create-guest-bed-small-rental-christmas-guide/) or a spot away from evening lamps works well in a small apartment.
 
 ### When should I repot a Christmas cactus?
 

@@ -24,9 +24,9 @@ This costs nothing and takes twenty minutes, which is exactly why it works in Ja
 
 ![Winter greenery garland and cream candles on a mantel after Christmas decorations are removed](/assets/january-reset-ideas-small-apartments/idea-02.jpg)
 
-You do not have to strip the apartment bare on January 2nd — in fact, that is what makes January feel so bleak. Instead, edit. Pack away anything red, glittery or unmistakably Santa-shaped, and keep the pieces that read as winter rather than Christmas: plain greenery, pinecones, cream candles, wooden beads, a chunky knit throw. The room stays warm and layered, but the holiday pressure disappears.
+You do not have to strip the apartment bare on January 2nd — in fact, that is what makes January feel so bleak. Instead, edit. Pack away anything red, glittery or unmistakably Santa-shaped, and keep the pieces that read as winter rather than Christmas: plain greenery, [pinecones](/pinecone-decor-ideas-winter-cost-almost-nothing/), cream candles, wooden beads, a chunky knit throw. The room stays warm and layered, but the holiday pressure disappears.
 
-Work in one pass with a storage box beside you, and be honest about broken ornaments and tangled lights you swore you would fix. January is the kindest month to let those go. If your greenery is looking sparse once the baubles leave, a simple eucalyptus or pine garland carries a shelf or window frame through to March. [Shop faux eucalyptus garlands for winter decor](https://www.amazon.com/s?k=faux+eucalyptus+garland+winter+decor&tag={{AMAZON_TAG}})
+Work in one pass with a storage box beside you, and be honest about broken ornaments and tangled lights you swore you would fix. January is the kindest month to let those go. If your greenery is looking sparse once the baubles leave, a simple [eucalyptus](/eucalyptus-decor-winter-ideas/) or pine garland carries a shelf or window frame through to March. [Shop faux eucalyptus garlands for winter decor](https://www.amazon.com/s?k=faux+eucalyptus+garland+winter+decor&tag={{AMAZON_TAG}})
 
 ### 3. Rearrange the furniture for winter light
 
@@ -72,7 +72,7 @@ Place it where you will actually see it, not in the darkest corner as punishment
 
 ![Tidy small apartment entryway with wall hooks bench and woven basket for shoes](/assets/january-reset-ideas-small-apartments/idea-08.jpg)
 
-Winter entryways collapse under coats, boots, scarves and post-holiday parcels, and in a small apartment that pile is visible from everywhere. Reset it with a strict rule: only the coat and shoes you wear daily live by the door. Everything else goes to a closet, a hook inside a wardrobe door, or a box under the bed. Then give the survivors proper homes — hooks at a reachable height, a mat that actually catches grit, one basket for gloves and hats.
+Winter entryways collapse under coats, boots, scarves and post-holiday parcels, and in a small apartment that pile is visible from everywhere. Reset it with a strict rule: only the coat and shoes you wear daily live by the door. Everything else goes to a closet, a hook inside a wardrobe door, or a box [under the bed](/under-bed-storage-small-apartments-under-25/). Then give the survivors proper homes — hooks at a reachable height, a mat that actually catches grit, one basket for gloves and hats.
 
 Renters can do all of this damage-free with adhesive hooks rated for the weight of a winter coat. The payoff is outsized: coming home to a clear doorway makes the whole apartment feel under control, even if the kitchen disagrees. [Shop adhesive wall hooks for coats heavy duty](https://www.amazon.com/s?k=adhesive+wall+hooks+coats+heavy+duty&tag={{AMAZON_TAG}})
 
@@ -90,13 +90,13 @@ Sort ruthlessly first: one bag out for donation, one for recycling, and only the
 
 January evenings are long, and a single harsh ceiling light makes a small apartment feel smaller and colder than it is. The reset is to light the room in layers at sitting height: a table lamp by the sofa, a smaller light near the bed, candles or a string of warm lights where you relax. Turn the overhead off and notice how much bigger and calmer the room feels.
 
-Check your bulbs, too — swapping cold blue-white bulbs for warm ones is a tiny spend with an outsized effect on cream walls and skin alike. Battery candles give the same flicker without worrying a landlord, a cat or your own forgetfulness. [Shop flameless battery candles with timer](https://www.amazon.com/s?k=flameless+battery+candles+timer&tag={{AMAZON_TAG}})
+Check your bulbs, too — swapping cold blue-white bulbs for warm ones is a tiny spend with an outsized effect on cream walls and skin alike. [Battery candles](/battery-christmas-candles-small-apartments-under-20/) give the same flicker without worrying a landlord, a cat or your own forgetfulness. [Shop flameless battery candles with timer](https://www.amazon.com/s?k=flameless+battery+candles+timer&tag={{AMAZON_TAG}})
 
 ## Frequently Asked Questions
 
 ### How do I reset a small apartment in January without spending money?
 
-Start with the no-buy moves: clear one surface completely, edit Christmas decor down to plain winter pieces, rearrange furniture toward the light, wash the windows, rotate throws and cushion covers you already own, and reset the entryway so only daily coats and shoes live by the door. Those six changes cost nothing and usually make a small apartment feel calmer and brighter within a single weekend.
+Start with the no-buy moves: clear one surface completely, edit Christmas decor down to plain winter pieces, rearrange furniture toward the light, wash the windows, rotate throws and cushion covers you already own, and reset the [entryway](/renter-friendly-entryway-ideas-small-apartments/) so only daily coats and shoes live by the door. Those six changes cost nothing and usually make a small apartment feel calmer and brighter within a single weekend.
 
 ### When should I take Christmas decorations down in a small apartment?
 

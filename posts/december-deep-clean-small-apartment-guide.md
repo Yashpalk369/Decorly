@@ -18,7 +18,7 @@ The eight steps below take one focused day, or a few evenings spread across a we
 
 Cleaning around clutter is wasted effort, so the first step is not cleaning at all — it is clearing. Walk through the flat with a laundry basket and pick up everything that does not live where it is sitting: the mail on the kitchen counter, the clothes on the chair, the books stacked on the floor, the chargers tangled on the coffee table. Put each thing in the basket, then put the basket's contents away properly, one item at a time.
 
-This is also the moment to deal with the visible Christmas clutter that has already started: the half-opened decoration boxes, the wrapping paper, the gifts waiting to be wrapped. Put them in one place — a cupboard, a big bag, under the bed — so they stop spreading across every surface. A cleared flat is already halfway to looking clean, and every step after this one goes twice as fast when you are not moving things out of the way first.
+This is also the moment to deal with the visible Christmas clutter that has already started: the half-opened decoration boxes, the wrapping paper, the gifts waiting to be wrapped. Put them in one place — a cupboard, a big bag, [under the bed](/under-bed-storage-small-apartments-under-25/) — so they stop spreading across every surface. A cleared flat is already halfway to looking clean, and every step after this one goes twice as fast when you are not moving things out of the way first.
 
 Find it on Amazon: [collapsible laundry basket storage](https://www.amazon.com/s?k=collapsible+laundry+basket+storage&tag={{AMAZON_TAG}})
 
@@ -66,7 +66,7 @@ Find it on Amazon: [slim vacuum cleaner small apartment](https://www.amazon.com/
 
 ![Freshly washed cushion covers and a clean throw blanket on a small apartment sofa ready for guests](/assets/december-deep-clean-small-apartment-guide/idea-06.jpg)
 
-Guests sit on your sofa, lean on your cushions, and dry their hands on your towels — so wash the things they will touch. Take the cushion covers off and wash them, wash the throw blanket, wash the guest towels, and wash the bedding if anyone is staying overnight. Curtains are worth a wash too if they are light enough to come down easily; if not, a good shake outside and a vacuum with the upholstery attachment does the job.
+Guests sit on your sofa, lean on your cushions, and dry their hands on your towels — so wash the things they will touch. Take the cushion covers off and wash them, wash the [throw blanket](/cozy-throw-blankets-renters-under-25/), wash the guest towels, and wash the bedding if anyone is staying overnight. Curtains are worth a wash too if they are light enough to come down easily; if not, a good shake outside and a vacuum with the upholstery attachment does the job.
 
 This is the step that makes a flat smell clean rather than just look clean, because soft furnishings hold most of a home's odours. While the covers are in the wash, vacuum the sofa itself — under the cushions, down the sides, along the back — and sprinkle a little bicarbonate of soda on the seat cushions, leave it for twenty minutes, and vacuum it off. It absorbs odours without any fragrance, and the sofa smells like nothing at all, which is exactly right.
 
@@ -78,7 +78,7 @@ Find it on Amazon: [baking soda odor absorber large bag](https://www.amazon.com/
 
 The moment guests arrive, they need somewhere to put their coat and shoes, and in a small apartment that is where the chaos starts. Clear the coat hooks — move your own everyday coats into the bedroom for the evening — and empty the shoe rack or set out a tray by the door. If you have no hallway, a couple of adhesive hooks on the back of the living-room door and a small basket for shoes does the job.
 
-This step costs nothing and prevents the most common small-flat hosting problem: a pile of coats on the bed and shoes scattered across the living-room floor. Put a small tray or a folded towel by the door for wet shoes, and if it is raining, a cheap doormat inside the door saves your floors. Guests relax faster when their things have a home, and you relax faster when the entryway is not a landslide.
+This step costs nothing and prevents the most common small-flat hosting problem: a pile of coats on the bed and shoes scattered across the living-room floor. Put a small tray or a folded towel by the door for wet shoes, and if it is raining, a cheap [doormat](/winter-doormats-small-rentals-under-25/) inside the door saves your floors. Guests relax faster when their things have a home, and you relax faster when the entryway is not a landslide.
 
 Find it on Amazon: [over door coat hooks rack](https://www.amazon.com/s?k=over+door+coat+hooks+rack+rental&tag={{AMAZON_TAG}})
 

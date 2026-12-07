@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🧁
 ---
 
-Christmas baking in a small rental kitchen is completely doable — you just cannot afford tools that only do one job or take up a whole cupboard. The trick is choosing compact, multi-use essentials that stack, nest, or slide into a drawer, so a batch of gingerbread or a tray of cupcakes never means clearing every surface first. Every pick in this roundup costs under $25, needs no installation, and earns its place long after the decorations come down.
+Christmas baking in a small rental kitchen is completely doable — you just cannot afford tools that only do one job or take up a whole cupboard. The trick is choosing compact, multi-use essentials that stack, nest, or slide into a drawer, so a batch of [gingerbread](/gingerbread-house-display-ideas-small-apartments/) or a tray of cupcakes never means clearing every surface first. Every pick in this roundup costs under $25, needs no installation, and earns its place long after the decorations come down.
 
 Budget-first does not mean flimsy. Look for pieces that bake evenly, wash up fast in a small sink, and store flat or nested, because in a tiny kitchen storage is the real luxury. Start with the pan and mat you will use for almost everything, add the bowls and cutters that make Christmas baking feel festive, then finish with slim storage that keeps flour, sugar, and finished cookies tidy. These nine essentials cover cookies, muffins, brownies, and festive bakes without crowding your counters.
 
@@ -16,7 +16,7 @@ Budget-first does not mean flimsy. Look for pieces that bake evenly, wash up fas
 
 ![A nonstick half-sheet pan with Christmas cookies on a small apartment kitchen counter](/assets/christmas-baking-essentials-small-kitchens-under-25/idea-01.jpg)
 
-A sturdy half-sheet pan is the single hardest-working item in a small kitchen. It bakes cookies, roasts vegetables, catches drips under a pie, and doubles as a tray for carrying everything to the table. In a rental oven, which often runs hot or uneven, a heavier pan resists warping and browns biscuit bottoms more evenly than a thin bargain tray. Choose one with rolled edges for strength and a nonstick finish for easy release, and measure your oven first — most apartment ovens take a standard half sheet comfortably.
+A sturdy half-sheet pan is the single hardest-working item in a [small kitchen](/small-apartment-kitchen-decor-ideas-renters/). It bakes cookies, roasts vegetables, catches drips under a pie, and doubles as a tray for carrying everything to the table. In a rental oven, which often runs hot or uneven, a heavier pan resists warping and browns biscuit bottoms more evenly than a thin bargain tray. Choose one with rolled edges for strength and a nonstick finish for easy release, and measure your oven first — most apartment ovens take a standard half sheet comfortably.
 
 Why it works: one pan handles nearly every Christmas bake, from shortbread to sheet-pan brownies, so you do not need separate tins. Where it fits: stored upright in a narrow cupboard gap, in the oven itself, or slid beside the fridge. It is the foundation every other pick on this list builds on.
 

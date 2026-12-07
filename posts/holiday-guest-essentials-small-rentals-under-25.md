@@ -8,7 +8,7 @@ hero: hero-blush
 motif: 🧺
 ---
 
-Holiday guests do not need a spare bedroom to feel looked after — they need the small things to be easy. A clean towel they do not have to ask for, a hook for their coat, somewhere to charge a phone, and a soft light for finding the bathroom at 2 a.m. matter far more than matching furniture. In a small rental, those details are also what stop a visit from taking over your whole home, because every guest essential has a place to live instead of spreading across the sofa, floor and bathroom sink.
+Holiday guests do not need a [spare bedroom](/create-guest-bed-small-rental-christmas-guide/) to feel looked after — they need the small things to be easy. A clean towel they do not have to ask for, a hook for their coat, somewhere to charge a phone, and a soft light for finding the bathroom at 2 a.m. matter far more than matching furniture. In a small rental, those details are also what stop a visit from taking over your whole home, because every guest essential has a place to live instead of spreading across the sofa, floor and bathroom sink.
 
 The good news is that none of this needs drilling, a landlord's permission, or a big budget. Every pick below costs under $25, works in a studio or one-bedroom flat, and packs away into a cupboard when the holidays are over. Start with the two or three gaps your guests always hit — usually towels, hooks and charging — and add the rest as your hosting kit grows. Think of it as a small, reusable guest box you can pull out every December, not a pile of one-season purchases.
 
@@ -16,7 +16,7 @@ The good news is that none of this needs drilling, a landlord's permission, or a
 
 ![Rolled cream guest towels in a woven basket in a cozy small rental bathroom](/assets/holiday-guest-essentials-small-rentals-under-25/idea-01.jpg)
 
-Nothing says "we were expecting you" quite like fresh towels set out before a guest arrives. A simple set of two bath towels and two hand towels in a neutral cream, sage or terracotta tone looks intentional, photographs beautifully, and saves the awkward moment where a guest has to ask which towel is theirs. Rolling them instead of folding makes even budget towels look like a hotel touch, and a small woven basket keeps the set together without taking up a whole shelf.
+Nothing says "we were expecting you" quite like fresh towels set out before a guest arrives. A simple set of two bath towels and two hand towels in a neutral cream, sage or terracotta tone looks intentional, photographs beautifully, and saves the awkward moment where a guest has to ask which towel is theirs. Rolling them instead of folding makes even budget towels look like a hotel touch, and a small [woven basket](/woven-storage-baskets-small-rentals-under-25/) keeps the set together without taking up a whole shelf.
 
 Place the basket on the bathroom counter, on top of a closed toilet lid, or at the foot of wherever your guest is sleeping. Keep one spare hand towel rolled inside so a two-night stay never runs short, and wash the set before guests arrive so it smells fresh rather than cupboard-stale. Shop [guest towel sets](https://www.amazon.com/s?k=guest+bath+towel+set+cream&tag={{AMAZON_TAG}}) and [small woven storage baskets](https://www.amazon.com/s?k=small+woven+storage+basket+bathroom&tag={{AMAZON_TAG}}) that fit your counter depth.
 

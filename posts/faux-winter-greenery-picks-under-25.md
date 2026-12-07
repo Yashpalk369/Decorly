@@ -8,15 +8,15 @@ hero: hero-moss
 motif: 🌿
 ---
 
-Winter is when rental homes feel darkest. The light goes by late afternoon, real houseplants sulk on cold windowsills, and anything you bought in spring either needs more sun than your flat can offer or drops leaves every time the heating kicks in. Faux winter greenery solves that problem neatly: it needs no watering, no feeding and no light at all, so it can live happily in the dim hallway, the north-facing bedroom or the bathroom with no window — exactly the spots where real plants give up by December.
+Winter is when rental homes feel darkest. The light goes by late afternoon, real houseplants sulk on cold windowsills, and anything you bought in spring either needs more sun than your flat can offer or drops leaves every time the heating kicks in. Faux winter greenery solves that problem neatly: it needs no watering, no feeding and no light at all, so it can live happily in the dim hallway, the [north-facing](/indoor-plants-north-facing-window-winter/) bedroom or the bathroom with no window — exactly the spots where real plants give up by December.
 
-It is also the most renter-friendly decor there is. Nothing gets screwed into a wall, nothing leaks onto a landlord's floor, and every pick below costs under $25, so you can green up a whole room for less than one real statement plant. Better still, winter greenery — cedar, pine, eucalyptus, magnolia — is forgiving to fake, because the leaves are matte and textured rather than glossy. Choose well and nobody will know, least of all in soft winter lamplight.
+It is also the most renter-friendly decor there is. Nothing gets screwed into a wall, nothing leaks onto a landlord's floor, and every pick below costs under $25, so you can green up a whole room for less than one real statement plant. Better still, [winter greenery](/winter-greenery-decor-ideas-not-christmas/) — cedar, pine, eucalyptus, magnolia — is forgiving to fake, because the leaves are matte and textured rather than glossy. Choose well and nobody will know, least of all in soft winter lamplight.
 
 ### 1. Artificial Cedar Garland
 
 ![Artificial cedar garland draped along a mantel in a cozy small apartment](/assets/faux-winter-greenery-picks-under-25/idea-01.jpg)
 
-A cedar garland is the hardest-working piece of faux greenery you can buy. The soft, feathery sprays look convincing from a metre away, and one six-foot length transforms a mantel, a bookshelf top or a headboard in about thirty seconds. Because it simply drapes, there is no fixing, no hooks and no damage — perfect for rentals where the fireplace surround or shelving must stay untouched.
+A cedar garland is the hardest-working piece of faux greenery you can buy. The soft, feathery sprays look convincing from a metre away, and one six-foot length transforms a [mantel](/christmas-mantel-decor-ideas-small-apartments/), a bookshelf top or a headboard in about thirty seconds. Because it simply drapes, there is no fixing, no hooks and no damage — perfect for rentals where the fireplace surround or shelving must stay untouched.
 
 It fits anywhere you have a horizontal line that looks bare: along a TV console, over a door frame, down the centre of a dining table with candles nestled between the sprays. Fluff each branch outward after unboxing, because garlands arrive compressed and look thin until you separate the layers. Shop [artificial cedar garlands](https://www.amazon.com/s?k=artificial+cedar+garland+6ft&tag={{AMAZON_TAG}}) with wired stems so you can bend them to hold their shape.
 
@@ -50,7 +50,7 @@ They fit dining tables, kitchen islands and wide windowsills where you want some
 
 A mini tabletop pine, around 45 to 60 centimetres tall, gives you the silhouette of a Christmas tree without the floor space, the watering or the needle drop. In a small rental where a full tree would swallow the living room, a tabletop version on a bookshelf, sideboard or desk still delivers that winter focal point — and it packs away into a cupboard in January.
 
-It fits studio flats, bedrooms and home offices especially well, anywhere a corner needs softening. Choose one in a woven basket or burlap-wrapped base for a warmer look than a plastic pot, and add a short string of battery fairy lights if you want glow without hunting for a socket. Shop [mini tabletop pine trees](https://www.amazon.com/s?k=mini+tabletop+artificial+pine+tree&tag={{AMAZON_TAG}}) with dense, layered branches rather than sparse tinsel-style needles.
+It fits studio flats, bedrooms and home offices especially well, anywhere a corner needs softening. Choose one in a woven basket or burlap-wrapped base for a warmer look than a plastic pot, and add a short string of [battery fairy lights](/battery-christmas-lights-rentals-under-20/) if you want glow without hunting for a socket. Shop [mini tabletop pine trees](https://www.amazon.com/s?k=mini+tabletop+artificial+pine+tree&tag={{AMAZON_TAG}}) with dense, layered branches rather than sparse tinsel-style needles.
 
 ### 6. Faux Eucalyptus Wreath
 
@@ -96,7 +96,7 @@ Anywhere a real plant would struggle: hallways with no windows, north-facing bed
 Dust is the only maintenance. Run a cool hairdryer over garlands and wreaths every few weeks, wipe broad leaves like magnolia with a damp cloth, and shake stem bunches outdoors or over the bath. Store everything in a sealed bag or box after winter so it comes out clean next year.
 
 ### Can I hang a wreath or garland without damaging rental walls?
-Yes. Hang wreaths from an over-door hook or a wide ribbon looped over the top of the door, and simply drape garlands along mantels, shelves and headboards with no fixings at all. Adhesive hooks rated for the weight also work on smooth walls and peel off cleanly at move-out.
+Yes. Hang wreaths from an over-door hook or a wide ribbon looped over the top of the door, and simply drape garlands along mantels, shelves and headboards with no fixings at all. [Adhesive hooks](/command-hook-christmas-decor-renters-under-20/) rated for the weight also work on smooth walls and peel off cleanly at move-out.
 
 ### What should I buy first on a $25 budget?
 Start with a cedar garland. One length dresses a mantel, shelf or table and instantly makes the room feel like winter, and you can tuck in pine picks or winterberry stems later as the budget allows. If you have no mantel or shelf, a bunch of eucalyptus stems in a vase you already own is the best first buy.

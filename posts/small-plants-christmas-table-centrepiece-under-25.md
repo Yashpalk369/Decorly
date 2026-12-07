@@ -28,7 +28,7 @@ Find it on Amazon: [mini poinsettia plant live small pot](https://www.amazon.com
 
 A rosemary plant trimmed into a cone shape is a living Christmas tree for the table — and it smells like Christmas dinner before the cooking even starts. The small cone-shaped plants sold in December are usually a foot tall, which is perfect table height, and the scent releases every time someone brushes past it. After Christmas, it goes on the windowsill and into the cooking: fresh rosemary for roast potatoes all winter.
 
-Why it works: it is a tree, a centrepiece and a herb garden in one plant, and the scent does half the decorating work. Where it fits: as the single centrepiece on a small table, or as the tall anchor in the middle of a longer table with lower plants around it. The trade-off is water: rosemary hates wet feet, so let the soil dry out between waterings and make sure the pot drains.
+Why it works: it is a tree, a centrepiece and a [herb garden](/keep-herbs-alive-indoors-winter-guide/) in one plant, and the scent does half the decorating work. Where it fits: as the single centrepiece on a small table, or as the tall anchor in the middle of a longer table with lower plants around it. The trade-off is water: rosemary hates wet feet, so let the soil dry out between waterings and make sure the pot drains.
 
 Find it on Amazon: [rosemary plant christmas tree shape live](https://www.amazon.com/s?k=rosemary+plant+christmas+tree+shape+live&tag={{AMAZON_TAG}})
 
@@ -36,7 +36,7 @@ Find it on Amazon: [rosemary plant christmas tree shape live](https://www.amazon
 
 ![A christmas cactus with pink blooms in a small ceramic pot on a christmas dining table](/assets/small-plants-christmas-table-centrepiece-under-25/idea-03.jpg)
 
-A Christmas cactus in bloom is the prettiest thing you can put on a December table: arching green stems covered in pink, red or white flowers, exactly when you want them. Buy it in bud in early December and it will open over Christmas week, and because it is a cactus it forgives the warm room and the forgotten watering that kills more delicate plants. The flowers last for weeks, not days, so the centrepiece is still going strong on New Year's Day.
+A [Christmas cactus](/christmas-cactus-care-essentials-under-20/) in bloom is the prettiest thing you can put on a December table: arching green stems covered in pink, red or white flowers, exactly when you want them. Buy it in bud in early December and it will open over Christmas week, and because it is a cactus it forgives the warm room and the forgotten watering that kills more delicate plants. The flowers last for weeks, not days, so the centrepiece is still going strong on New Year's Day.
 
 Why it works: it blooms on schedule, it is almost impossible to kill, and the flowers are genuinely beautiful. Where it fits: in a low, wide pot in the centre of the table, where the arching stems can spread without blocking anyone's view. The trade-off is light: it needs a bright spot to bloom well, so do not bury it in the middle of a dark room for the whole month — give it a windowsill during the day and bring it to the table for dinner.
 
@@ -46,7 +46,7 @@ Find it on Amazon: [christmas cactus plant live blooming](https://www.amazon.com
 
 ![A small norfolk pine in a festive pot as a christmas table centrepiece with fairy lights](/assets/small-plants-christmas-table-centrepiece-under-25/idea-04.jpg)
 
-A small Norfolk pine is a real evergreen tree in miniature, soft to the touch and perfect for a table. A foot-tall plant in a festive pot, with a few tiny baubles or a string of fairy lights, is a complete centrepiece on its own — and unlike a cut tree, it keeps growing after Christmas. Given a bright spot and regular water, it becomes a houseplant for years, not a decoration for a month.
+A small Norfolk pine is a real evergreen tree in miniature, soft to the touch and perfect for a table. A foot-tall plant in a festive pot, with a few tiny baubles or a string of [fairy lights](/battery-christmas-lights-rentals-under-20/), is a complete centrepiece on its own — and unlike a cut tree, it keeps growing after Christmas. Given a bright spot and regular water, it becomes a houseplant for years, not a decoration for a month.
 
 Why it works: it is the most tree-like plant on this list, and it photographs beautifully with lights. Where it fits: as the tall centrepiece on a larger table, or on a sideboard if the dining table is too small. The trade-off is humidity: Norfolk pines dislike dry, heated rooms, so mist it every few days and keep it away from the radiator, or the lower branches will brown and drop.
 
@@ -56,7 +56,7 @@ Find it on Amazon: [norfolk pine small live plant](https://www.amazon.com/s?k=no
 
 ![White paperwhite narcissus bulbs blooming in a glass vase with pebbles on a christmas table](/assets/small-plants-christmas-table-centrepiece-under-25/idea-05.jpg)
 
-Paperwhites are the fastest Christmas centrepiece there is: a bulb planted in a glass vase of pebbles and water blooms in three to four weeks, so bulbs started in late November are in flower for Christmas. The white flowers are elegant against any table setting, the scent is strong and sweet, and the glass vase means you can watch the roots grow — which guests always comment on. A cluster of three bulbs in one wide vase makes a full, lush display for the price of a coffee.
+Paperwhites are the fastest [Christmas centrepiece](/renter-friendly-christmas-centerpiece-ideas/) there is: a bulb planted in a glass vase of pebbles and water blooms in three to four weeks, so bulbs started in late November are in flower for Christmas. The white flowers are elegant against any table setting, the scent is strong and sweet, and the glass vase means you can watch the roots grow — which guests always comment on. A cluster of three bulbs in one wide vase makes a full, lush display for the price of a coffee.
 
 Why it works: it is cheap, fast, and the flowers are pure white, which goes with any colour scheme. Where it fits: in a low glass vase or a shallow bowl in the centre of the table, where the white flowers stand out against a dark tablecloth. The trade-off is the scent: paperwhites smell strongly, and some people find it too much in a small room — if in doubt, use one bulb instead of three, or choose a less fragrant variety.
 
@@ -86,7 +86,7 @@ Find it on Amazon: [miniature cypress christmas tree live plant](https://www.ama
 
 ![A small pot of eucalyptus sprigs with silver dollar leaves as a christmas table centrepiece](/assets/small-plants-christmas-table-centrepiece-under-25/idea-08.jpg)
 
-A small pot of eucalyptus is the calm, modern centrepiece: silvery-green leaves, a fresh clean scent, and a colour that works with any table setting. A young eucalyptus in a four-inch pot is table-sized, and the round silver-dollar leaves catch the candlelight beautifully. It is also the most useful plant on the list afterwards — the leaves dry perfectly for wreaths, and a sprig in the shower is a small luxury all winter.
+A small pot of eucalyptus is the calm, modern centrepiece: silvery-green leaves, a fresh clean scent, and a colour that works with any [table setting](/small-apartment-christmas-table-setting-ideas/). A young eucalyptus in a four-inch pot is table-sized, and the round silver-dollar leaves catch the candlelight beautifully. It is also the most useful plant on the list afterwards — the leaves dry perfectly for wreaths, and a sprig in the shower is a small luxury all winter.
 
 Why it works: the scent is fresh rather than sweet, and the silver-green colour suits tables that are not red-and-green. Where it fits: down the centre of the table in a row of three small pots, mixed with candles and pinecones. The trade-off is light: eucalyptus wants the brightest spot you have, so give it the windowsill between meals and bring it to the table for dinner.
 

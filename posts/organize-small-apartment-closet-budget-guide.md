@@ -120,4 +120,4 @@ Hang anything that wrinkles or that you reach for daily — shirts, blouses, tro
 
 ### What do I do with out-of-season clothes in a small apartment?
 
-Vacuum storage bags are the renter's best friend for out-of-season clothes: they compress bulky winter jumpers or summer clothes to a third of their size, and the sealed bags slide under the bed or onto the top shelf. Label each bag by season so you can find it in six months without opening all of them.
+Vacuum storage bags are the renter's best friend for out-of-season clothes: they compress bulky winter jumpers or summer clothes to a third of their size, and the sealed bags slide [under the bed](/under-bed-storage-small-apartments-under-25/) or onto the top shelf. Label each bag by season so you can find it in six months without opening all of them.
