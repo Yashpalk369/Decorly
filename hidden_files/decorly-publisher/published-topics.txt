@@ -221,3 +221,18 @@
 2026-12-07 | christmas-tree-lights-rentals-under-25 | 9 Renter-Friendly Christmas Tree Lights Under $25 | C Roundup | rental-friendly
 2026-12-07 | make-fresh-herb-wreath-christmas-guide | How to Make a Fresh Herb Wreath for Christmas | B Guide | greenery-decor
 2026-12-07 | christmas-topiary-small-apartments-under-25 | 9 Christmas Topiary Picks for Small Apartments Under $25 | C Roundup | greenery-decor
+2026-12-08 | paper-snowflake-window-decor-ideas-small-apartments | 10 Paper Snowflake Window Decor Ideas for Small Apartments | A Listicle | small-spaces
+2026-12-08 | velvet-christmas-decor-small-apartments-under-25 | 9 Velvet Christmas Decor Picks for Small Apartments Under $25 | C Roundup | small-spaces
+2026-12-08 | host-christmas-potluck-small-rental-guide | How to Host a Christmas Potluck in a Small Rental | B Guide | rental-friendly
+2026-12-08 | renter-friendly-christmas-balcony-decor-ideas | 10 Renter-Friendly Christmas Balcony Decor Ideas Under $25 | A Listicle | rental-friendly
+2026-12-08 | diy-moss-wall-art-ideas-small-apartments | 10 DIY Moss Wall Art Ideas for Small Apartments | A Listicle | greenery-decor
+2026-12-09 | decorate-small-apartment-christmas-100-budget-guide | How to Decorate a Small Apartment for Christmas on a $100 Budget | B Guide | small-spaces
+2026-12-09 | winter-draft-stoppers-rentals-under-20 | 9 Winter Draft Stoppers for Rentals Under $20 | C Roundup | rental-friendly
+2026-12-09 | organize-rental-kitchen-after-holidays-guide | How to Organize a Rental Kitchen After the Holidays | B Guide | rental-friendly
+2026-12-09 | christmas-fern-care-indoors-winter-guide | How to Care for a Christmas Fern Indoors in Winter | B Guide | greenery-decor
+2026-12-09 | self-watering-planters-holiday-travel-under-25 | 9 Self-Watering Planters for Holiday Travel Under $25 | C Roundup | greenery-decor
+cozy-winter-window-seat-ideas-small-apartments | 2026-12-10 | 10 Cozy Winter Window Seat Ideas for Small Apartments | small-spaces | Style A listicle
+christmas-serving-boards-trays-under-25 | 2026-12-10 | 9 Festive Christmas Serving Boards and Trays Under $25 | small-spaces | Style C roundup
+hide-christmas-tree-cords-rental-ideas | 2026-12-10 | 10 Ways to Hide Christmas Tree Cords in a Rental | rental-friendly | Style A listicle
+cyclamen-display-ideas-small-apartments-winter | 2026-12-10 | 10 Cyclamen Display Ideas for Small Apartments This Winter | greenery-decor | Style A listicle
+make-kokedama-moss-ball-small-apartment-guide | 2026-12-10 | How to Make a Kokedama Moss Ball for a Small Apartment | greenery-decor | Style B guide

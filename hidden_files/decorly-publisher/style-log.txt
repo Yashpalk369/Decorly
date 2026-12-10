@@ -179,3 +179,12 @@ greenery-decor: A Listicle (2026-12-06 mistletoe-holly-alternatives-small-apartm
 small-spaces: B Guide (2026-12-07 host-christmas-brunch-small-apartment-guide); also C Roundup nutcracker-decor-small-apartments-under-25 same day
 rental-friendly: C Roundup (2026-12-07 christmas-tree-lights-rentals-under-25)
 greenery-decor: B Guide (2026-12-07 make-fresh-herb-wreath-christmas-guide); also C Roundup christmas-topiary-small-apartments-under-25 same day
+# 2026-12-08 run (2/2/1 split):
+small-spaces: C Roundup (2026-12-08 velvet-christmas-decor-small-apartments-under-25); also A Listicle paper-snowflake-window-decor-ideas-small-apartments same day
+rental-friendly: A Listicle (2026-12-08 renter-friendly-christmas-balcony-decor-ideas); also B Guide host-christmas-potluck-small-rental-guide same day
+greenery-decor: A Listicle (2026-12-08 diy-moss-wall-art-ideas-small-apartments)
+# 2026-12-09 run (1/2/2 split):
+small-spaces: B Guide (2026-12-09 decorate-small-apartment-christmas-100-budget-guide)
+rental-friendly: B Guide (2026-12-09 organize-rental-kitchen-after-holidays-guide); also C Roundup winter-draft-stoppers-rentals-under-20 same day
+greenery-decor: C Roundup (2026-12-09 self-watering-planters-holiday-travel-under-25); also B Guide christmas-fern-care-indoors-winter-guide same day
+2026-12-10: small-spaces A (window-seat) then C (serving-boards); rental-friendly A (tree-cords); greenery-decor A (cyclamen) then B (kokedama)
