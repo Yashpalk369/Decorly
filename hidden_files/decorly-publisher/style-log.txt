@@ -188,3 +188,11 @@ small-spaces: B Guide (2026-12-09 decorate-small-apartment-christmas-100-budget-
 rental-friendly: B Guide (2026-12-09 organize-rental-kitchen-after-holidays-guide); also C Roundup winter-draft-stoppers-rentals-under-20 same day
 greenery-decor: C Roundup (2026-12-09 self-watering-planters-holiday-travel-under-25); also B Guide christmas-fern-care-indoors-winter-guide same day
 2026-12-10: small-spaces A (window-seat) then C (serving-boards); rental-friendly A (tree-cords); greenery-decor A (cyclamen) then B (kokedama)
+# 2026-12-11 run (2/2/1 split):
+small-spaces: B Guide (declutter) then A Listicle (sofa styling)
+rental-friendly: B Guide (board game night) then C Roundup (lanterns)
+greenery-decor: C Roundup (dried flower bouquets)
+# 2026-12-12 run (1/2/2 split):
+small-spaces: C Roundup (shoe storage)
+rental-friendly: A Listicle (window privacy) then B Guide (workout corner)
+greenery-decor: A Listicle (olive tree) then B Guide (bird of paradise)
