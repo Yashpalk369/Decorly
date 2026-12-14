@@ -46,7 +46,7 @@ A garland along the front edge of your plant shelf ties the whole corner togethe
 
 ![Battery pillar candles glowing between terracotta plant pots in a cozy small apartment plant corner in the evening](/assets/christmas-plant-corner-styling-ideas-small-apartments/idea-06.jpg)
 
-Candlelight and greenery are a perfect pairing, but real flames and dry leaves are not — which is why battery candles were invented for plant corners. Tuck two or three flameless pillar candles of different heights between the pots, on the shelf or floor among the plant stands, and the corner gains that warm, flickering depth that makes a small apartment feel like a cabin in the best way. Choose warm-white, real-wax-look pillars with a timer remote so they glow every evening without you crawling behind the monstera to switch them on. Because there is no heat, they can sit close to foliage safely, though leaving a little breathing room still looks better and keeps leaves from resting against the wax. Group them odd-numbered and slightly uneven, like a real candle cluster. It is the cheapest atmosphere upgrade on this list, and it works long past Christmas. [Shop flameless pillar candles](https://www.amazon.com/s?k=flameless+pillar+candles+timer+remote&tag={{AMAZON_TAG}})
+Candlelight and greenery are a perfect pairing, but real flames and dry leaves are not — which is why [battery candles](/battery-christmas-candles-small-apartments-under-20/) were invented for plant corners. Tuck two or three flameless pillar candles of different heights between the pots, on the shelf or floor among the plant stands, and the corner gains that warm, flickering depth that makes a small apartment feel like a cabin in the best way. Choose warm-white, real-wax-look pillars with a timer remote so they glow every evening without you crawling behind the monstera to switch them on. Because there is no heat, they can sit close to foliage safely, though leaving a little breathing room still looks better and keeps leaves from resting against the wax. Group them odd-numbered and slightly uneven, like a real candle cluster. It is the cheapest atmosphere upgrade on this list, and it works long past Christmas. [Shop flameless pillar candles](https://www.amazon.com/s?k=flameless+pillar+candles+timer+remote&tag={{AMAZON_TAG}})
 
 ### 7. Ribbon Bows on Larger Leaves and Stems
 
@@ -64,7 +64,7 @@ Ground the corner the way a tree skirt grounds a Christmas tree: with something 
 
 ![Christmas cards tucked among houseplant leaves and small pots on a styled shelf in a cozy small apartment](/assets/christmas-plant-corner-styling-ideas-small-apartments/idea-09.jpg)
 
-Your plant corner is the perfect home for the Christmas cards that otherwise end up in a sad pile on the counter. Tuck cards upright between pots, lean them against larger planters, or clip them to trailing vines and shelf edges with mini clothespins so the artwork becomes part of the display. Cards bring exactly what a green corner wants in December: reds, golds, snowy scenes and handwritten warmth, all for free. Keep paper away from soil and watering splash zones, and rotate new arrivals to the front as they come in so senders get their moment. In a small apartment this also solves a real storage problem — no mantel, no sideboard, no problem, the plants hold the cards. After the holidays, the prettiest cards can be trimmed into gift tags for next year, which is about as budget-friendly as decor gets. [Shop mini clothespins](https://www.amazon.com/s?k=mini+clothespins+for+photos&tag={{AMAZON_TAG}})
+Your plant corner is the perfect home for the [Christmas cards](/renter-friendly-christmas-card-display-ideas/) that otherwise end up in a sad pile on the counter. Tuck cards upright between pots, lean them against larger planters, or clip them to trailing vines and shelf edges with mini clothespins so the artwork becomes part of the display. Cards bring exactly what a green corner wants in December: reds, golds, snowy scenes and handwritten warmth, all for free. Keep paper away from soil and watering splash zones, and rotate new arrivals to the front as they come in so senders get their moment. In a small apartment this also solves a real storage problem — no mantel, no sideboard, no problem, the plants hold the cards. After the holidays, the prettiest cards can be trimmed into gift tags for next year, which is about as budget-friendly as decor gets. [Shop mini clothespins](https://www.amazon.com/s?k=mini+clothespins+for+photos&tag={{AMAZON_TAG}})
 
 ### 10. A Cozy Chair and Throw Beside the Greenery
 
@@ -80,7 +80,7 @@ Yes, as long as decorations are lightweight, loose and heat-free. Use mini shatt
 
 ### What is the best plant to use as a Christmas tree in a small apartment?
 
-A Norfolk pine is the classic choice because it looks like a miniature Christmas tree and lives on as a houseplant. A fiddle leaf fig, olive tree or rubber plant also works beautifully dressed with mini ornaments, especially if you already own one.
+A Norfolk pine is the classic choice because it looks like a miniature Christmas tree and lives on as a houseplant. A [fiddle leaf fig](/keep-fiddle-leaf-fig-alive-winter-guide/), olive tree or rubber plant also works beautifully dressed with mini ornaments, especially if you already own one.
 
 ### How do I make a plant corner look festive on a budget?
 

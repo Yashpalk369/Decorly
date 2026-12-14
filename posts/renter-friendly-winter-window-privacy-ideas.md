@@ -52,13 +52,13 @@ Privacy does not have to look plain. Faux stained-glass static-cling film turns 
 
 ![Trailing plants hanging from a tension rod across a rental apartment window](/assets/renter-friendly-winter-window-privacy-ideas/idea-07.jpg)
 
-A tension rod across the top of the window frame can hold more than curtains. Hang three or four trailing plants — pothos, string of hearts, or a fern — in lightweight pots at staggered heights, and their foliage creates a living privacy screen that still lets light filter through. It works best combined with a sheer or café curtain behind, filling the gaps plants alone would leave, and it softens the hard rectangle of a rental window beautifully. Keep pots light, check the rod's weight rating, and choose plants that tolerate the cooler air near winter glass. Water them in the sink, not in place, to protect the sill and your deposit. [Shop hanging planters for windows](https://www.amazon.com/s?k=hanging+planters+window+indoor&tag={{AMAZON_TAG}})
+A tension rod across the top of the window frame can hold more than curtains. Hang three or four [trailing plants](/trailing-plants-small-apartment-winter-ideas/) — pothos, string of hearts, or a fern — in lightweight pots at staggered heights, and their foliage creates a living privacy screen that still lets light filter through. It works best combined with a sheer or café curtain behind, filling the gaps plants alone would leave, and it softens the hard rectangle of a rental window beautifully. Keep pots light, check the rod's weight rating, and choose plants that tolerate the cooler air near winter glass. Water them in the sink, not in place, to protect the sill and your deposit. [Shop hanging planters for windows](https://www.amazon.com/s?k=hanging+planters+window+indoor&tag={{AMAZON_TAG}})
 
 ### 8. Stand a Folding Screen in Front of the Window
 
 ![Folding rattan screen standing in front of a rental living room window](/assets/renter-friendly-winter-window-privacy-ideas/idea-08.jpg)
 
-Sometimes the best window treatment is not on the window at all. A folding screen — rattan, cane, linen panels, or slatted wood — placed a foot in front of a street-facing window blocks direct sightlines while light spills around its edges, keeping the room bright. It is completely freestanding, so there is nothing to install, and it moves wherever privacy is needed: in front of a ground-floor window at night, beside a desk for video calls, or around a guest bed. In winter, the screen also breaks the cold downdraught that rolls off large panes. Choose a warm natural material so it reads as furniture, not a barricade, and fold it flat when you want the full view back. [Shop folding room divider screens](https://www.amazon.com/s?k=folding+room+divider+screen+rattan&tag={{AMAZON_TAG}})
+Sometimes the best window treatment is not on the window at all. A folding screen — rattan, cane, linen panels, or slatted wood — placed a foot in front of a street-facing window blocks direct sightlines while light spills around its edges, keeping the room bright. It is completely freestanding, so there is nothing to install, and it moves wherever privacy is needed: in front of a ground-floor window at night, beside a desk for video calls, or around a [guest bed](/create-guest-bed-small-rental-christmas-guide/). In winter, the screen also breaks the cold downdraught that rolls off large panes. Choose a warm natural material so it reads as furniture, not a barricade, and fold it flat when you want the full view back. [Shop folding room divider screens](https://www.amazon.com/s?k=folding+room+divider+screen+rattan&tag={{AMAZON_TAG}})
 
 ### 9. Swag a Fabric Scarf on Removable Hooks
 
@@ -84,7 +84,7 @@ Yes — good frosted or linen-look film blurs shapes into soft shadows even with
 
 ### What is the cheapest renter-friendly window privacy option?
 
-Peel-and-stick paper blinds and static-cling film are the cheapest, usually covering a window for the price of a takeaway coffee or two. Café curtains on a tension rod cost a little more but last for years and move with you to the next rental, making them the best long-term budget buy.
+[Peel-and-stick](/peel-and-stick-wallpaper-rental-ideas/) paper blinds and static-cling film are the cheapest, usually covering a window for the price of a takeaway coffee or two. Café curtains on a tension rod cost a little more but last for years and move with you to the next rental, making them the best long-term budget buy.
 
 ### How do I keep daylight while blocking neighbours' view?
 

@@ -16,7 +16,7 @@ Every pick below was chosen for renters first: nothing to install, nothing that 
 
 ![Padded folding stool beside a small sofa in a cozy rental living room at Christmas](/assets/extra-seating-holiday-guests-rentals-under-25/idea-01.jpg)
 
-A padded folding stool is the closest thing to a real chair that still vanishes into a closet. Look for a cushioned vinyl or fabric seat, a sturdy steel or wood frame, and a stated weight capacity of at least 250 pounds so guests actually relax instead of perching nervously. It works at the dining table, pulled up to the coffee table for board games, or as a side seat next to the sofa with a drink in hand. Because it has no back, it tucks under most tables and does not block sightlines in a small room. When the night ends, it folds to about two inches thick and slides behind a door, under the bed, or into the gap beside the fridge. [Shop padded folding stools](https://www.amazon.com/s?k=padded+folding+stool&tag={{AMAZON_TAG}})
+A padded folding stool is the closest thing to a real chair that still vanishes into a closet. Look for a cushioned vinyl or fabric seat, a sturdy steel or wood frame, and a stated weight capacity of at least 250 pounds so guests actually relax instead of perching nervously. It works at the dining table, pulled up to the coffee table for [board games](/christmas-board-game-night-small-rental-guide/), or as a side seat next to the sofa with a drink in hand. Because it has no back, it tucks under most tables and does not block sightlines in a small room. When the night ends, it folds to about two inches thick and slides behind a door, under the bed, or into the gap beside the fridge. [Shop padded folding stools](https://www.amazon.com/s?k=padded+folding+stool&tag={{AMAZON_TAG}})
 
 ### 2. Floor Cushions in a Set of Two or Four
 
@@ -52,7 +52,7 @@ Stackable stools are the quiet workhorses of small-space hosting: two or three n
 
 ![Long bench cushion on a storage bench under a window with holiday cushions in a rental](/assets/extra-seating-holiday-guests-rentals-under-25/idea-07.jpg)
 
-If your rental already has a storage bench, trunk, window seat, or even a low bookshelf, a long bench cushion turns it into seating for two or three guests for the price of one pick. Choose a cushion at least two inches thick with ties or a non-slip backing so it does not slide, in a washable fabric that picks up your holiday palette. Placed along a wall or under a window, bench seating keeps the middle of the room open for mingling and gives the gathering a cafe-booth coziness guests gravitate to. When the holidays end, the cushion rolls or folds into a closet, and the bench goes back to holding blankets and shoes. [Shop bench cushion for storage bench](https://www.amazon.com/s?k=bench+cushion+storage+bench&tag={{AMAZON_TAG}})
+If your rental already has a storage bench, trunk, [window seat](/cozy-winter-window-seat-ideas-small-apartments/), or even a low bookshelf, a long bench cushion turns it into seating for two or three guests for the price of one pick. Choose a cushion at least two inches thick with ties or a non-slip backing so it does not slide, in a washable fabric that picks up your holiday palette. Placed along a wall or under a window, bench seating keeps the middle of the room open for mingling and gives the gathering a cafe-booth coziness guests gravitate to. When the holidays end, the cushion rolls or folds into a closet, and the bench goes back to holding blankets and shoes. [Shop bench cushion for storage bench](https://www.amazon.com/s?k=bench+cushion+storage+bench&tag={{AMAZON_TAG}})
 
 ### 8. Pouf Ottoman in a Woven or Knitted Finish
 
@@ -82,7 +82,7 @@ Yes, if you choose thick, firm cushions of at least three inches and place them 
 
 ### How do I make budget extra seating look intentional, not improvised?
 
-Stick to one palette — terracotta, cream, and sage work with most rentals — and repeat it across cushions, throws, and the pouf. Drape a throw over folding chairs, add a tray to ottomans, and arrange seats in a loose circle facing each other so the setup reads as a designed conversation area.
+Stick to one palette — terracotta, cream, and sage work with most rentals — and repeat it across cushions, throws, and the pouf. Drape a throw over folding chairs, add a tray to [ottomans](/storage-ottomans-small-apartments-under-25/), and arrange seats in a loose circle facing each other so the setup reads as a designed conversation area.
 
 ### Will extra seating damage rental floors?
 

@@ -28,7 +28,7 @@ When floor space is genuinely zero, the back of a door is free real estate. A cl
 
 ![Black raised-edge boot tray with snowy winter boots by an apartment door](/assets/shoe-storage-small-apartment-entryways-under-25/idea-03.jpg)
 
-In winter, storage is only half the job — containing meltwater, grit, and road salt protects rental floors and your deposit. A boot tray with raised edges and a ribbed or grooved base catches drips under two or three pairs of boots while they dry, instead of letting puddles creep across laminate or carpet. **Why it works:** it defines exactly where wet shoes belong, so guests follow the system without being told. **Where it fits:** directly inside the front door, beside a shoe rack, or under a bench. Choose a tray slightly larger than your longest boots, empty it weekly, and layer a washable mat underneath on truly slushy weeks. [Shop raised-edge boot trays for entryways](https://www.amazon.com/s?k=boot+tray+entryway+raised+edge&tag={{AMAZON_TAG}})
+In winter, storage is only half the job — containing meltwater, grit, and road salt protects [rental floors](/protect-rental-floors-winter-salt-guide/) and your deposit. A boot tray with raised edges and a ribbed or grooved base catches drips under two or three pairs of boots while they dry, instead of letting puddles creep across laminate or carpet. **Why it works:** it defines exactly where wet shoes belong, so guests follow the system without being told. **Where it fits:** directly inside the front door, beside a shoe rack, or under a bench. Choose a tray slightly larger than your longest boots, empty it weekly, and layer a washable mat underneath on truly slushy weeks. [Shop raised-edge boot trays for entryways](https://www.amazon.com/s?k=boot+tray+entryway+raised+edge&tag={{AMAZON_TAG}})
 
 ### 4. Clear Stackable Shoe Boxes for the Closet Overflow
 
@@ -70,7 +70,7 @@ Shoe collections change with the season, and an expandable rack changes with the
 
 ### How many pairs of shoes should live in a small apartment entryway?
 
-Four to six everyday pairs is the sweet spot for most small entryways — roughly two rotating pairs per person plus guest slippers. Everything else belongs in a closet, clear stackable boxes, or under-bed storage, so the door zone stays clear and the system stays easy to maintain.
+Four to six everyday pairs is the sweet spot for most small entryways — roughly two rotating pairs per person plus guest slippers. Everything else belongs in a closet, clear stackable boxes, or [under-bed storage](/under-bed-storage-small-apartments-under-25/), so the door zone stays clear and the system stays easy to maintain.
 
 ### What is the best shoe storage for a tiny entryway with no floor space?
 
@@ -82,7 +82,7 @@ Stand wet boots on a raised-edge boot tray inside the door so meltwater and grit
 
 ### Can shoe storage really cost under $25?
 
-Yes. Slim two-tier racks, boot trays, over-the-door organizers, shoe stackers, and woven baskets all regularly sell under $25, especially in simple metal, plastic, or fabric designs. Spend on the one main system your space needs first, then add a boot tray for winter.
+Yes. Slim two-tier racks, boot trays, over-the-door organizers, shoe stackers, and [woven baskets](/woven-storage-baskets-small-rentals-under-25/) all regularly sell under $25, especially in simple metal, plastic, or fabric designs. Spend on the one main system your space needs first, then add a boot tray for winter.
 
 ### How do I stop shoes piling up by the door again?
 

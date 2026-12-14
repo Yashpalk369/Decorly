@@ -8,7 +8,7 @@ hero: hero-terra
 motif: 🍽️
 ---
 
-A Christmas potluck is the smartest party a renter can host. Guests bring the food, so your budget stays small, your tiny kitchen is not asked to produce a full holiday dinner, and everyone gets to show off a favorite dish. The challenge is not the cooking. It is fitting people, serving bowls, coats and drinks into a small rental without scuffing floors, marking walls or putting your deposit at risk.
+A Christmas potluck is the smartest party a renter can host. Guests bring the food, so your budget stays small, your tiny kitchen is not asked to produce a full holiday dinner, and everyone gets to show off a favorite dish. The challenge is not the cooking. It is fitting people, [serving bowls](/christmas-serving-boards-trays-under-25/), coats and drinks into a small rental without scuffing floors, marking walls or putting your deposit at risk.
 
 This guide walks through the whole setup in eight steps, from assigning dishes to protecting your entryway. Everything here is renter-friendly and budget-first: furniture you already own, removable decor, washable layers over floors and counters, and inexpensive serving pieces that store flat afterward. Follow the order and your small rental will feel warm, organized and genuinely festive.
 
@@ -64,7 +64,7 @@ For dishes that arrive in baking pans, a low oven at its gentlest setting holds 
 
 ![A small Christmas dessert table in a rental apartment with cookies, cake and battery candles](/assets/host-christmas-potluck-small-rental-guide/idea-07.jpg)
 
-Desserts deserve separation. A small table, desk or cleared bookshelf away from the main buffet becomes the sweet station, which spreads guests around the room instead of piling everyone into the kitchen. It also keeps cookies and cake safe from gravy splashes and gives you a pretty focal point to decorate with battery candles and a short garland.
+Desserts deserve separation. A small table, desk or cleared bookshelf away from the main buffet becomes the sweet station, which spreads guests around the room instead of piling everyone into the kitchen. It also keeps cookies and cake safe from gravy splashes and gives you a pretty focal point to decorate with [battery candles](/battery-christmas-candles-small-apartments-under-20/) and a short garland.
 
 Set out small plates, forks and napkins there, plus coffee or tea if space allows, so the end of the meal runs itself. If you love a sweet-focused gathering, our [Christmas cookie swap guide for small rentals](/host-christmas-cookie-swap-small-rental-guide/) uses the same layout. Leftovers travel home easily when you keep a few inexpensive containers by the dessert table. [Shop small dessert plates for parties](https://www.amazon.com/s?k=small+dessert+plates+party&tag={{AMAZON_TAG}})
 

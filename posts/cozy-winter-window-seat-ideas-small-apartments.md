@@ -40,7 +40,7 @@ Comfort is what separates a window seat you photograph once from one you use eve
 
 ![Layered knit throw blankets draped over a cozy window seat](/assets/cozy-winter-window-seat-ideas-small-apartments/idea-05.jpg)
 
-Windows are the coldest spot in most rentals, so textiles do the heavy lifting in winter. Drape one chunky knit throw over the seat itself to insulate you from a chilly bench, then fold a second, lighter blanket at one end for pulling over your legs. Layering two textures, such as waffle weave with faux fur or cable knit with brushed cotton, looks rich even when both pieces were inexpensive. Stick to a tight palette of cream, terracotta, and sage so the corner feels calm rather than cluttered. Keep one throw permanently on the seat and rotate the second for washing. That small routine means the nook always looks ready, which quietly invites you to sit down more often. [Shop cozy throw blankets for winter](https://www.amazon.com/s?k=cozy+knit+throw+blanket+winter&tag={{AMAZON_TAG}})
+Windows are the coldest spot in most rentals, so textiles do the heavy lifting in winter. Drape one chunky knit throw over the seat itself to insulate you from a chilly bench, then fold a second, lighter blanket at one end for pulling over your legs. Layering two textures, such as waffle weave with [faux fur](/faux-fur-throws-cushions-small-apartments-under-25/) or cable knit with brushed cotton, looks rich even when both pieces were inexpensive. Stick to a tight palette of cream, terracotta, and sage so the corner feels calm rather than cluttered. Keep one throw permanently on the seat and rotate the second for washing. That small routine means the nook always looks ready, which quietly invites you to sit down more often. [Shop cozy throw blankets for winter](https://www.amazon.com/s?k=cozy+knit+throw+blanket+winter&tag={{AMAZON_TAG}})
 
 ### 6. Hang Warm Fairy Lights Around the Frame
 
@@ -52,7 +52,7 @@ Winter daylight disappears early, and a window seat that only works at noon will
 
 ![Thermal curtains framing a cozy winter window seat in a rental](/assets/cozy-winter-window-seat-ideas-small-apartments/idea-07.jpg)
 
-Curtains do three jobs at once in a winter window seat: they frame the nook like a little stage, block drafts from old rental windows, and add the height that makes a small apartment feel taller. Hang thermal or blackout-lined panels as high and wide as your lease allows, using a tension rod inside the frame or removable hooks if drilling is banned. When open, the panels should stack mostly on the wall, not over the glass, so you keep every bit of weak winter sun. Cream linen-look fabric keeps things bright, while sage or terracotta adds warmth against pale walls. At night, drawing them behind the seat creates a cocoon effect that feels surprisingly private. [Shop thermal curtains for drafty windows](https://www.amazon.com/s?k=thermal+curtains+drafty+windows&tag={{AMAZON_TAG}})
+Curtains do three jobs at once in a [winter window](/renter-friendly-winter-window-privacy-ideas/) seat: they frame the nook like a little stage, block drafts from old rental windows, and add the height that makes a small apartment feel taller. Hang thermal or blackout-lined panels as high and wide as your lease allows, using a tension rod inside the frame or removable hooks if drilling is banned. When open, the panels should stack mostly on the wall, not over the glass, so you keep every bit of weak winter sun. Cream linen-look fabric keeps things bright, while sage or terracotta adds warmth against pale walls. At night, drawing them behind the seat creates a cocoon effect that feels surprisingly private. [Shop thermal curtains for drafty windows](https://www.amazon.com/s?k=thermal+curtains+drafty+windows&tag={{AMAZON_TAG}})
 
 ### 8. Add a Tiny Side Table or Tray for Tea and Books
 
@@ -84,7 +84,7 @@ Aim for around 18 inches including the cushion, and keep the top at or just belo
 
 ### How do I make a window seat warm in winter?
 
-Layer textiles first: a thick seat pad, two throw blankets, and thermal curtains to block drafts. Add warm fairy lights or a shaded reading lamp for evening glow, and put a small rug underfoot so cold floors do not undo all that coziness.
+Layer textiles first: a thick seat pad, two [throw blankets](/cozy-throw-blankets-renters-under-25/), and thermal curtains to block drafts. Add warm fairy lights or a shaded reading lamp for evening glow, and put a small rug underfoot so cold floors do not undo all that coziness.
 
 ### Can a window seat work in a very small apartment?
 

@@ -10,7 +10,7 @@ motif: 🥫
 
 A small apartment pantry is usually a single cupboard, a narrow shelf, or — in the smallest flats — a couple of shelves above the fridge. It holds the same groceries as a big family pantry, just in a quarter of the space, and the result is familiar: cans stacked three deep, bags of rice sliding out every time you open the door, and a jar of something you bought twice because you could not see the first one. The good news is that pantry chaos is a systems problem, not a space problem. With the right containers and a simple zoning habit, even a single shelf can work like a proper pantry.
 
-The ten ideas below cost little — most under $25, several free — and none of them needs a drill, a landlord's permission, or a weekend of work. They work in a dedicated pantry cupboard, a kitchen cupboard you have claimed as a pantry, or a freestanding shelf in a studio. Start with the zone plan, add the containers that match your actual shopping habits, and keep the system simple enough that you will still be using it in six months.
+The ten ideas below cost little — most under $25, several free — and none of them needs a drill, a landlord's permission, or a weekend of work. They work in a dedicated pantry cupboard, a [kitchen cupboard](/organize-rental-kitchen-after-holidays-guide/) you have claimed as a pantry, or a freestanding shelf in a studio. Start with the zone plan, add the containers that match your actual shopping habits, and keep the system simple enough that you will still be using it in six months.
 
 ### 1. Zone the Pantry by How You Cook
 
