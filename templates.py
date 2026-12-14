@@ -73,6 +73,7 @@ def footer():
 <a href="/about/">About</a></div>
 <div><h4>Site</h4>
 <a href="/feed.xml">RSS Feed</a>
+<a href="/contact/">Contact</a>
 <a href="/privacy-policy/">Privacy Policy</a>
 <a href="/sitemap.xml">Sitemap</a></div>
 </div><div class="footer-bottom">
@@ -205,3 +206,13 @@ def cat_visual_card(slug, cat, img_slug, n):
 <img src="/assets/{esc(img_slug)}/hero.jpg" alt="{esc(cat['name'])}" loading="lazy">
 <span class="cat-visual-label"><strong>{esc(cat['name'])}</strong>
 <em>{n} idea{'s' if n != 1 else ''} →</em></span></a>"""
+
+
+def itemlist_ld(post, items):
+    """items: [(name, url)] from numbered H3 listicle sections."""
+    return {"@context": "https://schema.org", "@type": "ItemList",
+            "name": post["title"],
+            "numberOfItems": len(items),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": name, "url": url}
+                for i, (name, url) in enumerate(items, start=1)]}

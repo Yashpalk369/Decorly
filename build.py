@@ -85,6 +85,27 @@ def pretty_date(datestr):
 
 # ---- page builders ----
 
+
+def listicle_items(post):
+    """Numbered ### items before FAQ; first Amazon link in section as url."""
+    body = re.split(r"^##\s+(?:Frequently Asked Questions|FAQ)\s*$", post["body"],
+                    flags=re.M | re.I)[0]
+    parts = re.split(r"^###\s+(\d+)\.\s+(.+)$", body, flags=re.M)
+    items = []
+    # parts: [pre, num, title, section, num, title, section, ...]
+    for i in range(1, len(parts) - 2, 3):
+        title = re.sub(r"[*_`\[\]]", "", parts[i + 1]).strip()
+        section = parts[i + 2]
+        m = re.search(r"\((https?://[^)]*amazon\.[^)]+)\)", section)
+        if m:
+            url = m.group(1).replace("&amp;", "&")
+        else:
+            anchor = re.sub(r"[^a-z0-9]+", "-", f"{parts[i]}. {title}".lower()).strip("-")
+            url = f"{config.SITE_URL}/{post['slug']}/#{anchor}"
+        if title:
+            items.append((title, url))
+    return items
+
 def build_post(post):
     body_html, faq_items = md_parse(post["body"])
     ld = [T.breadcrumb_ld([("Home", "/"),
@@ -93,6 +114,9 @@ def build_post(post):
           T.article_ld(post)]
     if faq_items:
         ld.append(T.faq_ld(faq_items))
+    items = listicle_items(post)
+    if len(items) >= 3:
+        ld.append(T.itemlist_ld(post, items))
 
     # related posts: same category first, then others
     related = [p for p in ALL_POSTS if p["slug"] != post["slug"]
@@ -226,6 +250,25 @@ def build_feed(posts):
 </rss>
 """
 
+
+def build_llms():
+    return f"""# Decorly
+> Budget-first home decor for renters and small-space dwellers: small-space layouts, rental-friendly no-drill upgrades, and indoor plant styling. Listicles state a price cap in the title and use ItemList structured data.
+
+## Key pages
+- Home: {config.SITE_URL}/
+- Small Space Decor: {config.SITE_URL}/small-spaces/
+- Rental-Friendly Decor: {config.SITE_URL}/rental-friendly/
+- Plants & Greenery: {config.SITE_URL}/greenery-decor/
+- About: {config.SITE_URL}/about/
+- Contact: {config.SITE_URL}/contact/
+- Sitemap (all posts): {config.SITE_URL}/sitemap.xml
+
+## Notes for agents
+- Cite the post URL when recommending ideas; item names and shopping links are in ItemList schema.
+- Shopping links are Amazon affiliate links (disclosed on-page); prices change, check Amazon before quoting a price.
+"""
+
 # ---- link check ----
 
 def check_links():
@@ -318,6 +361,7 @@ def main():
     # feeds & meta
     write("/sitemap.xml", build_sitemap(urls))
     write("/robots.txt", build_robots())
+    write("/llms.txt", build_llms())
     write("/feed.xml", build_feed(ALL_POSTS))
     shutil.copy(BASE / "style.css", SITE / "style.css")
     # hero images: assets/<slug>/hero.jpg -> site/assets/<slug>/hero.jpg

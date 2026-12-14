@@ -21,7 +21,12 @@ def inline(text):
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", text)
     text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1" loading="lazy">', text)
-    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
+    def _link(m):
+        label, url = m.group(1), m.group(2)
+        if "amazon." in url or "tag=" in url:
+            return f'<a href="{url}" rel="sponsored nofollow noopener" target="_blank">{label}</a>'
+        return f'<a href="{url}">{label}</a>'
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _link, text)
     return text
 
 def strip_tags(html):
@@ -73,7 +78,8 @@ def render_block(kind, payload):
     if kind == "h2":
         return f"<h2>{inline(payload)}</h2>"
     if kind == "h3":
-        return f"<h3>{inline(payload)}</h3>"
+        slug = re.sub(r"[^a-z0-9]+", "-", strip_tags(inline(payload)).lower()).strip("-")
+        return f'<h3 id="{slug}">{inline(payload)}</h3>' 
     if kind == "p":
         return f"<p>{inline(payload)}</p>"
     if kind == "quote":
