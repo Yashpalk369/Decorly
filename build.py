@@ -362,6 +362,7 @@ def main():
     write("/sitemap.xml", build_sitemap(urls))
     write("/robots.txt", build_robots())
     write("/llms.txt", build_llms())
+    write("/507061c355f346e4a1c6d72b70eaf917.txt", "507061c355f346e4a1c6d72b70eaf917")
     write("/feed.xml", build_feed(ALL_POSTS))
     shutil.copy(BASE / "style.css", SITE / "style.css")
     # hero images: assets/<slug>/hero.jpg -> site/assets/<slug>/hero.jpg
