@@ -196,3 +196,31 @@ greenery-decor: C Roundup (dried flower bouquets)
 small-spaces: C Roundup (shoe storage)
 rental-friendly: A Listicle (window privacy) then B Guide (workout corner)
 greenery-decor: A Listicle (olive tree) then B Guide (bird of paradise)
+# 2026-12-13 run (2/2/1 split):
+small-spaces: A Listicle (christmas-photo-display) then B Guide (christmas-coffee-station)
+rental-friendly: C Roundup (extra-seating) then A Listicle (christmas-tv-stand-styling)
+greenery-decor: C Roundup (indoor-herb-garden-kits)
+# 2026-12-14 run (2/1/2 split):
+small-spaces: C Roundup (christmas-cookie-jars-canisters) then A Listicle (christmas-desk-decor)
+rental-friendly: B Guide (new-years-eve-photo-backdrop)
+greenery-decor: A Listicle (christmas-plant-corner-styling) then B Guide (force-tulip-bulbs)
+# 2026-12-15 run (1/2/2 split):
+small-spaces: B Guide (decorate-studio-apartment-christmas)
+rental-friendly: A Listicle (christmas-decor-storage) then C Roundup (christmas-kitchen-towels-oven-mitts)
+greenery-decor: C Roundup (winter-flowering-houseplants) then A Listicle (air-plant-christmas-ornaments)
+# 2026-12-16 run (2/2/1 split):
+small-spaces: C Roundup (christmas-night-lights) then A Listicle (christmas-breakfast-nook) — order written A then C; last = C
+rental-friendly: B Guide (host-january-soup-night); also A Listicle (renter-friendly-january-decor) same day; last = B
+greenery-decor: B Guide (january-houseplant-reset)
+# 2026-12-17 run (1/2/2 split):
+small-spaces: B Guide (decorate-small-apartment-new-years-eve-guide)
+rental-friendly: A Listicle (renter-friendly-january-bathroom-refresh-ideas) then C Roundup (january-home-reset-essentials-rentals-under-25); last = C
+greenery-decor: A Listicle (valentines-day-plant-gift-ideas-small-apartments) then C Roundup (pink-red-houseplants-valentines-under-25); last = C
+# 2026-12-18 run (2/2/1 split):
+small-spaces: A Listicle (vision-board-corner) then C Roundup (january-desk-reset); last = C
+rental-friendly: A Listicle (valentines-day-decor) then B Guide (galentines-brunch); last = B
+greenery-decor: B Guide (start-seeds-indoors-january)
+# 2026-12-19 run (1/2/2 split):
+small-spaces: A Listicle (after-christmas-living-room-refresh)
+rental-friendly: A Listicle (valentines-day-table-setting) then C Roundup (cozy-january-throw-pillow-covers); last = C
+greenery-decor: A Listicle (orchid-styling) then C Roundup (valentines-day-flower-vases); last = C
