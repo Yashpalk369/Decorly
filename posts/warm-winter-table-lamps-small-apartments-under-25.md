@@ -56,7 +56,7 @@ Where it fits: a corner that needs both light and interest — beside an armchai
 
 ![A terracotta ceramic base table lamp with a cream shade glowing in a small apartment](/assets/warm-winter-table-lamps-small-apartments-under-25/idea-05.jpg)
 
-A terracotta ceramic base brings the warmth of clay into the room before you even switch it on. The earthy, matte finish grounds a light palette, echoes terracotta cushions and plant pots, and makes a budget lamp feel handcrafted rather than mass-produced. Topped with a cream linen or cotton shade, it gives you two layers of warmth — the colour of the base and the glow through the fabric — which is exactly what a north-facing rental needs in December. Ceramic bases are also reassuringly sturdy on wobbly rental side tables, and under-$25 versions are easy to find in rounded, vase-like shapes.
+A terracotta ceramic base brings the warmth of clay into the room before you even switch it on. The earthy, matte finish grounds a light palette, echoes terracotta cushions and [plant pots](/winter-plant-pots-small-apartments-under-25/), and makes a budget lamp feel handcrafted rather than mass-produced. Topped with a cream linen or cotton shade, it gives you two layers of warmth — the colour of the base and the glow through the fabric — which is exactly what a north-facing rental needs in December. Ceramic bases are also reassuringly sturdy on wobbly rental side tables, and under-$25 versions are easy to find in rounded, vase-like shapes.
 
 Where it fits: the living-room side table if you want a warmer alternative to the plain drum lamp, or a bedroom dresser where the clay tone warms up white bedding. It is a natural partner for the textures in our [cosy winter bedroom ideas](/cosy-winter-bedroom-ideas-small-apartments/). Choose a shade wider than the base for balanced proportions, and a warm bulb to keep the clay tones rich rather than grey.
 
@@ -106,7 +106,7 @@ Where it fits: obviously the bedside, especially in a studio where the bed is vi
 
 ### What bulb warmth is best for a cozy winter apartment?
 
-Choose warm white, around 2700K, for living rooms and bedrooms in winter. It mimics candlelight and late-afternoon sun, flatters skin and warm paint colours, and helps your body wind down in the evening. Save cooler 4000K bulbs for kitchens and desks where you need to see detail, and avoid 5000K daylight bulbs in sitting areas — they are what makes rental ceiling lights feel so harsh.
+Choose warm white, around 2700K, for living rooms and bedrooms in winter. It mimics [candlelight](/winter-candle-holders-small-apartments-under-25/) and late-afternoon sun, flatters skin and warm paint colours, and helps your body wind down in the evening. Save cooler 4000K bulbs for kitchens and desks where you need to see detail, and avoid 5000K daylight bulbs in sitting areas — they are what makes rental ceiling lights feel so harsh.
 
 ### Are cordless rechargeable lamps bright enough for a small apartment?
 

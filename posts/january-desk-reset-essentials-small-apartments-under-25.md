@@ -40,7 +40,7 @@ A desk mat is the fastest way to define a workspace inside a studio or bedroom c
 
 ![Slim warm LED desk lamp glowing beside a laptop at dusk](/assets/january-desk-reset-essentials-small-apartments-under-25/idea-04.jpg)
 
-January light disappears early, and a harsh ceiling bulb makes a small room feel colder than it is. A slim LED desk lamp with warm, dimmable light fixes both problems for very little money. Look for touch controls, at least three brightness levels, and a head that tilts so you can bounce light off the wall for video calls instead of blasting your face. A narrow base or clamp-free footprint matters on a small desk; some models fold nearly flat for storage. Place it on the opposite side of your writing hand to avoid shadows, and use the lowest warm setting in the evening so the desk corner feels cosy rather than clinical.
+January light disappears early, and a harsh ceiling bulb makes a small room feel colder than it is. A slim LED [desk lamp](/warm-winter-table-lamps-small-apartments-under-25/) with warm, dimmable light fixes both problems for very little money. Look for touch controls, at least three brightness levels, and a head that tilts so you can bounce light off the wall for video calls instead of blasting your face. A narrow base or clamp-free footprint matters on a small desk; some models fold nearly flat for storage. Place it on the opposite side of your writing hand to avoid shadows, and use the lowest warm setting in the evening so the desk corner feels cosy rather than clinical.
 
 [Shop warm LED desk lamps](https://www.amazon.com/s?k=warm+led+desk+lamp+dimmable+small&tag={{AMAZON_TAG}})
 
@@ -64,7 +64,7 @@ Headphones left flat on the desk eat surprising space and tangle with everything
 
 ![Trailing pothos in a terracotta pot beside a laptop](/assets/january-desk-reset-essentials-small-apartments-under-25/idea-07.jpg)
 
-A desk reset should feel alive, not just tidy, and a small pothos is the easiest way to add that feeling in midwinter. It tolerates the lower light of a January apartment, forgives an occasional missed watering, and trails softly over the edge of a terracotta pot that warms up all the screens and cables around it. Keep it small — a four-inch pot is plenty — and place it where it catches indirect window light without blocking your screen. If you are new to indoor plants, start with our [easiest houseplants for small apartments under $25](/easiest-houseplants-small-apartments-under-25/). One green corner genuinely changes how the whole desk feels at 4 p.m. in January.
+A desk reset should feel alive, not just tidy, and a small [pothos](/pothos-care-ideas-small-apartments/) is the easiest way to add that feeling in midwinter. It tolerates the lower light of a January apartment, forgives an occasional missed watering, and trails softly over the edge of a terracotta pot that warms up all the screens and cables around it. Keep it small — a four-inch pot is plenty — and place it where it catches indirect window light without blocking your screen. If you are new to indoor plants, start with our [easiest houseplants for small apartments under $25](/easiest-houseplants-small-apartments-under-25/). One green corner genuinely changes how the whole desk feels at 4 p.m. in January.
 
 [Shop small pothos plants and terracotta pots](https://www.amazon.com/s?k=small+pothos+plant+terracotta+pot&tag={{AMAZON_TAG}})
 

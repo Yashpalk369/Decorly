@@ -10,7 +10,7 @@ motif: 💐
 
 Valentine's Day flowers are one of the easiest ways to make a small apartment feel loved, but the vase matters more than most people realise. A huge florist arrangement swallows a studio dining table, wilts in a week, and leaves you storing an oversized glass vase in a cupboard you do not have. The smarter move is to buy the vase first — small, beautiful, under $25 — and fill it with a modest bunch of grocery-store roses, tulips, or ranunculus. One $8 bunch split across a bud vase set can decorate a bedside table, a desk, and a bathroom shelf at the same time, which is exactly how small spaces should work.
 
-Every pick below is renter-friendly and budget-first: no wall fixings, no permanent changes, and a footprint small enough for a windowsill, a bookshelf edge, or the corner of a kitchen counter. Just as important, none of them becomes clutter after 14 February. Each one earns its place year-round with dried stems, eucalyptus, or a single seasonal branch, so the $25 you spend in February is still decorating your flat in October. If you love the after-Valentine's dried look, our [dried flower bouquets under $25 guide](/dried-flower-bouquets-winter-decor-under-25/) pairs perfectly with several of these shapes.
+Every pick below is renter-friendly and budget-first: no wall fixings, no permanent changes, and a footprint small enough for a windowsill, a bookshelf edge, or the corner of a kitchen counter. Just as important, none of them becomes clutter after 14 February. Each one earns its place year-round with dried stems, [eucalyptus](/eucalyptus-decor-winter-ideas/), or a single seasonal branch, so the $25 you spend in February is still decorating your flat in October. If you love the after-Valentine's dried look, our [dried flower bouquets under $25 guide](/dried-flower-bouquets-winter-decor-under-25/) pairs perfectly with several of these shapes.
 
 ### 1. Blush bud vase set for single stems
 
@@ -58,7 +58,7 @@ Style it with a short, soft cluster — three blush peonies, a few garden roses,
 
 Sage is the colour that makes Valentine's pinks look sophisticated instead of sugary, and a stoneware bottle vase in soft sage green is a calm, grounding counterpoint to red roses. The bottle shape — wide base, slim neck — holds a small bunch upright with almost no arranging skill required, and the matte stoneware finish hides water splashes in a busy kitchen or bathroom. It is also heavy enough to stay put on a bookshelf, which renters with wobbly flat-pack shelving will appreciate.
 
-Tuck it into a bookshelf vignette, beside a stack of cookbooks on the counter, or on a desk where a big arrangement would crowd your laptop. Five pink tulips and a little eucalyptus is all it needs, and most sage stoneware bottles come in comfortably under $25. Year-round, it is the vase you will reach for most: dried wheat in autumn, a bare branch in winter, fresh herbs from the market in spring.
+Tuck it into a bookshelf vignette, beside a stack of cookbooks on the counter, or on a desk where a big arrangement would crowd your laptop. Five pink tulips and a little eucalyptus is all it needs, and most sage stoneware bottles come in comfortably under $25. Year-round, it is the vase you will reach for most: dried wheat in autumn, a bare branch in winter, [fresh herbs](/indoor-herb-garden-kits-small-apartments-under-25/) from the market in spring.
 
 [Shop sage stoneware bottle vases](https://www.amazon.com/s?k=sage+green+stoneware+bottle+vase&tag={{AMAZON_TAG}})
 
@@ -68,7 +68,7 @@ Tuck it into a bookshelf vignette, beside a stack of cookbooks on the counter, o
 
 For the smallest spaces of all — a desk corner, a narrow hallway console, a windowsill barely four inches deep — a test tube trio is unbeatable. Three slim glass tubes with delicate gold rims sit in a small stand, each holding a single stem, so three roses become a whole arrangement. It is the most budget-friendly way to do Valentine's flowers well: one grocery bunch can fill the trio twice over as stems are refreshed through the week.
 
-The gold rim adds just enough occasion without tipping into novelty, and the vertical lines draw the eye up, which helps a small room feel taller. Keep the water topped up daily, since the tubes hold very little, and trim stems at an angle so they drink properly. Sets like this are widely available under $25, pack flat for a house move, and switch effortlessly to dried stems, air plants, or single seasonal blooms the rest of the year.
+The gold rim adds just enough occasion without tipping into novelty, and the vertical lines draw the eye up, which helps a small room feel taller. Keep the water topped up daily, since the tubes hold very little, and trim stems at an angle so they drink properly. Sets like this are widely available under $25, pack flat for a house move, and switch effortlessly to dried stems, [air plants](/style-air-plants-small-apartment-winter-guide/), or single seasonal blooms the rest of the year.
 
 [Shop gold rim test tube vase trios](https://www.amazon.com/s?k=test+tube+vase+stand+gold+small&tag={{AMAZON_TAG}})
 

@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🎆
 ---
 
-Decorating a small apartment for New Year's Eve is less about buying more and more about making every corner earn its place. In a tiny living room, one well-chosen backdrop, warm layered lighting, and a compact drinks station will do far more than a trolley-load of glitter scattered everywhere — and they will cost a fraction of what a big-venue party look runs to. If you are working to a tight budget, start with our [renter-friendly New Year party decor under $25](/renter-friendly-new-year-party-decor-under-25/) for the cheap finishing touches, then use the steps below to put the whole room together in an afternoon.
+Decorating a small apartment for New Year's Eve is less about buying more and more about making every corner earn its place. In a tiny living room, one well-chosen backdrop, warm [layered lighting](/renter-friendly-winter-lighting-ideas/), and a compact drinks station will do far more than a trolley-load of glitter scattered everywhere — and they will cost a fraction of what a big-venue party look runs to. If you are working to a tight budget, start with our [renter-friendly New Year party decor under $25](/renter-friendly-new-year-party-decor-under-25/) for the cheap finishing touches, then use the steps below to put the whole room together in an afternoon.
 
 Everything in this guide is renter-friendly and damage-free: no drilling, no nails, no tape that peels paint, and nothing that cannot come down on New Year's Day in under an hour. That matters when your deposit is on the line, and it matters even more in a small space, where every decoration is close to a wall, a floor, or a piece of furniture you do not own. Work through the eight steps in order — palette first, layout second, sparkle last — and your apartment will feel festive, spacious, and ready for midnight without feeling cramped or cluttered.
 
@@ -24,7 +24,7 @@ A tight palette is the cheapest way to make a small room look intentional. Choos
 
 ![A cleared small apartment living room zoned for a New Year's Eve party with open floor space](/assets/decorate-small-apartment-new-years-eve-guide/idea-02.jpg)
 
-Before a single decoration goes up, clear surfaces and push furniture to the edges so guests can actually move. In a small apartment, floor space is the real luxury, so move the coffee table against a wall, tuck side tables into corners, and take everyday clutter — post, chargers, laundry baskets — into the bedroom behind a closed door. Then zone what is left: one wall for the backdrop and photos, one corner for drinks and snacks, and the sofa area for sitting and chatting. Zoning stops everyone clustering in the kitchen doorway and makes even six or eight guests feel comfortable. Leave a clear path to the bathroom and front door, and keep coats on the bed so the entrance stays welcoming.
+Before a single decoration goes up, clear surfaces and push furniture to the edges so guests can actually move. In a small apartment, floor space is the real luxury, so move the [coffee table](/winter-coffee-table-decor-ideas-small-apartments/) against a wall, tuck side tables into corners, and take everyday clutter — post, chargers, laundry baskets — into the bedroom behind a closed door. Then zone what is left: one wall for the backdrop and photos, one corner for drinks and snacks, and the sofa area for sitting and chatting. Zoning stops everyone clustering in the kitchen doorway and makes even six or eight guests feel comfortable. Leave a clear path to the bathroom and front door, and keep coats on the bed so the entrance stays welcoming.
 
 [Shop removable adhesive hooks for renter-friendly party decorating](https://www.amazon.com/s?k=removable+adhesive+hooks+damage+free&tag={{AMAZON_TAG}})
 
@@ -88,7 +88,7 @@ Use removable adhesive hooks, peel-and-stick banners, and decorations that drape
 
 ### How many guests can a small apartment hold for a New Year's Eve party?
 
-A typical small living room comfortably holds six to ten guests standing and mingling if furniture is pushed to the edges and the room is zoned for drinks, seating, and photos. Floor cushions and borrowed folding chairs help, but clear paths to the door and bathroom matter more than seat count. Invite for the space you have, not the party you wish you had.
+A typical [small living room](/small-living-room-storage-hacks/) comfortably holds six to ten guests standing and mingling if furniture is pushed to the edges and the room is zoned for drinks, seating, and photos. Floor cushions and borrowed folding chairs help, but clear paths to the door and bathroom matter more than seat count. Invite for the space you have, not the party you wish you had.
 
 ### When should I put New Year's Eve decorations up and take them down?
 

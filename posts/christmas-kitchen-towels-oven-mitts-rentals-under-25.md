@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🧤
 ---
 
-A rental kitchen rarely needs a full holiday makeover to feel festive. Christmas kitchen towels and oven mitts do the decorating for you: they hang where you already need them, swap in minutes without a single nail or adhesive strip, and fold away into one small drawer in January. For under $25 a set, you can change the whole mood of a beige landlord kitchen — terracotta plaid by the sink, sage trees on the oven handle, a pair of cheerful mitts ready for cookie trays. Nothing permanent, nothing to repair at move-out, and everything here earns its keep doing real kitchen work through baking season.
+A [rental kitchen](/winter-proof-rental-kitchen-guide/) rarely needs a full holiday makeover to feel festive. [Christmas kitchen](/small-apartment-christmas-kitchen-decor-ideas/) towels and oven mitts do the decorating for you: they hang where you already need them, swap in minutes without a single nail or adhesive strip, and fold away into one small drawer in January. For under $25 a set, you can change the whole mood of a beige landlord kitchen — terracotta plaid by the sink, sage trees on the oven handle, a pair of cheerful mitts ready for cookie trays. Nothing permanent, nothing to repair at move-out, and everything here earns its keep doing real kitchen work through baking season.
 
 Think of these picks as the soft layer of a small holiday kitchen. Pair one or two sets with the practical tools in our guide to [Christmas baking essentials for small kitchens](/christmas-baking-essentials-small-kitchens-under-25/), then add scent with a [Christmas simmer pot for a small rental kitchen](/christmas-simmer-pot-small-rental-kitchen-guide/) and the room feels decorated from counter to doorway. Choose two or three favourites below rather than all nine, keep the palette in the terracotta, cream and sage family so pieces mix happily, and rotate a fresh towel every few days so the kitchen always looks guest-ready.
 
@@ -88,7 +88,7 @@ When you want the whole look in one purchase — or a gift that solves a host, n
 
 ### How many Christmas kitchen towels does a small rental kitchen need?
 
-Four to six is the sweet spot. Keep two hanging for looks and hand-drying, one in active dish duty, and the rest clean in a drawer or basket so you can rotate every couple of days through baking season. A single under-$25 set of three or four plus one novelty towel covers most small kitchens without crowding storage.
+Four to six is the sweet spot. Keep two hanging for looks and hand-drying, one in active dish duty, and the rest clean in a drawer or basket so you can rotate every couple of days through baking season. A single under-$25 set of three or four plus one novelty towel covers most [small kitchens](/christmas-cookie-jars-canisters-small-kitchens-under-25/) without crowding storage.
 
 ### Are decorative Christmas oven mitts actually safe for hot pans?
 

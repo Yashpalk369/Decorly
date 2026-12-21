@@ -36,7 +36,7 @@ You do not need a full new set. Two cream covers, one sage, and a plain throw fo
 
 ![A ceramic vase of eucalyptus and olive branches on a sideboard in soft light](/assets/after-christmas-living-room-refresh-ideas-small-apartments/idea-03.jpg)
 
-Taking every green thing out of the room is what makes January feel stark. The trick is swapping Christmas greenery for winter greenery: eucalyptus stems, olive branches, dried pampas, or a simple bunch of bare branches in a tall vase. These read seasonal and calm rather than festive, they last for weeks, and they give the eye the same soft, organic shape the tree provided. A single generous arrangement on a sideboard or in the old tree corner beats five small ones scattered around.
+Taking every green thing out of the room is what makes January feel stark. The trick is swapping Christmas greenery for [winter greenery](/winter-greenery-decor-ideas-not-christmas/): eucalyptus stems, olive branches, dried pampas, or a simple bunch of bare branches in a tall vase. These read seasonal and calm rather than festive, they last for weeks, and they give the eye the same soft, organic shape the tree provided. A single generous arrangement on a sideboard or in the old tree corner beats five small ones scattered around.
 
 Faux stems are the renter-and-budget winner here — buy once, use every winter, no watering, no dropping needles on the rug. Choose matte, slightly dusty greens rather than shiny plastic-looking ones, and bend the stems so the arrangement spreads unevenly, the way real branches grow. Pair the vase with a candle or a small stack of books so it looks styled, not parked.
 
@@ -76,7 +76,7 @@ Leave at least half the surface empty so the table still works for tea, laptops,
 
 ![A gallery wall of winter landscape prints in wood frames above a sofa](/assets/after-christmas-living-room-refresh-ideas-small-apartments/idea-07.jpg)
 
-The wall above the sofa probably held a garland, cards on string, or nothing at all while the tree stole the show. January is the moment to give that wall a quieter winter story: two or three prints of snowy landscapes, bare trees, misty hills, or simple line art in warm wood or cream frames. Downloadable prints are the budget route — a few dollars for the file, printed at home or a copy shop, in frames you already own from December.
+The wall above the sofa probably held a garland, cards on string, or nothing at all while the tree stole the show. January is the moment to give that wall a quieter winter story: two or three [prints of snowy landscapes](/winter-gallery-wall-small-apartment-guide/), bare trees, misty hills, or simple line art in warm wood or cream frames. Downloadable prints are the budget route — a few dollars for the file, printed at home or a copy shop, in frames you already own from December.
 
 Renters, lean instead of hang: rest larger frames on the back of the sofa or a picture ledge, or use removable adhesive strips rated for the frame's weight. Keep the palette muted — soft whites, sage, stone, pale terracotta — so the wall whispers winter rather than shouting it. Our [renter-friendly January decor ideas for the winter blues](/renter-friendly-january-decor-ideas-winter-blues/) pair well with this if the whole flat needs the same treatment.
 
@@ -128,7 +128,7 @@ Cream, oatmeal, sage, soft terracotta, and warm wood tones keep the winter warmt
 
 ### How can renters refresh a living room with no paint or nails?
 
-Lean artwork instead of hanging it, or use removable adhesive strips rated for the frame weight. Float furniture, layer rugs, swap cushion covers, and use battery lamps where sockets are scarce. Baskets hide storage without built-ins. Everything in this list is reversible in an afternoon, which is exactly what a rental refresh should be.
+Lean artwork instead of hanging it, or use removable adhesive strips rated for the frame weight. Float furniture, [layer rugs](/layer-rugs-small-apartment-winter-guide/), swap cushion covers, and use battery lamps where sockets are scarce. Baskets hide storage without built-ins. Everything in this list is reversible in an afternoon, which is exactly what a rental refresh should be.
 
 ### How do I stop my apartment feeling bare after the tree comes down?
 

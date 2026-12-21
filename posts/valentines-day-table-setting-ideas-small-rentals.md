@@ -28,7 +28,7 @@ Let the ends hang a few inches over each edge, then build everything else on top
 
 Candlelight is the cheapest romance there is, and taper candles do it best on a small table because they add height without eating surface space. The trick for a rental-friendly, budget look is to stop chasing a matching set. Mismatched holders — one brass, one ceramic, one glass, whatever you find at a thrift shop or already own — look collected and deliberate, especially when the candles themselves share one colour. Cream or soft blush tapers tie the whole group together even when every holder is different.
 
-Group three tapers at slightly different heights near the centre of the table, keeping them clear of napkins and anything flammable, and light them just before you sit down. The flicker does what overhead rental lighting never can: it softens faces, warms the blush palette, and makes a weeknight dinner at home feel like an occasion. Battery-powered flameless tapers are a smart swap if your lease or your cat makes real flames unwise.
+Group three tapers at slightly different heights near the centre of the table, keeping them clear of napkins and anything flammable, and light them just before you sit down. The flicker does what overhead rental lighting never can: it softens faces, warms the blush palette, and makes a weeknight dinner at home feel like an occasion. Battery-powered [flameless tapers](/battery-christmas-candles-small-apartments-under-20/) are a smart swap if your lease or your cat makes real flames unwise.
 
 [Shop taper candles and mismatched holders](https://www.amazon.com/s?k=taper+candles+brass+holders+set&tag={{AMAZON_TAG}})
 
@@ -36,7 +36,7 @@ Group three tapers at slightly different heights near the centre of the table, k
 
 ![Single-stem blush roses in small glass bud vases along a tiny table](/assets/valentines-day-table-setting-ideas-small-rentals/idea-03.jpg)
 
-A dozen roses in a big vase will overwhelm a tiny table and your budget in equal measure. Single stems in bud vases solve both problems. Buy three to five roses — or one small supermarket bunch and split it — trim each stem short, and stand one bloom in each of a few narrow glass bottles or bud vases spaced down the runner. The effect is airier and more modern than a centrepiece bouquet, and nobody has to peer around a wall of flowers to see the person across from them.
+A dozen roses in a big vase will overwhelm a tiny table and your budget in equal measure. Single stems in [bud vases](/valentines-day-flower-vases-small-apartments-under-25/) solve both problems. Buy three to five roses — or one small supermarket bunch and split it — trim each stem short, and stand one bloom in each of a few narrow glass bottles or bud vases spaced down the runner. The effect is airier and more modern than a centrepiece bouquet, and nobody has to peer around a wall of flowers to see the person across from them.
 
 Mix in a sprig of greenery, eucalyptus, or even a bare twig in one vase for contrast, and keep the water fresh so the blooms last the week. The vases themselves are endlessly reusable for single stems all year, which makes a small set one of the best under-$25 buys for a small flat. For a Galentine's table, give each guest a bud vase to take home as a favour.
 
@@ -48,7 +48,7 @@ Mix in a sprig of greenery, eucalyptus, or even a bare twig in one vase for cont
 
 Place cards sound formal, but on a tiny rental table they are really just a love note with a job to do. Fold a small piece of cream card in half, write each name by hand — or a nickname, or a tiny in-joke only the two of you would get — and rest it on each plate or lean it against a glass. It takes five minutes and costs almost nothing, yet it is the detail guests photograph and partners keep. Handwriting is the point here; printed perfection would actually say less.
 
-For a Galentine's dinner, write a short compliment or a favourite memory on the back of each card instead of just a name, and let people discover them as they sit down. Tuck a dried flower or a sprig of rosemary under each card for a finished look. Blank tent cards in a small pack will cover every dinner party, birthday, and holiday table for the next two years.
+For a Galentine's dinner, write a short compliment or a favourite memory on the back of each card instead of just a name, and let people discover them as they sit down. Tuck a dried flower or a sprig of rosemary under each card for a finished look. Blank tent cards in a small pack will cover every [dinner party](/host-winter-dinner-party-small-rental-guide/), birthday, and holiday table for the next two years.
 
 [Shop blank tent place cards](https://www.amazon.com/s?k=blank+tent+place+cards+cream&tag={{AMAZON_TAG}})
 

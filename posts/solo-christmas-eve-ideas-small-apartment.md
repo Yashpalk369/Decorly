@@ -46,7 +46,7 @@ Choose the film before you sit down, not after twenty minutes of scrolling. Pick
 
 ![A hot chocolate tray in a small apartment with a steaming mug, marshmallows, candy canes and a small saucepan](/assets/solo-christmas-eve-ideas-small-apartment/idea-04.jpg)
 
-There is a particular pleasure in making a drink slowly, on purpose, when nobody is waiting for it. Set up a one-person hot chocolate station on a tray or a corner of the kitchen counter: your favourite mug, cocoa or a good hot chocolate mix, milk, marshmallows, a candy cane for stirring, and maybe a splash of something grown-up if that's your thing. Warm the milk in a small saucepan rather than the microwave — it takes three extra minutes and tastes like you meant it.
+There is a particular pleasure in making a drink slowly, on purpose, when nobody is waiting for it. Set up a one-person [hot chocolate station](/hot-chocolate-station-small-apartment-guide/) on a tray or a corner of the kitchen counter: your favourite mug, cocoa or a good hot chocolate mix, milk, marshmallows, a candy cane for stirring, and maybe a splash of something grown-up if that's your thing. Warm the milk in a small saucepan rather than the microwave — it takes three extra minutes and tastes like you meant it.
 
 Then carry the tray to your nest like room service. A mug warmer on the side table keeps the last third as hot as the first sip, which matters when you're settled under blankets and in no hurry. This little ritual pairs with almost everything else on this list — the film, the book, the letter-writing — and it costs almost nothing per cup. If you fall in love with the setup, it can stay out all winter as a permanent corner of the kitchen.
 
@@ -128,7 +128,7 @@ Not inherently — many people find a solo Christmas Eve restful, especially aft
 
 ### How do I decorate a small rental for Christmas Eve without damaging walls?
 
-Use removable adhesive hooks for stockings and garlands, drape fairy lights over shelves and sofa backs instead of fixing them, and lean into candles, blankets and a tabletop tree. Everything in this list comes down in January with no holes, marks or deposit risk.
+Use removable adhesive hooks for stockings and garlands, drape fairy lights over shelves and sofa backs instead of fixing them, and lean into candles, blankets and a [tabletop tree](/style-mini-christmas-tree-small-apartment-guide/). Everything in this list comes down in January with no holes, marks or deposit risk.
 
 ### What should I do on Christmas Eve night if I feel lonely?
 

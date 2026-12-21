@@ -28,7 +28,7 @@ Winter placement matters more than the pot. Orchids want the brightest light you
 
 Bathrooms are the secret weapon of winter orchid care, because shower steam does the humidifying work your radiators undo. A small shelf, the corner of the vanity, or even a stool beside the tub gives an orchid the 50 to 70 percent humidity it craves while the rest of the apartment sits desert-dry. The blooms also transform the most utilitarian room in a rental into something that feels like a boutique hotel, which is a lot of atmosphere for one supermarket plant.
 
-The catch is light: a windowless bathroom will keep an orchid alive for a few weeks but will not sustain blooms long term. The renter-friendly fix is rotation. Keep two orchids if your budget allows — one enjoying the steam shelf, one recharging on the brightest windowsill — and swap them every week or two. If you only have one, treat the bathroom as a weekend spa visit rather than a permanent home. Keep the plant out of direct shower spray and away from cold draughts when the window is cracked open after a shower.
+The catch is light: a [windowless bathroom](/bathroom-plant-ideas-small-apartments/) will keep an orchid alive for a few weeks but will not sustain blooms long term. The renter-friendly fix is rotation. Keep two orchids if your budget allows — one enjoying the steam shelf, one recharging on the brightest windowsill — and swap them every week or two. If you only have one, treat the bathroom as a weekend spa visit rather than a permanent home. Keep the plant out of direct shower spray and away from cold draughts when the window is cracked open after a shower.
 
 [Shop small wooden bathroom shelves](https://www.amazon.com/s?k=small+wooden+bathroom+shelf&tag={{AMAZON_TAG}})
 
@@ -66,7 +66,7 @@ Place it where it catches indirect light but never sits between you and the wind
 
 ![An orchid beside a trailing pothos plant on a wooden shelf in a small apartment](/assets/orchid-styling-ideas-small-apartments-winter/idea-06.jpg)
 
-An orchid alone can look a little formal, like it is waiting for a hotel lobby. Pairing it with a trailing pothos softens everything: the orchid provides height and blooms, the pothos spills over the shelf edge and fills the visual gaps. The contrast of textures — waxy orchid leaves against heart-shaped pothos foliage — makes both plants look healthier and more deliberate than either does solo. One shelf, two plants, and a blank rental wall suddenly has a focal point.
+An orchid alone can look a little formal, like it is waiting for a hotel lobby. Pairing it with a trailing [pothos](/pothos-care-ideas-small-apartments/) softens everything: the orchid provides height and blooms, the pothos spills over the shelf edge and fills the visual gaps. The contrast of textures — waxy orchid leaves against heart-shaped pothos foliage — makes both plants look healthier and more deliberate than either does solo. One shelf, two plants, and a blank rental wall suddenly has a focal point.
 
 They also share care needs well enough to live side by side through winter. Both prefer bright indirect light, both tolerate the lower humidity of a heated flat better than fussier tropicals, and neither wants to sit in water. Keep the orchid in its cachepot slightly forward and the pothos behind or beside it, letting the trails frame the blooms. If the shelf is high, check the orchid weekly — heat rises, and the top shelf of a small apartment can be several degrees warmer and drier than the windowsill below.
 
@@ -106,7 +106,7 @@ Also keep the plant away from the hob's direct heat and from cold draughts when 
 
 ![An orchid reblooming under a small grow light in a cozy apartment corner with books](/assets/orchid-styling-ideas-small-apartments-winter/idea-10.jpg)
 
-When the last bloom falls, most people bin the plant — but a healthy phalaenopsis will rebloom, and winter is when you set it up. Create a small rebloom corner: a shelf or side table with a compact LED grow light on a timer, giving the plant 12 hours of consistent light while natural daylight is short. A clip-on or stick grow light costs less than a replacement orchid, uses barely any electricity, and needs no installation, so it is fully renter-safe.
+When the last bloom falls, most people bin the plant — but a healthy phalaenopsis will rebloom, and winter is when you set it up. Create a small rebloom corner: a shelf or side table with a compact LED [grow light](/grow-lights-dark-winter-apartments-under-25/) on a timer, giving the plant 12 hours of consistent light while natural daylight is short. A clip-on or stick grow light costs less than a replacement orchid, uses barely any electricity, and needs no installation, so it is fully renter-safe.
 
 The other rebloom trigger is a slight night-time temperature drop, which small apartments provide naturally if the corner sits near — not against — a window. Keep watering on the soak-and-drain rhythm, feed weakly once a month, and watch for a new spike emerging between the leaves within a few months. Style the corner so it looks intentional while it waits: the grow light's warm glow, a trailing plant for company, and your resting orchid in its best cachepot. Patience here buys you next winter's blooms for free.
 

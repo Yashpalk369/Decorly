@@ -16,7 +16,7 @@ Because you rent, everything here is completely deposit-safe: no drilling, no pa
 
 ![Lidded woven storage baskets tucked beside a sofa in a tidy rental living room](/assets/january-home-reset-essentials-rentals-under-25/idea-01.jpg)
 
-**Why it works:** Lids are the whole trick. Open baskets still show the jumble inside, but a lidded basket turns blankets, chargers, games, and seasonal bits into one calm, furniture-like shape. Woven or fabric styles in cream, clay, or sage read as decor rather than storage, which matters in a small rental where everything is on display. **Where it fits:** Slide one beside the sofa for throws, stack two in a bedroom corner for out-of-season clothes, or line a hallway wall where a cupboard will not fit. Measure first, choose a size that sits below armrest height, and your January reset instantly looks intentional instead of improvised.
+**Why it works:** Lids are the whole trick. Open baskets still show the jumble inside, but a [lidded basket](/woven-storage-baskets-small-rentals-under-25/) turns blankets, chargers, games, and seasonal bits into one calm, furniture-like shape. Woven or fabric styles in cream, clay, or sage read as decor rather than storage, which matters in a small rental where everything is on display. **Where it fits:** Slide one beside the sofa for throws, stack two in a bedroom corner for out-of-season clothes, or line a hallway wall where a cupboard will not fit. Measure first, choose a size that sits below armrest height, and your January reset instantly looks intentional instead of improvised.
 
 [Shop lidded storage baskets](https://www.amazon.com/s?k=lidded+storage+baskets&tag={{AMAZON_TAG}})
 
@@ -88,11 +88,11 @@ Because you rent, everything here is completely deposit-safe: no drilling, no pa
 
 ### How much should a January home reset cost in a rental?
 
-It can genuinely stay small. Each essential on this list is chosen to be available under $25, and most renters only need three or four of them to feel a real difference. Start with the spot that frustrates you daily — usually the entryway, one drawer, or the charging corner — and add more only if the first picks earn their place.
+It can genuinely stay small. Each essential on this list is chosen to be available under $25, and most renters only need three or four of them to feel a real difference. Start with the spot that frustrates you daily — usually the [entryway](/renter-friendly-entryway-ideas-small-apartments/), one drawer, or the charging corner — and add more only if the first picks earn their place.
 
 ### Are these reset essentials safe for a rental deposit?
 
-Yes, that is the point of the list. Everything here is freestanding, over-door, or removable: baskets, dividers, trays, storage bags, and even the light bulbs can be swapped back in minutes. Avoid adhesive hooks on painted walls unless they are rated removable, and keep original bulbs and fittings stored safely for move-out day.
+Yes, that is the point of the list. Everything here is freestanding, over-door, or removable: baskets, dividers, trays, storage bags, and even the [light bulbs](/renter-friendly-winter-lighting-ideas/) can be swapped back in minutes. Avoid adhesive hooks on painted walls unless they are rated removable, and keep original bulbs and fittings stored safely for move-out day.
 
 ### What should I organise first in a January reset?
 

@@ -8,7 +8,7 @@ hero: hero-terra
 motif: 🧶
 ---
 
-January is the month your rental sofa has to work hardest. The holiday decorations are packed away, the light fades by late afternoon, and the living room suddenly looks a little bare and a little tired. You do not need a new sofa, a paint job your landlord would never approve, or a pile of expensive cushions to fix it. A fresh set of throw pillow covers is the fastest seasonal reset there is: zip them over the inserts you already own, and the whole room shifts from leftover December to deliberate, cozy January in about five minutes flat.
+January is the month your rental sofa has to work hardest. The holiday decorations are packed away, the light fades by late afternoon, and the [living room](/winter-living-room-decor-ideas-small-apartments/) suddenly looks a little bare and a little tired. You do not need a new sofa, a paint job your landlord would never approve, or a pile of expensive cushions to fix it. A fresh set of [throw pillow covers](/christmas-throw-pillow-covers-small-apartments-under-20/) is the fastest seasonal reset there is: zip them over the inserts you already own, and the whole room shifts from leftover December to deliberate, cozy January in about five minutes flat.
 
 That is exactly why covers beat whole new pillows for renters. They cost a fraction of the price, every pick below comes in under $25, and when spring arrives they fold down to almost nothing — one small drawer or the top of a wardrobe holds a whole season's worth. No bulky spare pillows eating your one storage cupboard, no deposit risk, no commitment. Pair two or three of these with one of our [cozy throw blankets for renters under $25](/cozy-throw-blankets-renters-under-25/) and your sofa becomes the warmest seat in the building, even if the radiators disagree.
 
@@ -114,7 +114,7 @@ Measure your existing inserts first. The most common sofa size is 18x18 inches, 
 
 ### How many throw pillows does a small rental sofa need?
 
-Three to five is the sweet spot for a two- or three-seater. Odd numbers look more relaxed: try two larger textured covers at the ends, one warm colour in the middle, and a lumbar in front. More than five on a small sofa leaves nowhere to sit, and in a rental the sofa usually doubles as guest bed, desk, and dining seat.
+Three to five is the sweet spot for a two- or three-seater. Odd numbers look more relaxed: try two larger textured covers at the ends, one warm colour in the middle, and a lumbar in front. More than five on a small sofa leaves nowhere to sit, and in a rental the sofa usually doubles as [guest bed](/create-guest-bed-small-rental-christmas-guide/), desk, and dining seat.
 
 ### How do I mix pillow colours without clashing?
 

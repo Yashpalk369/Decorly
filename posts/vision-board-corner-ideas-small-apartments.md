@@ -28,7 +28,7 @@ Once the spot is chosen, mark its boundaries with a small rug or a floor cushion
 
 If your lease bans nails, stop fighting it — lean the board instead. A large cork board propped on a small wooden easel, or simply leaned against the wall on top of a low dresser, looks intentional and moves whenever you do. Cork is the classic vision board surface for a reason: pins go in and out in seconds, so swapping last year's goals for this year's takes ten minutes, not an afternoon. Choose the biggest board your corner fits, because cramped boards make goals feel cramped too.
 
-Style it like decor, not a noticeboard. Leave breathing room between images, group them by theme — travel, career, health, home — and pin one or two dried flowers or a fabric swatch for texture. A leaning board also layers beautifully in front of a blank rental wall, covering scuffs your landlord would rather you not paint over.
+Style it like decor, not a noticeboard. Leave breathing room between images, group them by theme — travel, career, health, home — and pin one or two [dried flowers](/dried-flower-bouquets-winter-decor-under-25/) or a fabric swatch for texture. A leaning board also layers beautifully in front of a blank rental wall, covering scuffs your landlord would rather you not paint over.
 
 [Shop large cork boards and easels](https://www.amazon.com/s?k=large+cork+board+easel&tag={{AMAZON_TAG}})
 
@@ -88,7 +88,7 @@ This setup suits practical goals especially well: a debt-payoff tracker, a train
 
 Clip string lights are vision board and lighting in one: a strand of warm bulbs with tiny clips that hold your goal photos along the wire. Drape one strand across a corner with removable adhesive hooks, clip up ten to fifteen prints, and the corner instantly feels cosy and intentional — especially on dark winter evenings when motivation is hardest to find. Battery-powered strands need no nearby socket, which matters in older rentals.
 
-The glow does real work here. Warm light makes printed photos look richer and turns a goal corner into a place you linger, and lingering is when you actually read your goals instead of glancing past them. Swap photos seasonally and the strand doubles as decor all year, from New Year plans to summer travel dreams.
+The glow does real work here. [Warm light](/warm-winter-table-lamps-small-apartments-under-25/) makes printed photos look richer and turns a goal corner into a place you linger, and lingering is when you actually read your goals instead of glancing past them. Swap photos seasonally and the strand doubles as decor all year, from New Year plans to summer travel dreams.
 
 [Shop photo clip string lights](https://www.amazon.com/s?k=photo+clip+string+lights+warm&tag={{AMAZON_TAG}})
 
