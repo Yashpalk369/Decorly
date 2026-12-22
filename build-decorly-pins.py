@@ -149,7 +149,7 @@ def main():
                 build_pin(photo, title, pill, out)
                 manifest.append({"slug": slug, "pin": i, "file": out,
                                  "title": title, "pill": pill,
-                                 "url": f"https://decorly.homes/{slug}/"})
+                                 "url": f"https://www.decorly.homes/{slug}/"})
                 ok += 1
                 print("OK", os.path.basename(out))
             except Exception as e:

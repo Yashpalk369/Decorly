@@ -2,7 +2,7 @@
 # Change these values — everything else (canonicals, sitemap, feed, OG tags)
 # is generated from them by build.py.
 
-SITE_URL = "https://decorly.homes"   # no trailing slash; update after the domain is bought & pointed at Vercel
+SITE_URL = "https://www.decorly.homes"   # no trailing slash; update after the domain is bought & pointed at Vercel
 SITE_NAME = "Decorly"
 TAGLINE = "Beautiful homes on a renter's budget"
 AUTHOR = "Decorly"

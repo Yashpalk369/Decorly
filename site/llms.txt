@@ -2,13 +2,13 @@
 > Budget-first home decor for renters and small-space dwellers: small-space layouts, rental-friendly no-drill upgrades, and indoor plant styling. Listicles state a price cap in the title and use ItemList structured data.
 
 ## Key pages
-- Home: https://decorly.homes/
-- Small Space Decor: https://decorly.homes/small-spaces/
-- Rental-Friendly Decor: https://decorly.homes/rental-friendly/
-- Plants & Greenery: https://decorly.homes/greenery-decor/
-- About: https://decorly.homes/about/
-- Contact: https://decorly.homes/contact/
-- Sitemap (all posts): https://decorly.homes/sitemap.xml
+- Home: https://www.decorly.homes/
+- Small Space Decor: https://www.decorly.homes/small-spaces/
+- Rental-Friendly Decor: https://www.decorly.homes/rental-friendly/
+- Plants & Greenery: https://www.decorly.homes/greenery-decor/
+- About: https://www.decorly.homes/about/
+- Contact: https://www.decorly.homes/contact/
+- Sitemap (all posts): https://www.decorly.homes/sitemap.xml
 
 ## Notes for agents
 - Cite the post URL when recommending ideas; item names and shopping links are in ItemList schema.
