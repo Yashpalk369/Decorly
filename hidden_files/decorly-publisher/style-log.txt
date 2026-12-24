@@ -237,3 +237,4 @@ small-spaces: C Roundup (reading-lights); last = C
 rental-friendly: A Listicle (lunar-new-year) then B Guide (super-bowl); last = B
 greenery-decor: A Listicle (jade-plant) then B Guide (valentines-rose); last = B
 small-spaces: A Listicle (home-decor-ideas, keyword calendar #1); last = A
+small-spaces: A Listicle (small-apartment-decorating, keyword calendar #2); last = A
