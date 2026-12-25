@@ -238,3 +238,4 @@ rental-friendly: A Listicle (lunar-new-year) then B Guide (super-bowl); last = B
 greenery-decor: A Listicle (jade-plant) then B Guide (valentines-rose); last = B
 small-spaces: A Listicle (home-decor-ideas, keyword calendar #1); last = A
 small-spaces: A Listicle (small-apartment-decorating, keyword calendar #2); last = A
+greenery-decor: A Listicle (indoor-plants-decor-ideas, keyword calendar #3); last = A
