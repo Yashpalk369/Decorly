@@ -240,3 +240,4 @@ small-spaces: A Listicle (home-decor-ideas, keyword calendar #1); last = A
 small-spaces: A Listicle (small-apartment-decorating, keyword calendar #2); last = A
 greenery-decor: A Listicle (indoor-plants-decor-ideas, keyword calendar #3); last = A
 greenery-decor: A Listicle refresh (low-light-indoor-plants, keyword calendar #4); last = A
+greenery-decor: A Listicle refresh (snake-plant-care, keyword calendar #5); last = A
