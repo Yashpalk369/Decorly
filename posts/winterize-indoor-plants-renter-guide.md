@@ -34,7 +34,7 @@ Before winter sets in, give every plant a spa day. Wipe each leaf top and bottom
 
 The number one winter plant killer isn't cold — it's overwatering. Shorter days mean slower growth, which means plants drink far less. Soil that dried out in three days in July can stay wet for two weeks in December, and soggy winter soil rots roots fast. The rule: check the top 3–5 cm of soil with your finger, and only water when it's dry. When in doubt, wait another day.
 
-**Renter tip:** a $5 moisture meter removes all guesswork and pays for itself with the first plant it saves. Also, always use room-temperature water — cold water from the tap shocks warm roots.
+**Renter tip:** a $5 [moisture meter](/plant-care-tools-small-apartments-under-25/) removes all guesswork and pays for itself with the first plant it saves. Also, always use room-temperature water — cold water from the tap shocks warm roots.
 
 ## Step 4: Stop feeding until spring
 
@@ -50,13 +50,13 @@ Your plants are about to go semi-dormant, and feeding a dormant plant is like se
 
 Winter daylight can be half the intensity of summer, so every photon counts. Clean your windows inside and out — you'd be amazed how much light a year's grime steals. Move light-hungry plants (succulents, fiddle leaf figs, citrus) to your brightest south- or west-facing sill, and rotate every pot a quarter-turn weekly so all sides get their share.
 
-**No bright windows?** A single full-spectrum LED grow bulb ($10–15) in a desk lamp, on a timer for 10–12 hours a day, keeps a whole shelf of plants happy. It's the best $12 a plant renter can spend in October.
+**No bright windows?** A single [full-spectrum LED grow bulb](/grow-lights-dark-winter-apartments-under-25/) ($10–15) in a desk lamp, on a timer for 10–12 hours a day, keeps a whole shelf of plants happy. It's the best $12 a plant renter can spend in October.
 
 ## Step 6: Fight dry air with pebble trays and plant grouping
 
 ![Pebble tray with water under potted plants grouped together for humidity](/assets/winterize-indoor-plants-renter-guide/idea-06.jpg)
 
-Central heating drops indoor humidity to desert levels — 20–30% — while most houseplants want 40–60%. Crispy brown leaf tips are the classic symptom. The renter-friendly fix needs no humidifier: set pots on trays of pebbles with water just below the pebble tops (evaporation humidifies the air around the leaves), and group plants together so they share each other's transpiration.
+Central heating drops indoor humidity to desert levels — 20–30% — while most houseplants want 40–60%. Crispy brown leaf tips are the classic symptom. The renter-friendly fix needs [no humidifier](/humidify-houseplants-without-humidifier/): set pots on trays of pebbles with water just below the pebble tops (evaporation humidifies the air around the leaves), and group plants together so they share each other's transpiration.
 
 **Grouping bonus:** clustered plants also look intentional and lush — a winter plant huddle doubles as decor. Just keep leaves from touching so air circulates, and recheck the group weekly for pests.
 

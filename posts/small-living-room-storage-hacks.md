@@ -18,7 +18,7 @@ Every hack below follows one rule: if a guest can tell it's storage, it failed. 
 
 ![The storage ottoman (not a coffee table)](/assets/small-living-room-storage-hacks/idea-01.jpg)
 
-A coffee table in a small living room is a wasted opportunity. A large storage ottoman ($60–90) holds blankets, board games, and remotes inside, serves as extra seating when guests come, and softens the room visually — no sharp corners eating shin space. Get one with a reversible tray top and it *is* your coffee table.
+A coffee table in a small living room is a wasted opportunity. A [large storage ottoman](/storage-ottomans-small-apartments-under-25/) ($60–90) holds blankets, board games, and remotes inside, serves as extra seating when guests come, and softens the room visually — no sharp corners eating shin space. Get one with a reversible tray top and it *is* your coffee table.
 
 ### 2. A console table behind the sofa
 
@@ -64,7 +64,7 @@ Forget the plastic shoe organizers. A linen over-the-door organizer with pockets
 
 ![Decorative baskets as the only "bins"](/assets/small-living-room-storage-hacks/idea-08.jpg)
 
-Three matching lidded baskets ($15–25 each) on a shelf or under a console table hold *everything*: throw blankets, kids' toys, pet supplies, magazines. Matching containers read as decor; mismatched bins read as storage. The matching is the hack.
+Three matching lidded baskets ($15–25 each) on a shelf or under a console table hold *everything*: [throw blankets](/cozy-throw-blankets-renters-under-25/), kids' toys, pet supplies, magazines. Matching containers read as decor; mismatched bins read as storage. The matching is the hack.
 
 ### 9. A lidded tray on the coffee table/ottoman
 
@@ -82,7 +82,7 @@ A leaning blanket ladder ($30–40) displays 4–5 throw blankets as decor while
 
 ![Window seat storage (even without a window seat)](/assets/small-living-room-storage-hacks/idea-11.jpg)
 
-No built-in window seat? A storage bench ($70–90) under the window creates one. Cushion on top for seating, cavernous storage inside for seasonal items, board games, or gift wrap. It also gives you the coveted "reading nook" for free.
+No built-in window seat? A storage bench ($70–90) under the window creates one. Cushion on top for seating, cavernous storage inside for seasonal items, board games, or gift wrap. It also gives you the coveted "[reading nook](/cozy-reading-nook-small-apartment-guide/)" for free.
 
 ## The ruthless edits (free)
 

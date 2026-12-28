@@ -96,7 +96,7 @@ Budget tip: check the weight before you buy — a good thermal blanket feels not
 
 ![A complete layered bedding set in terracotta cream and sage on a small double bed](/assets/cozy-winter-bedding-small-apartments-under-25/idea-09.jpg)
 
-Why it works: if buying piece by piece feels overwhelming, a layering set bundles the whole system — usually a cover, a blanket, and pillowcases — in one coordinated package sized for a small double. Everything matches, everything fits the bed, and you skip the guesswork of pairing colours and sizes yourself. For a first flat or a first winter in a rental, it is the simplest route to a warm bed.
+Why it works: if buying piece by piece feels overwhelming, a [layering set bundles](/best-bedding-bundles-small-bedrooms/) the whole system — usually a cover, a blanket, and pillowcases — in one coordinated package sized for a small double. Everything matches, everything fits the bed, and you skip the guesswork of pairing colours and sizes yourself. For a first flat or a first winter in a rental, it is the simplest route to a warm bed.
 
 Where it fits: on a small double bed in a flat where the bedroom is also the office or the guest room, because a coordinated set makes the bed look finished even when the room is doing three jobs. It is also the best option if you are buying for someone else, like a student child or a friend moving into their first rental.
 
@@ -115,7 +115,7 @@ Layer instead of replacing. Add a flannel flat sheet closest to your body, a fle
 Brushed microfibre and flannel are the warmest budget options, because their fuzzy surfaces trap warm air and feel warm on contact. Fleece is the best mid-layer for its weight, and a waffle-weave cover adds warmth through its air-trapping texture. Avoid plain flat cotton in winter — it feels cold and lets heat escape.
 
 ### Do I need an electric blanket to stay warm in a rental?
-No. A non-electric thermal blanket reflects your own body heat and feels heated without a plug, a socket, or any landlord permission. Layered with a flannel sheet and a fleece blanket, it keeps most people warm even in a [draughty](/winter-proof-drafty-rental-guide/) rental bedroom, with no added electricity cost.
+No. A [non-electric thermal blanket](/heated-throws-warming-picks-rentals-under-25/) reflects your own body heat and feels heated without a plug, a socket, or any landlord permission. Layered with a flannel sheet and a fleece blanket, it keeps most people warm even in a [draughty](/winter-proof-drafty-rental-guide/) rental bedroom, with no added electricity cost.
 
 ### How do I store extra winter bedding in a small apartment?
-Choose layers that fold small — fleece and thermal blankets compress to almost nothing. Store them in a basket by the bed, under the bed in a flat box, or on top of a wardrobe in a vacuum bag. A throw folded at the foot of the bed needs no storage at all, which is why it is such a good small-space buy.
+Choose layers that fold small — fleece and thermal blankets compress to almost nothing. Store them in a basket by the bed, [under the bed in a flat box](/under-bed-storage-small-apartments-under-25/), or on top of a wardrobe in a vacuum bag. A throw folded at the foot of the bed needs no storage at all, which is why it is such a good small-space buy.

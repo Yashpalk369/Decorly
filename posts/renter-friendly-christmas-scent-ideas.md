@@ -14,7 +14,7 @@ Christmas has a smell before it has a look. Long before the tree is up, the scen
 
 ![A stovetop simmer pot with orange slices, cinnamon sticks and cloves in a small kitchen](/assets/renter-friendly-christmas-scent-ideas/idea-01.jpg)
 
-The simmer pot is the fastest, cheapest Christmas scent there is. Fill a small saucepan with water, add a sliced orange, two cinnamon sticks, a handful of cloves, and a star anise if you have one, and keep it at the lowest possible simmer. Within twenty minutes the whole flat smells like Christmas baking, and it keeps going for hours as long as you top up the water.
+[The simmer pot is](/christmas-simmer-pot-small-rental-kitchen-guide/) the fastest, cheapest Christmas scent there is. Fill a small saucepan with water, add a sliced orange, two cinnamon sticks, a handful of cloves, and a star anise if you have one, and keep it at the lowest possible simmer. Within twenty minutes the whole flat smells like Christmas baking, and it keeps going for hours as long as you top up the water.
 
 It works so well in a rental because it needs nothing but a hob and a pan, and it doubles as a humidifier for dry winter air. Start it an hour before guests arrive, or on a quiet evening when you want the flat to feel festive without decorating anything. Keep the heat genuinely low — a rolling boil evaporates the pot dry and burns the spices — and never leave it simmering unattended. One pot, reused for two or three evenings with fresh water, scents a whole weekend.
 
@@ -22,7 +22,7 @@ It works so well in a rental because it needs nothing but a hob and a pan, and i
 
 ![A garland of dried orange slices strung on twine in a cozy apartment](/assets/renter-friendly-christmas-scent-ideas/idea-02.jpg)
 
-Dried orange slices smell faintly sweet and citrusy for weeks, and strung on twine they are both a decoration and a scent source. Slice oranges thinly, dry them in a low oven (around 100°C for two to three hours, turning once), and thread them on string with cinnamon sticks or wooden beads. Hang the garland along a window, a shelf, or a doorway with removable hooks, and it perfumes the room gently every time warm air passes it.
+[Dried orange slices smell](/dried-orange-garland-ideas-renters/) faintly sweet and citrusy for weeks, and strung on twine they are both a decoration and a scent source. Slice oranges thinly, dry them in a low oven (around 100°C for two to three hours, turning once), and thread them on string with cinnamon sticks or wooden beads. Hang the garland along a window, a shelf, or a doorway with removable hooks, and it perfumes the room gently every time warm air passes it.
 
 The scent is subtle rather than strong, which is exactly right for a small flat — it sits in the background instead of competing with cooking or candles. Dried oranges also last: a garland made in early December still smells in January, and it composts when you take it down. If you want a stronger hit, tuck a few extra slices into a bowl on the coffee table, where the warmth of the room releases their scent faster.
 
@@ -78,7 +78,7 @@ The scent is strongest while baking and for an hour after, so time it for when i
 
 ![Clove-studded pomander oranges in a bowl on a coffee table](/assets/renter-friendly-christmas-scent-ideas/idea-09.jpg)
 
-Pomanders — oranges studded all over with cloves — are the oldest Christmas scent on this list, and still one of the best. Push whole cloves into an orange in any pattern you like, roll it in cinnamon and orris root powder if you have it, and leave it in a bowl. The orange slowly dries, the cloves release their warm, spicy scent for weeks, and the bowl becomes a beautiful, edible-looking centrepiece.
+Pomanders — oranges studded all over with cloves — are the oldest Christmas scent on this list, and still one of the best. Push whole cloves into an orange in any pattern you like, roll it in cinnamon and orris root powder if you have it, and leave it in a bowl. The orange slowly dries, the cloves release their warm, spicy scent for weeks, and the bowl becomes a [beautiful, edible-looking centrepiece](/renter-friendly-christmas-centerpiece-ideas/).
 
 This is a wonderful project for an evening in front of the television, and it costs an orange and a jar of cloves. A bowl of three or four pomanders scents a coffee table area for a month or more, and as the oranges dry they shrink and darken into something that looks deliberately rustic rather than past its best. When January comes, compost them — a decoration that never needs storing is a gift in a small flat.
 

@@ -38,7 +38,7 @@ Use a rich but free-draining potting mix, ideally one labelled for roses or flow
 
 Roses are sun worshippers, and light is the one thing you cannot fake with kindness. Aim for at least six hours of direct sun a day, which in most small apartments means the sunniest south- or west-facing windowsill you have. In February the sun is weak and low, so even a bright sill is rarely too much; as spring strengthens, watch for scorched leaf edges on very hot afternoons and pull the pot back a few inches if needed. Rotate the pot a quarter turn every few days so all sides get their share and the plant grows evenly instead of leaning toward the glass.
 
-If your only windows face north or are shaded by another building, a small LED grow light on a timer makes a genuine difference and costs very little to run. Position it 6 to 12 inches above the leaves for 12 to 14 hours a day, and your rose will hold its buds instead of dropping them — bud drop is almost always a light complaint. A clip-on light needs no screws, so it is completely renter-friendly and moves with you.
+If your only windows face north or are shaded by another building, a [small LED grow light](/grow-lights-dark-winter-apartments-under-25/) on a timer makes a genuine difference and costs very little to run. Position it 6 to 12 inches above the leaves for 12 to 14 hours a day, and your rose will hold its buds instead of dropping them — bud drop is almost always a light complaint. A clip-on light needs no screws, so it is completely renter-friendly and moves with you.
 
 [Shop clip-on LED grow lights for houseplants](https://www.amazon.com/s?k=clip+on+led+grow+light+houseplants&tag={{AMAZON_TAG}})
 
@@ -56,7 +56,7 @@ Try to water the soil, not the foliage, and do it in the morning so any splashes
 
 ![Mini rose plant beside a small humidifier and sage green cushions in a cosy apartment](/assets/grow-valentines-day-rose-plant-indoors-guide/idea-05.jpg)
 
-Heated winter air is dry air, and roses — along with their usual pest, the spider mite — notice it long before you do. A little extra humidity around the leaves keeps the plant comfortable and makes life harder for mites. The budget options work fine: group your rose with other houseplants so they share a pocket of moist air, stand the pot on a shallow tray of pebbles with water just below the pot base, or run a small humidifier nearby for a few hours a day if you already own one for your own comfort.
+Heated winter air is dry air, and roses — along with their usual pest, the spider mite — notice it long before you do. A little extra humidity around the leaves keeps the plant comfortable and makes life harder for mites. The budget options work fine: group your rose with other houseplants so they share a pocket of moist air, stand the pot on a shallow tray of pebbles with water just below the pot base, or run a [small humidifier](/small-humidifiers-houseplants-under-25/) nearby for a few hours a day if you already own one for your own comfort.
 
 Humidity, however, must come with airflow, or you trade mites for mildew. Crack a window on mild days, keep the plant out of stagnant corners, and do not crowd it tightly against cold glass where condensation collects on the leaves. Check the undersides of leaves weekly for the fine webbing and speckling of spider mites; catching them early, a firm rinse under the shower and a wipe-down usually settles it without buying sprays. Fresh, moving, slightly humid air is the indoor rose's happy place.
 
@@ -66,7 +66,7 @@ Humidity, however, must come with airflow, or you trade mites for mildew. Crack 
 
 ![Hands deadheading spent blooms on a mini pink rose plant with small pruning snips](/assets/grow-valentines-day-rose-plant-indoors-guide/idea-06.jpg)
 
-A rose that is allowed to set seed thinks its job is done, so your job is to keep telling it otherwise. As each flower fades, deadhead it: follow the stem down to the first set of five leaflets — rose leaves near a bloom often have three — and snip just above an outward-facing bud with clean, sharp snips. That cut encourages a new flowering shoot to grow in a good direction, keeping the plant open and bushy rather than tangled. Remove any yellowing leaves at the same time and bin them rather than dropping them on the soil.
+A rose that is allowed to set seed thinks its job is done, so your job is to keep telling it otherwise. As each flower fades, deadhead it: follow the stem down to the first set of five leaflets — rose leaves near a bloom often have three — and snip just above an outward-facing bud with [clean, sharp snips](/plant-care-tools-small-apartments-under-25/). That cut encourages a new flowering shoot to grow in a good direction, keeping the plant open and bushy rather than tangled. Remove any yellowing leaves at the same time and bin them rather than dropping them on the soil.
 
 Do not be afraid of a slightly harder prune once the first big flush finishes. Cutting the whole plant back by about a third, to healthy outward buds, looks drastic for a week and then rewards you with a fresh wave of growth and buds. In a small apartment this also keeps the plant a windowsill-friendly size instead of a leggy sprawl. Wipe your snips with rubbing alcohol between plants, and always cut at a slight angle so water runs off the wound.
 

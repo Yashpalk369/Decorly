@@ -16,7 +16,7 @@ The whole system rests on one principle: everything in one place, and that place
 
 ![A small rolling cart stocked with wrapping paper and supplies tucked beside a wardrobe in a small apartment](/assets/holiday-gift-wrapping-station-small-apartment-guide/idea-01.jpg)
 
-The best wrapping station spot is not the biggest surface — it is the one you can abandon mid-gift without guilt. Good candidates in a small apartment: the top of a wardrobe with a folding table that leans nearby, a corner of a bedroom with a rolling cart, or a closet you can roll a cart into and shut the door on. Bad candidates: the [dining table](/small-apartment-christmas-table-setting-ideas/) (you eat there), the bed (you sleep there) and any surface that also holds your laptop.
+The best wrapping station spot is not the biggest surface — it is the one you can abandon mid-gift without guilt. Good candidates in a small apartment: the top of a wardrobe with a folding table that leans nearby, a corner of a bedroom with a rolling cart, or [a closet you can roll a cart into](/organize-small-apartment-closet-budget-guide/) and shut the door on. Bad candidates: the [dining table](/small-apartment-christmas-table-setting-ideas/) (you eat there), the bed (you sleep there) and any surface that also holds your laptop.
 
 Measure the spot before you buy anything. A rolling cart is about 45 cm wide and 35 cm deep; a folding table needs roughly 120 cm of wall when open. If the only spot is a closet, check the door clears the cart's height. The station should be reachable in under a minute — if getting to it is a project, you will wrap on the bed anyway. [Shop small rolling carts with shelves](https://www.amazon.com/s?k=small+rolling+cart+3+tier&tag={{AMAZON_TAG}})
 
@@ -66,13 +66,13 @@ Wind ribbon around flat cards instead of leaving it on spools that roll everywhe
 
 The station works best when wrapping happens in batches: one session for family, one for friends, one for the awkward shapes. Batching means you set up once, wrap five or six gifts with the same paper and ribbon, and the results look coordinated under the tree with far less decision fatigue than wrapping one gift at a time across December.
 
-Keep a small bin or bag at your elbow for offcuts, and use them: small offcuts wrap small gifts, strips become gift tags, and the tiniest pieces go straight in the bin rather than back on the roll. A station with no scrap plan ends the evening with paper confetti on every surface. When a batch is done, wrapped gifts go straight into a designated "done" bag or box, labelled by recipient — never back into the general pile, where they get unwrapped by curiosity. [Shop small desktop bins for craft scraps](https://www.amazon.com/s?k=small+desktop+trash+bin+craft&tag={{AMAZON_TAG}})
+Keep a small bin or bag at your elbow for offcuts, and use them: small offcuts wrap small gifts, strips become gift tags, and the tiniest pieces go straight in the bin rather than back on the roll. A station with no scrap plan ends the evening with paper confetti on every surface. When a batch is done, [wrapped gifts](/hide-christmas-presents-small-apartment-guide/) go straight into a designated "done" bag or box, labelled by recipient — never back into the general pile, where they get unwrapped by curiosity. [Shop small desktop bins for craft scraps](https://www.amazon.com/s?k=small+desktop+trash+bin+craft&tag={{AMAZON_TAG}})
 
 ## Step 8: Pack the station away in five minutes
 
 ![A packed-away gift-wrapping station: cart rolled into a closet with supplies neatly stored](/assets/holiday-gift-wrapping-station-small-apartment-guide/idea-08.jpg)
 
-A wrapping station earns its keep in January too, when the whole thing needs to disappear. Because everything already lives in one cart or bin, pack-away is just: rolls upright in the bin, tools in their pouches, cart rolled into the closet or under the bed. Five minutes, no decisions.
+A wrapping station earns its keep in January too, when the whole thing needs to disappear. Because everything already lives in one cart or bin, pack-away is just: rolls upright in the bin, tools in their pouches, cart rolled into the closet or [under the bed](/under-bed-storage-small-apartments-under-25/). Five minutes, no decisions.
 
 Before you close it up, do a two-minute restock note: what ran out, what you never touched, what you wish you had owned. Tape that note to the inside of the bin lid. Next December you will open the station, read the note, and buy exactly the right things instead of standing in a shop wondering whether you already own ribbon. A station that resets itself like this gets better every year instead of starting from chaos every year. [Shop under-bed storage boxes for wrapping supplies](https://www.amazon.com/s?k=under+bed+storage+box+wrapping+paper&tag={{AMAZON_TAG}})
 

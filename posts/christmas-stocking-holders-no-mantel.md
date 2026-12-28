@@ -40,7 +40,7 @@ If your flat has a staircase, a mezzanine rail or even a sturdy balcony railing 
 
 **Why it works:** a banister is already one of the most photogenic spots in a home at Christmas, and stockings hung along it look like they were always meant to be there. The padded clamp is the detail that matters — unpadded metal clamps can dent wood or chip paint, which is a deposit risk.
 
-**Where it fits:** staircase banisters, loft rails, or a sturdy indoor railing. [Shop banister stocking holders](https://www.amazon.com/s?k=banister+stocking+holder+clamp&tag={{AMAZON_TAG}})
+**Where it fits:** [staircase banisters](/renter-friendly-christmas-staircase-decor-ideas/), loft rails, or a sturdy indoor railing. [Shop banister stocking holders](https://www.amazon.com/s?k=banister+stocking+holder+clamp&tag={{AMAZON_TAG}})
 
 ## 4. Tension-rod stocking display in a window
 
@@ -56,7 +56,7 @@ A tension rod wedged inside a window frame, with stockings hung from S-hooks, cr
 
 ![Stockings hanging from an over-the-door hanger on an apartment interior door](/assets/christmas-stocking-holders-no-mantel/idea-05.jpg)
 
-An over-the-door hook rail turns any interior door into a stocking wall. The best versions have a flat, padded bracket that sits over the door without scratching it, and hooks spaced wide enough that stockings do not bunch together. This is the fastest option of all: hang it in under a minute, take it down in under a minute.
+An [over-the-door hook rail](/renter-friendly-christmas-door-decor-under-25/) turns any interior door into a stocking wall. The best versions have a flat, padded bracket that sits over the door without scratching it, and hooks spaced wide enough that stockings do not bunch together. This is the fastest option of all: hang it in under a minute, take it down in under a minute.
 
 **Why it works:** doors are everywhere, they are sturdy, and they are usually in exactly the rooms where stockings matter — bedrooms for children's stockings, the living room door for the family's. One caution: choose a door that does not need to close fully over the holidays, or the bracket can stop the latch catching.
 
@@ -88,7 +88,7 @@ A tabletop stocking tree is a miniature tree-shaped stand with hooks around it, 
 
 The classic mantel holder — a heavy figurine with a hook — works just as well on a console table, a sideboard or a windowsill as it does on a mantel. Santa, a reindeer, a snowman or a simple brass star: the figurine is the decoration, the hook is the function, and the weight is what keeps a filled stocking from toppling it.
 
-**Why it works:** it is the closest thing to a traditional mantel look without the mantel, and it lets you buy one holder per person with a figurine that matches their personality. The rule is weight: look for holders of 700 g or more, and test them with a filled stocking before Christmas morning — a toppled holder is a broken ornament waiting to happen.
+**Why it works:** it is the closest thing to a [traditional mantel look](/christmas-mantel-decor-ideas-small-apartments/) without the mantel, and it lets you buy one holder per person with a figurine that matches their personality. The rule is weight: look for holders of 700 g or more, and test them with a filled stocking before Christmas morning — a toppled holder is a broken ornament waiting to happen.
 
 **Where it fits:** console tables, sideboards, windowsills, or the top of a low bookcase. [Shop weighted figurine stocking holders](https://www.amazon.com/s?k=weighted+stocking+holder+figurine&tag={{AMAZON_TAG}})
 

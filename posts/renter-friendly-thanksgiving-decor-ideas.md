@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🦃
 ---
 
-Thanksgiving in a rental comes with a specific tension: you want the house to feel like Thanksgiving, but you can't paint a wall, hang a heavy wreath with a nail, or refinish a table. The good news is that Thanksgiving decor is almost entirely a table-and-door holiday — the two surfaces renters can decorate freely — and the best of it costs very little.
+Thanksgiving in a rental comes with a specific tension: you want the house to feel like Thanksgiving, but you can't paint a wall, hang a heavy wreath with a nail, or refinish a table. The good news is that [Thanksgiving decor](/decorate-small-apartment-thanksgiving-guide/) is almost entirely a table-and-door holiday — the two surfaces renters can decorate freely — and the best of it costs very little.
 
 Every idea below is under $20, leaves zero damage, and packs away small for next year. If you are hosting, pair these with our [Thanksgiving hosting guide](/thanksgiving-rental-hosting-guide/) for the food and seating side; this post is purely about making the place look like you meant it.
 
@@ -36,7 +36,7 @@ Buy the wreath after the season starts, not before: grocery stores and discount 
 
 ![A warm plaid table runner with candles and autumn leaves on a Thanksgiving table](/assets/renter-friendly-thanksgiving-decor-ideas/idea-03.jpg)
 
-If you only buy one Thanksgiving thing, make it a runner. A $10–15 runner in a warm plaid, deep rust, or natural linen instantly turns an everyday table into a Thanksgiving table, and it does the work that five separate decorations would otherwise have to do. It also protects your table — or your landlord's table — from hot dishes, candle wax and cranberry sauce, which is a deposit-saving feature disguised as decor.
+If you only buy one Thanksgiving thing, make it a runner. A $10–15 runner in a warm plaid, deep rust, or natural linen instantly turns an everyday table into a [Thanksgiving table](/small-apartment-thanksgiving-table-decor-under-25/), and it does the work that five separate decorations would otherwise have to do. It also protects your table — or your landlord's table — from hot dishes, candle wax and cranberry sauce, which is a deposit-saving feature disguised as decor.
 
 Layer it: runner down the middle, a few scattered leaves or acorns on top, and your plates on either side. The runner gives the table a spine, so everything else you add looks placed rather than scattered. In a tiny apartment where the dining table is also the work desk, a runner is also the fastest transformation in this post — unroll it and the room changes jobs.
 
@@ -46,7 +46,7 @@ Layer it: runner down the middle, a few scattered leaves or acorns on top, and y
 
 ![Candles in mismatched glass jars glowing on a Thanksgiving table](/assets/renter-friendly-thanksgiving-decor-ideas/idea-04.jpg)
 
-Candlelight is the cheapest Thanksgiving luxury, and you don't need matching candlesticks to get it. Jam jars, old glasses, and empty pasta sauce jars all become candle holders with a tea light inside — a mismatched row of them down the table looks deliberately rustic, which is exactly the Thanksgiving aesthetic. If your lease bans open flames, LED tea lights in the same jars give you 90% of the glow with zero risk.
+Candlelight is the cheapest Thanksgiving luxury, and you don't need matching candlesticks to get it. Jam jars, old glasses, and empty pasta sauce jars all become [candle holders](/winter-candle-holders-small-apartments-under-25/) with a tea light inside — a mismatched row of them down the table looks deliberately rustic, which is exactly the Thanksgiving aesthetic. If your lease bans open flames, LED tea lights in the same jars give you 90% of the glow with zero risk.
 
 Vary the heights: a tall jar here, a short glass there, a couple of pillar candles on a plate at the end. Height variation is what makes a candle display look styled rather than accidental. And keep candles away from the foraged branches in idea #1 — dried leaves and real flames are a combination to respect, not to test.
 

@@ -16,7 +16,7 @@ Winter in a small apartment can feel either wonderfully snug or relentlessly gre
 
 The single biggest change you can make to a small flat in winter costs nothing: switch off the overhead light. Ceiling lights flatten a room and make it feel like an office; layered light at three heights makes it feel like a home. Put one light low (candles or a small lamp on the coffee table), one at mid-height (a table lamp or a string of lights along a shelf), and one high (lights on top of a bookcase or along the curtain rail). When all three are on, the room glows instead of glaring.
 
-Warm white is non-negotiable here. Cool white light in winter feels clinical, and mixing the two temperatures makes a room look accidentally lit. Battery-operated strings with timers are worth the small spend in a flat with few sockets, because they let you put light exactly where there is no plug — along a shelf, inside a glass jar, behind a plant — and they switch themselves on every evening. Start with the lights you already own, add one string of warm fairy lights, and the whole flat changes character after dark.
+Warm white is non-negotiable here. Cool white light in winter feels clinical, and mixing the two temperatures makes a room look accidentally lit. Battery-operated strings with timers are worth the small spend in a flat with few sockets, because they let you put light exactly where there is no plug — along a shelf, inside a glass jar, behind a plant — and they switch themselves on every evening. Start with the lights you already own, add one string of [warm fairy lights](/renter-friendly-winter-lighting-ideas/), and the whole flat changes character after dark.
 
 ### 2. Swap in heavy winter textiles
 
@@ -30,7 +30,7 @@ You do not need a matching set. Two colours plus one strong texture is plenty in
 
 ![A tray with a lit candle, cinnamon sticks and dried orange slices](/assets/cozy-small-apartment-winter-guide/idea-03.jpg)
 
-Scent is the fastest way to make a small flat feel like winter, because a small space fills with fragrance in minutes. Pick one warm scent and let it be the signature of your home all season: cinnamon and clove, cedar and pine, vanilla and amber. A candle on a tray, a diffuser on a shelf, or a simmer pot on the stove all do the job, and one is enough — three competing scents in a small flat smell like a shop, not a home.
+Scent is the fastest way to make a small flat feel like winter, because a small space fills with fragrance in minutes. Pick one warm scent and let it be the signature of your home all season: cinnamon and clove, cedar and pine, vanilla and amber. A candle on a tray, a diffuser on a shelf, or [a simmer pot](/christmas-simmer-pot-small-rental-kitchen-guide/) on the stove all do the job, and one is enough — three competing scents in a small flat smell like a shop, not a home.
 
 The cheapest version is a simmer pot: water, a sliced orange, a few cinnamon sticks and cloves, kept at the lowest simmer for an hour. It costs almost nothing, it humidifies dry winter air, and it makes the whole flat smell like someone has been baking. If your tenancy restricts open flames, a diffuser or a wax melt warmer gives you the same effect with no flame at all. Whatever you choose, keep it consistent — the same scent every evening becomes part of what home smells like.
 
@@ -62,7 +62,7 @@ Thrift shops and discount stores are the right hunting ground here, because text
 
 ![A warm apartment floor with a thick rug and soft slippers beside a sofa](/assets/cozy-small-apartment-winter-guide/idea-07.jpg)
 
-Cold floors are the most underrated enemy of a cosy winter flat, especially in rentals with laminate, tile, or thin carpet. Your feet decide whether a room feels warm long before the thermostat does. A thick rug in the living area and a smaller one by the bed changes how the whole flat feels, because it insulates the exact spots where you stand and sit, and it softens the acoustics so the room sounds warmer too.
+Cold floors are the most underrated enemy of a cosy winter flat, especially in rentals with laminate, tile, or thin carpet. Your feet decide whether a room feels warm long before the thermostat does. A [thick rug in the living area](/cosy-winter-rugs-small-rentals-under-25/) and a smaller one by the bed changes how the whole flat feels, because it insulates the exact spots where you stand and sit, and it softens the acoustics so the room sounds warmer too.
 
 Layer rugs if one is not enough: a large flat-weave base rug with a smaller, plusher rug on top gives you the warmth of a thick rug without the price of one. Add a pair of proper house slippers — ideally ones with a real sole, so you can wear them all evening — and keep a basket of thick socks by the door for guests. Rugs are also gloriously renter-friendly: they protect the landlord's floors, they need no installation, and they roll up and move with you. Buy the biggest rug the room can take without blocking doorways; a too-small rug makes a small room look smaller.
 

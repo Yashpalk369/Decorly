@@ -26,7 +26,7 @@ Once the corner is calm, one good chair beats a matching set. A single deep-seat
 
 ![Layered outdoor cushions, a wool throw and a thick rug on a small winter balcony](/assets/small-apartment-balcony-winter-ideas/idea-02.jpg)
 
-Nobody sits on cold, damp balcony furniture in winter, so dress the furniture the way you dress yourself: in layers. Start with a weatherproof seat pad, add a cushion in a warm, dense fabric, and finish with a throw blanket you actually want to wrap up in. A thick outdoor rug underfoot does more than look good — it insulates your feet from a freezing concrete slab, which is half the battle.
+Nobody sits on cold, damp balcony furniture in winter, so dress the furniture the way you dress yourself: in layers. Start with a weatherproof seat pad, add a cushion in a warm, dense fabric, and finish with a [throw blanket](/cozy-throw-blankets-renters-under-25/) you actually want to wrap up in. A thick outdoor rug underfoot does more than look good — it insulates your feet from a freezing concrete slab, which is half the battle.
 
 The trick is choosing textiles that survive winter. Look for solution-dyed acrylic or polyester covers that shrug off rain, and keep one genuinely cozy layer — a wool-blend throw — in a basket by the door so it stays dry between uses. Bringing the throw in and out takes ten seconds and doubles the life of your setup.
 
@@ -50,7 +50,7 @@ A balcony with no plants in winter looks abandoned, and bare planters are depres
 
 Winter container care is simple but different from summer care. Water sparingly — plants drink far less in cold weather, and soggy frozen soil kills roots. Raise pots slightly off the ground with pot feet so water drains instead of freezing underneath, and wrap terracotta pots in burlap or bubble wrap on the coldest nights, since terracotta cracks in a hard freeze. Our [winter plant care guide](/winterize-indoor-plants-renter-guide/) covers the indoor side of the same season.
 
-**Best value pick:** one dwarf Alberta spruce in a pot you already own. It looks like a tiny Christmas tree from November to February and costs less than a bunch of cut flowers.
+**Best value pick:** one dwarf Alberta spruce in a pot you already own. It looks like a [tiny Christmas tree](/style-mini-christmas-tree-small-apartment-guide/) from November to February and costs less than a bunch of cut flowers.
 
 ## 5. Choose portable heat — safely
 
@@ -58,7 +58,7 @@ Winter container care is simple but different from summer care. Water sparingly 
 
 A little heat changes everything about a winter balcony, but small balconies demand the right kind. A compact electric patio heater or a small infrared panel is the renter-friendly choice: no gas bottles, no open flames, no installation. Position it to warm the seating corner, not the whole balcony — infrared heaters warm people and furniture directly, so a small one aimed at your chair works surprisingly well.
 
-Check your lease and building rules first: some buildings ban heaters on balconies outright, and a few ban anything with an exposed element. If heaters are off the table, the low-tech version works too — a hot water bottle tucked behind your back and a mug of something warm buy you a comfortable half hour outside on most winter days.
+Check your lease and building rules first: some buildings ban heaters on balconies outright, and a few ban anything with an exposed element. If heaters are off the table, the low-tech version works too — a [hot water bottle](/heated-throws-warming-picks-rentals-under-25/) tucked behind your back and a mug of something warm buy you a comfortable half hour outside on most winter days.
 
 **Safety rule:** never leave a heater running unattended, keep it clear of textiles and plants, and bring it inside in storms. Portable means portable — store it, don't abandon it to the weather.
 

@@ -64,7 +64,7 @@ Lock the wheels when cooking. Unlock when cleaning or hosting. This is the most 
 
 ![Over-the-sink dish rack (reclaim the counter)](/assets/renter-friendly-kitchen-upgrades/idea-07.jpg)
 
-If your dish rack currently eats two square feet of counter, an over-the-sink roll-up rack ($25–35) gives that space back. It sits across the sink, dishes drip *into* the sink, and it rolls up into a drawer when not in use. Small kitchens run on recovered inches.
+If your dish rack currently eats two square feet of counter, an [over-the-sink roll-up rack](/renter-friendly-kitchen-sink-upgrades/) ($25–35) gives that space back. It sits across the sink, dishes drip *into* the sink, and it rolls up into a drawer when not in use. Small kitchens run on recovered inches.
 
 ## 8. Cabinet-door organizers (no drilling)
 
@@ -78,7 +78,7 @@ Use the removable-adhesive kind, not the screw-in kind. And don't overload them;
 
 ![A real rug runner (washable)](/assets/renter-friendly-kitchen-upgrades/idea-09.jpg)
 
-Rental kitchen floors are usually the saddest surface in the apartment. A washable rug runner ($30–50) adds color, warmth, and comfort underfoot — and "washable" is non-negotiable in a kitchen. The low-pile rug-style ones (not foam mats) look like real decor.
+Rental kitchen floors are usually the saddest surface in the apartment. A [washable rug runner](/cosy-winter-rugs-small-rentals-under-25/) ($30–50) adds color, warmth, and comfort underfoot — and "washable" is non-negotiable in a kitchen. The low-pile rug-style ones (not foam mats) look like real decor.
 
 Get one with a non-slip backing or add a $10 rug pad. Sliding rugs in kitchens are a safety issue, not just an annoyance.
 
@@ -86,7 +86,7 @@ Get one with a non-slip backing or add a $10 rug pad. Sliding rugs in kitchens a
 
 ![Decant everything visible](/assets/renter-friendly-kitchen-upgrades/idea-10.jpg)
 
-The cheapest upgrade on this list: move dish soap into a $10 amber glass dispenser, cooking oils into matching bottles, and dry goods into uniform jars. Rental kitchens look cluttered because of *packaging*, not stuff. Uniform containers on the counter read as styled; the original bottles read as mess.
+The cheapest upgrade on this list: move dish soap into a $10 amber glass dispenser, cooking oils into matching bottles, and [dry goods into uniform jars](/small-apartment-pantry-organization-ideas/). Rental kitchens look cluttered because of *packaging*, not stuff. Uniform containers on the counter read as styled; the original bottles read as mess.
 
 Do the soap dispenser first — it's the one object you touch and see every single day.
 

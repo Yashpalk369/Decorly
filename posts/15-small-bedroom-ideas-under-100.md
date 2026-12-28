@@ -38,7 +38,7 @@ In small rooms, furniture pushed at angles eats floor space visually. Keep every
 
 ![One oversized art print, not a gallery wall](/assets/15-small-bedroom-ideas-under-100/idea-04.jpg)
 
-Gallery walls in tiny bedrooms look busy. One large print (24x36 or bigger) above the bed creates a focal point that makes the room feel designed. Thrift a frame and print a free high-res artwork — total cost under $25. Abstract landscapes and soft arches work best in small rooms.
+[Gallery walls](/winter-gallery-wall-small-apartment-guide/) in tiny bedrooms look busy. One large print (24x36 or bigger) above the bed creates a focal point that makes the room feel designed. Thrift a frame and print a free high-res artwork — total cost under $25. Abstract landscapes and soft arches work best in small rooms.
 
 ### 5. Peel-and-stick wallpaper on ONE wall
 
@@ -58,7 +58,7 @@ Mount the curtain rod 4–6 inches below the ceiling and extend it 6–10 inches
 
 ![Go all-white (or all-cream) on bedding](/assets/15-small-bedroom-ideas-under-100/idea-07.jpg)
 
-Matching white or cream bedding is the oldest designer trick for small bedrooms: it erases visual boundaries, so the bed — the biggest object in the room — recedes instead of dominating. A $50 duvet cover set in white cotton does more than any other single purchase. Add texture (a knit throw, linen pillows) so it reads cozy, not clinical.
+Matching white or [cream bedding](/best-bedding-bundles-small-bedrooms/) is the oldest designer trick for small bedrooms: it erases visual boundaries, so the bed — the biggest object in the room — recedes instead of dominating. A $50 duvet cover set in white cotton does more than any other single purchase. Add texture (a knit throw, linen pillows) so it reads cozy, not clinical.
 
 ### 8. Add one lumbar pillow in a rich texture
 
@@ -70,7 +70,7 @@ A single 14x36 lumbar pillow in velvet, boucle, or chunky knit across white bedd
 
 ![Ditch the bed skirt, show the legs](/assets/15-small-bedroom-ideas-under-100/idea-09.jpg)
 
-Bed skirts chop a small room visually. Remove it and let the bed legs show — the visible floor underneath creates an unbroken sightline that makes the room feel larger. Use the under-bed space for flat storage bins instead.
+Bed skirts chop a small room visually. Remove it and let the bed legs show — the visible floor underneath creates an unbroken sightline that makes the room feel larger. Use the [under-bed space](/under-bed-storage-small-apartments-under-25/) for flat storage bins instead.
 
 ## Light (under $50)
 

@@ -10,7 +10,7 @@ motif: 🎃
 
 Halloween decorating in a rental feels like a trap: most of the good ideas involve nails, paint, or carving up the one decent pumpkin you bought. But here's the truth — the coziest, most put-together Halloween homes aren't the ones with the most stuff. They're the ones with a clear plan, a warm palette, and everything hung with removable hooks. If you'd rather shop than DIY, our [Halloween decor finds under $15](/halloween-decor-finds-under-15/) are the cheapest way to fill the list.
 
-This guide walks you through decorating your rental for Halloween in six steps, for $50 total, with zero damage to walls, doors, or your security deposit. Every step is renter-safe, reversible in minutes, and built around one warm fall palette (terracotta, cream, warm black) so the whole place looks intentional instead of random.
+This guide walks you through decorating your rental for Halloween in six steps, for $50 total, with zero damage to walls, doors, or your security deposit. Every step is renter-safe, reversible in minutes, and built around one [warm fall palette](/cozy-november-decor-small-apartments-ideas/) (terracotta, cream, warm black) so the whole place looks intentional instead of random.
 
 ## Step 1: Start at the entryway (the highest-impact 10 minutes)
 
@@ -20,7 +20,7 @@ Your entryway is what guests — and you, every single day — see first. Decora
 
 Set a small wooden bench, stool, or even a sturdy crate by your door. Line it with three to five mini pumpkins ($5–8 for a bag at any grocery store). Add a felt bat garland on the wall above it using [removable adhesive hooks](/no-drill-wall-decor-renters/) — bats read "Halloween" instantly and the whole garland costs under $10.
 
-The renter rules here: nothing on the door itself that needs screws (use an over-the-door wreath hanger instead), and keep the walkway clear — landlords and fire codes both care about that. Stick to one small zone, and resist the urge to scatter decorations down the whole hallway. A tight, intentional entryway beats a house full of random spooky clutter every time.
+The renter rules here: nothing on the door itself that needs screws (use an [over-the-door wreath hanger](/no-drill-christmas-wreath-hanging-renters/) instead), and keep the walkway clear — landlords and fire codes both care about that. Stick to one small zone, and resist the urge to scatter decorations down the whole hallway. A tight, intentional entryway beats a house full of random spooky clutter every time.
 
 ## Step 2: Go carve-free with your pumpkins (cheaper and longer-lasting)
 
@@ -66,7 +66,7 @@ When the season ends, warm the adhesive strips with a hair dryer for 30 seconds 
 
 ![Cozy sofa corner with burnt-orange throw pillows and cream knit blanket](/assets/halloween-rental-decor-guide/idea-06.jpg)
 
-Textiles are the fastest way to make a room feel like fall, and you probably own half of what you need. Pull out anything cream, camel, rust, or burnt orange — throw blankets, pillow covers, even a scarf draped over a chair arm. Pillow covers alone ($12–15 for a set of four) are cheaper than new pillows and store flat.
+Textiles are the fastest way to make a room feel like fall, and you probably own half of what you need. Pull out anything cream, camel, rust, or burnt orange — [throw blankets](/cozy-throw-blankets-renters-under-25/), pillow covers, even a scarf draped over a chair arm. Pillow covers alone ($12–15 for a set of four) are cheaper than new pillows and store flat.
 
 Layer one burnt-orange throw over your sofa arm, add two rust or black pillow covers, and put a chunky knit blanket (cream or oatmeal) folded over the opposite arm. That's it. Three textile swaps and the whole room reads "cozy October" even with zero Halloween-specific items visible.
 

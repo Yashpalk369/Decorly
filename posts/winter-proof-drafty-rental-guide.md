@@ -36,7 +36,7 @@ A note on what NOT to do: don't caulk anything. Caulk is permanent, it's the lan
 
 ![Fabric draft snake stopper tucked under a white apartment front door](/assets/winter-proof-drafty-rental-guide/idea-03.jpg)
 
-The draught under the front door is the coldest air in your flat — it comes straight from the hallway or outside, and it pools at ankle height exactly where you sit. A fabric draft snake (about $10–15) fixes it in one second flat: tuck it against the door and the cold stops. Get the double-sided kind with two tubes joined by fabric — it slides with the door, so you never have to reposition it.
+The draught under the front door is the coldest air in your flat — it comes straight from the hallway or outside, and it pools at ankle height exactly where you sit. A [fabric draft snake](/winter-draft-stoppers-rentals-under-20/) (about $10–15) fixes it in one second flat: tuck it against the door and the cold stops. Get the double-sided kind with two tubes joined by fabric — it slides with the door, so you never have to reposition it.
 
 For interior doors to unused rooms, close the door and roll up a towel — free, and it keeps the heat where you actually live. If your letterbox whistles, a brush-strip letterbox cover ($8–12) sticks on with adhesive and cuts the draught without blocking the post.
 
@@ -48,7 +48,7 @@ This is the highest-impact-per-dollar step in the whole guide. Doors leak consta
 
 Curtains are insulation you can see. A pair of thermal-lined curtains ($20–35 per window) hung as close to the wall as possible traps a pocket of still air between the fabric and the glass — and still air is what insulation actually is. Floor-length beats sill-length, and the wider the curtain extends past the window frame, the better it seals the edges.
 
-Renters: you don't need a drill. A heavy-duty tension rod ($10–15) wedges inside the window recess and holds thermal curtains fine on any window under about 1.5 metres wide. For wider windows, adhesive curtain-rod brackets hold surprising weight and peel off without marks. Hang the curtains, close them at dusk, open them on sunny mornings — the routine alone is worth a degree or two. (More drill-free hanging tricks live in our [temporary wallpaper guide](/temporary-wallpaper-renters/) — same no-damage rules apply.)
+Renters: you don't need a drill. A heavy-duty tension rod ($10–15) wedges inside the window recess and holds [thermal curtains](/renter-friendly-winter-curtain-ideas-keep-heat-in/) fine on any window under about 1.5 metres wide. For wider windows, adhesive curtain-rod brackets hold surprising weight and peel off without marks. Hang the curtains, close them at dusk, open them on sunny mornings — the routine alone is worth a degree or two. (More drill-free hanging tricks live in our [temporary wallpaper guide](/temporary-wallpaper-renters/) — same no-damage rules apply.)
 
 Bonus: thermal curtains also black out street light and muffle noise, so the bedroom gets the full treatment first.
 
@@ -56,7 +56,7 @@ Bonus: thermal curtains also black out street light and muffle noise, so the bed
 
 ![Layered jute and wool rugs covering a cold wooden floor in a small cozy living room](/assets/winter-proof-drafty-rental-guide/idea-05.jpg)
 
-Cold floors make a room feel five degrees colder than the thermostat says — especially over unheated spaces like garages or crawl spaces, which describes half of all ground-floor rentals. The fix is mass: a thick rug pad ($15–25) under a large rug, or two rugs layered for the price of one pad.
+Cold floors make a room feel five degrees colder than the thermostat says — especially over unheated spaces like garages or crawl spaces, which describes half of all ground-floor rentals. The fix is mass: a thick rug pad ($15–25) under a large rug, or [two rugs layered](/layer-rugs-small-apartment-winter-guide/) for the price of one pad.
 
 Layering is the budget move: a big flat-weave jute or cotton rug as the base (often $30–50 secondhand) with a smaller, plusher wool or shag rug on top where your feet actually land. The air trapped between the layers is doing the insulating work. Focus on the zones where you sit still longest — beside the bed, in front of the sofa, under the desk. Bedrooms first, always: cold feet at 7am ruin the whole day. [Shop thick rug pads](https://www.amazon.com/s?k=thick+rug+pad+for+hardwood+floors&tag={{AMAZON_TAG}})
 

@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🍂
 ---
 
-Thanksgiving tables are made for abundance, but florist centrepieces are priced for it too — a single professional arrangement can cost $75 or more, and it dies in a week. Here's the better plan: build your centrepiece from [houseplants](/fall-plant-styling-ideas/) you already own and branches you forage for free. The result looks lush, expensive, and editorial, costs almost nothing, and every plant goes back to its pot when the guests leave.
+[Thanksgiving tables](/small-apartment-thanksgiving-table-decor-under-25/) are made for abundance, but florist centrepieces are priced for it too — a single professional arrangement can cost $75 or more, and it dies in a week. Here's the better plan: build your centrepiece from [houseplants](/fall-plant-styling-ideas/) you already own and branches you forage for free. The result looks lush, expensive, and editorial, costs almost nothing, and every plant goes back to its pot when the guests leave.
 
 This is a genuinely renter-friendly project: no drilling, no staining the table, no permanent anything. Give yourself about an hour, ideally the morning of or the day before Thanksgiving, and follow these six steps. (Hosting the whole dinner too? Our [Thanksgiving hosting guide](/thanksgiving-rental-hosting-guide/) covers the menu and seating plan.)
 
@@ -16,7 +16,7 @@ This is a genuinely renter-friendly project: no drilling, no staining the table,
 
 ![A person gathering small houseplants from a sunny windowsill collection](/assets/thanksgiving-plant-centerpiece-guide/idea-01.jpg)
 
-Before you buy a single stem, walk around your flat with a tray and gather candidates. What works best for a centrepiece: compact, architectural plants that look good from every angle — small snake plants, pothos in nursery pots, a trailing philodendron, succulents, or a little fern. Aim for five to seven plants in mixed heights.
+Before you buy a single stem, walk around your flat with a tray and gather candidates. What works best for a centrepiece: compact, architectural plants that look good from every angle — [small snake plants](/snake-plant-care-ideas-small-apartments-winter/), pothos in nursery pots, a trailing philodendron, succulents, or a little fern. Aim for five to seven plants in mixed heights.
 
 Leave the fussy divas where they are. Anything that wilts dramatically within hours (looking at you, calathea) stays on the shelf. You're borrowing these plants for one evening, not stress-testing them. Water them normally the day before so they're perky, and keep each one in its own pot — you'll never disturb the roots, which means zero plant casualties.
 
@@ -48,7 +48,7 @@ Step back and look at the silhouette from the doorway. You want an airy, asymmet
 
 ![Houseplants tucked among fall branches in a low thanksgiving centrepiece](/assets/thanksgiving-plant-centerpiece-guide/idea-05.jpg)
 
-Now nestle your potted plants among the branches, still in their pots, hidden by foliage. Work in three layers: a tall upright plant (snake plant, small bird of paradise) near the centre, medium plants (pothos, fern) filling the middle, and one trailing plant (trailing pothos or philodendron) spilling over the front edge of the tray for that abundant, overflowing look.
+Now nestle your potted plants among the branches, still in their pots, hidden by foliage. Work in three layers: a tall upright plant (snake plant, small [bird of paradise](/bird-of-paradise-indoors-winter-care-guide/)) near the centre, medium plants (pothos, fern) filling the middle, and one trailing plant (trailing pothos or philodendron) spilling over the front edge of the tray for that abundant, overflowing look.
 
 Turn each pot so its best side faces out, and push moss, dried leaves, or even crumpled kraft paper around the pot rims to hide the plastic. This is the florist's oldest trick — the "mechanics" should be invisible. Stand back again: if you can see a nursery pot from any seat at the table, tuck more filler around it. From the guests' side, it should look like one continuous garden.
 

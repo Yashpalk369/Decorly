@@ -16,7 +16,7 @@ The secret is to protect first and decorate second. Floors, walls and surfaces g
 
 ![A rental living room floor protected with a washable rug and runner before a Christmas party](/assets/host-christmas-party-rental-no-damage-guide/idea-01.jpg)
 
-Floors take the most damage at a party, and in a rental that damage comes straight out of your deposit. Start by covering the high-traffic zones: a washable rug or a cheap runner over the carpet in the main room, a wipeable mat by the front door for wet shoes, and coasters or a tray under every drinks station. If your floors are light-coloured carpet, this step is non-negotiable — one glass of red wine on an unprotected carpet can cost more than the entire party.
+Floors take the most damage at a party, and in a rental that damage comes [straight out of your deposit](/protect-rental-deposit-christmas-holidays-guide/). Start by covering the high-traffic zones: a washable rug or a cheap runner over the carpet in the main room, a wipeable mat by the front door for wet shoes, and coasters or a tray under every drinks station. If your floors are light-coloured carpet, this step is non-negotiable — one glass of red wine on an unprotected carpet can cost more than the entire party.
 
 The protection does not have to look like protection. A festive runner in the hallway, a patterned rug in the living room, a large tray under the drinks table — all of these read as decoration while quietly doing the job of a drop cloth. Keep a small stain kit ready too: clean cloths, soda water and a carpet stain remover tucked in a cupboard, so a spill gets dealt with in minutes rather than discovered the next morning. Speed is everything with stains, and a host who handles one calmly looks far more in control than a host who panics.
 
@@ -24,7 +24,7 @@ The protection does not have to look like protection. A festive runner in the ha
 
 ![Removable adhesive hooks and freestanding Christmas decorations at a rental party](/assets/host-christmas-party-rental-no-damage-guide/idea-02.jpg)
 
-Party decorations are where rental damage usually happens: tape that pulls paint, pins that leave holes, [garland](/renter-friendly-christmas-garland-ideas/)s hung from nails that were never meant to hold them. The rule for a rental party is simple — nothing that touches the walls except removable adhesive hooks, and nothing heavy hanging from those hooks. Freestanding decorations do the rest: a tabletop tree, lanterns on surfaces, a wreath on an over-door hook, balloons weighted to the floor.
+Party decorations are where rental damage usually happens: tape that pulls paint, pins that leave holes, [garland](/renter-friendly-christmas-garland-ideas/)s hung from nails that were never meant to hold them. The rule for a rental party is simple — nothing that touches the walls except [removable adhesive hooks](/command-hook-christmas-decor-renters-under-20/), and nothing heavy hanging from those hooks. Freestanding decorations do the rest: a tabletop tree, lanterns on surfaces, a wreath on an over-door hook, balloons weighted to the floor.
 
 Adhesive hooks are your best friend, but use them correctly. Clean the wall first, press firmly, wait an hour before hanging anything, and remove them slowly by pulling the tab straight down — never yanking sideways. For a party, you need far fewer wall decorations than you think: one garland along a picture rail, a banner across a doorway, and the rest of the festive feeling comes from the table, the lighting and the people. If a decoration needs a nail, it does not go up. Full stop.
 
@@ -99,7 +99,7 @@ Yes, as long as nothing damages the walls. Use removable adhesive hooks correctl
 Cover high-traffic areas with washable rugs or runners, put a wipeable mat by the door, and concentrate drinks on a tray or a wipeable tablecloth. Keep a stain kit ready — clean cloths, soda water and stain remover — so spills are dealt with in minutes. Light carpets need the most protection; one red wine stain can cost more than the party itself.
 
 ### What is the best party food setup for a small rental?
-A self-serve buffet on one protected surface works best: guests help themselves, there is no formal seating to arrange, and the food stays in one zone. Use disposables that look deliberate, keep the drinks station separate from the food, and leave clear paths so nobody queues against a wall or a piece of furniture.
+A [self-serve buffet](/host-christmas-potluck-small-rental-guide/) on one protected surface works best: guests help themselves, there is no formal seating to arrange, and the food stays in one zone. Use disposables that look deliberate, keep the drinks station separate from the food, and leave clear paths so nobody queues against a wall or a piece of furniture.
 
 ### How long should cleanup take after a rental Christmas party?
 With disposables and a bin in plain sight during the party, the final cleanup should take under an hour. Work in order — bins, surfaces, floors, decorations, furniture — then do a slow deposit check for scuffs and stains while they are still fresh. Photograph the clean flat as a record of its condition.

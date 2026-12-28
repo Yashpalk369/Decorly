@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🫧
 ---
 
-There's a quiet trick that small-space designers have used forever: reflective surfaces bounce light around a room, and bounced light makes a room feel bigger. Iridescent and opalescent finishes take that trick and make it beautiful — glass, ceramic and metal that shift between pearl, blush and aqua as the light moves. It's the "celestial" trend Pinterest flagged for 2026 (searches for opalescent finishes are up 115%), and it happens to be perfect for rentals, because every piece below is portable, affordable, and needs no tools.
+There's a quiet trick that small-space designers have used forever: reflective surfaces bounce light around a room, and bounced light makes a room feel bigger. [Iridescent and opalescent finishes](/iridescent-decor-accents-small-apartments/) take that trick and make it beautiful — glass, ceramic and metal that shift between pearl, blush and aqua as the light moves. It's the "celestial" trend Pinterest flagged for 2026 (searches for opalescent finishes are up 115%), and it happens to be perfect for rentals, because every piece below is portable, affordable, and needs no tools.
 
 Each pick is under $25, suits a small flat's tight surfaces, and comes with a where-it-fits note so you buy with a plan, not a hope.
 
@@ -96,7 +96,7 @@ Storage in a small flat is always visible — there's no spare cupboard to hide 
 
 ![Small iridescent sunburst mirror hanging on a rental apartment wall](/assets/iridescent-decor-accents-under-25/idea-09.jpg)
 
-Save the boldest for last: a small sunburst mirror with an iridescent or champagne-gold finish ($20–25) does three jobs at once — it's wall art, it bounces light around the room (the small-space superpower), and the sunburst shape is pure celestial trend. At 25–35 cm across it's light enough to hang on a single removable adhesive hook, so it's fully deposit-safe. Hang it where it catches window light and throws it deeper into the room, ideally opposite or adjacent to the window.
+Save the boldest for last: a small sunburst mirror with an iridescent or champagne-gold finish ($20–25) does three jobs at once — it's wall art, it bounces light around the room (the small-space superpower), and the sunburst shape is pure [celestial trend](/celestial-christmas-decor-ideas-small-apartments/). At 25–35 cm across it's light enough to hang on a single removable adhesive hook, so it's fully deposit-safe. Hang it where it catches window light and throws it deeper into the room, ideally opposite or adjacent to the window.
 
 **Why it works:** mirrors are the single best small-space illusion, and the iridescent frame means it works as decor even in the corner of the room where it reflects nothing interesting.
 
@@ -112,7 +112,7 @@ It can, if you overdo it. The rule is one shimmer story per sightline: an irides
 
 ### Will iridescent finishes clash with my existing decor?
 
-Almost never — that's the secret superpower. Because iridescent surfaces shift between colours, they pick up whatever palette is already in the room. A pearlescent vase looks blush next to terracotta cushions and aqua next to sage bedding. They're the chameleons of the decor world, which makes them unusually safe buys for renters who can't repaint to match.
+Almost never — that's the secret superpower. Because iridescent surfaces shift between colours, they pick up whatever palette is already in the room. A [pearlescent vase](/pearlescent-vase-styling-winter-greenery-ideas/) looks blush next to terracotta cushions and aqua next to sage bedding. They're the chameleons of the decor world, which makes them unusually safe buys for renters who can't repaint to match.
 
 ### Are these finishes durable, or do they scratch off?
 

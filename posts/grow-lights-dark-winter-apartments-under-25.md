@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 💡
 ---
 
-Winter is when houseplants die, and it is rarely the cold that kills them — it is the dark. Short days, weak sun, and north-facing windows leave plants starving for light from November to February, and no amount of watering fixes a light problem. A grow light does, and it does not need to cost much or look like laboratory equipment. Every light below is under $25, works in a rental with no rewiring, and fits a small apartment. If your plants are stretching, dropping leaves, or simply stalling, light — not water — is probably what they are missing.
+Winter is when houseplants die, and it is rarely the cold that kills them — it is the dark. Short days, weak sun, and [north-facing windows](/indoor-plants-north-facing-window-winter/) leave plants starving for light from November to February, and no amount of watering fixes a light problem. A grow light does, and it does not need to cost much or look like laboratory equipment. Every light below is under $25, works in a rental with no rewiring, and fits a small apartment. If your plants are stretching, dropping leaves, or simply stalling, light — not water — is probably what they are missing.
 
 ### 1. Clip-on grow lamp
 
@@ -84,7 +84,7 @@ Budget tip: a mechanical timer plug costs a few pounds or dollars and works with
 
 ![A full-spectrum grow light bar over a long row of houseplants](/assets/grow-lights-dark-winter-apartments-under-25/idea-08.jpg)
 
-Why it works: a light bar is a long, slim fixture that covers a whole row of plants with even, full-spectrum light — the closest thing to a window in a box. Bars are brighter and more even than strips, they mount under a shelf or on a stand, and they suit a serious collection: a row of plants along a wall, a plant shelf, or a propagation station.
+Why it works: a light bar is a long, slim fixture that covers a whole row of plants with even, full-spectrum light — the closest thing to a window in a box. Bars are brighter and more even than strips, they mount under a shelf or on a stand, and they suit a serious collection: a row of plants along a wall, a plant shelf, or [a propagation station](/winter-plant-propagation-ideas-small-apartments/).
 
 Where it fits: over a long plant shelf, above a row of pots on a sideboard, or on a plant stand in a dark corner. In a small flat, one bar can replace three or four small lights, which means fewer cables, fewer plugs, and a tidier setup — one bar, one timer, one row of happy plants.
 
@@ -94,7 +94,7 @@ Budget tip: bars are the priciest category here, but several good ones still com
 
 ![A mini indoor greenhouse with a built-in grow light and small plants inside](/assets/grow-lights-dark-winter-apartments-under-25/idea-09.jpg)
 
-Why it works: a mini greenhouse combines a grow light with humidity, which is the other thing winter plants miss. The enclosed space traps moisture, the built-in light provides the day length, and small plants — propagations, seedlings, ferns, small tropicals — thrive inside while the flat outside is dry and dark. It is a whole growing environment in a box the size of a bread bin.
+Why it works: a [mini greenhouse](/mini-greenhouses-plant-cloches-under-25/) combines a grow light with humidity, which is the other thing winter plants miss. The enclosed space traps moisture, the built-in light provides the day length, and small plants — propagations, seedlings, ferns, small tropicals — thrive inside while the flat outside is dry and dark. It is a whole growing environment in a box the size of a bread bin.
 
 Where it fits: on a desk, a shelf, or a kitchen counter, wherever you have a small flat surface and a plug. This is the best option for propagations and humidity-loving plants, because it solves light and humidity in one purchase, and it looks like a design object rather than equipment.
 

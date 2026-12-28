@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🌿
 ---
 
-A fresh Christmas wreath looks like something only a florist can make, but it is one of the easiest festive projects there is. The materials cost less than a shop-bought wreath, the whole thing takes about an hour, and the result — real pine, eucalyptus and cedar on your door — smells like Christmas in a way no artificial wreath ever will. Best of all, it is completely renter-friendly: it hangs from an over-door hook and comes down in January without a trace.
+A fresh Christmas wreath looks like something only a florist can make, but it is one of the easiest festive projects there is. The materials cost less than a shop-bought wreath, the whole thing takes about an hour, and the result — real pine, eucalyptus and cedar on your door — smells like Christmas in a way no artificial wreath ever will. Best of all, it is completely renter-friendly: it hangs from [an over-door hook](/no-drill-christmas-wreath-hanging-renters/) and comes down in January without a trace.
 
 You do not need florist skills, special tools or a garden full of greenery. A supermarket bunch of eucalyptus, a few stems from a garden centre, and the offcuts from a [Christmas tree](/small-apartment-christmas-tree-ideas/) will do it. Here is the whole process, step by step, for a first-time wreath maker.
 
@@ -16,7 +16,7 @@ You do not need florist skills, special tools or a garden full of greenery. A su
 
 ![Bundles of fresh greenery, a wire wreath frame and florist wire on a table](/assets/make-fresh-christmas-wreath-guide/idea-01.jpg)
 
-Start with the shopping list, which is short. You need a wire wreath frame — the flat, ring-shaped kind from a craft store or garden centre, usually under $5 — a roll of florist wire or paddle wire, and sharp secateurs or strong scissors. For greenery, buy one large bunch of eucalyptus from the supermarket, one bunch of pine or fir, and one bunch of something softer and lighter, like cedar or olive branches. A few dried orange slices, pinecones and a length of ribbon finish the list.
+Start with the shopping list, which is short. You need a wire wreath frame — the flat, ring-shaped kind from a craft store or garden centre, usually under $5 — a roll of florist wire or paddle wire, and sharp secateurs or strong scissors. For greenery, buy one large bunch of eucalyptus from the supermarket, one bunch of pine or fir, and one bunch of something softer and lighter, like cedar or olive branches. A few [dried orange slices](/dried-orange-garland-ideas-renters/), pinecones and a length of ribbon finish the list.
 
 The mix matters more than any single stem. Pine gives structure and the classic Christmas smell, eucalyptus adds soft blue-green colour and a lovely scent, and cedar or olive gives the feathery, trailing texture that makes a wreath look full rather than flat. Buy more greenery than you think you need — a full wreath uses a surprising amount, and running out halfway through is the one mistake that will stall the project. Everything else on the list is cheap, reusable and easy to find, which is exactly why this is a beginner project and not a florist one.
 
@@ -74,7 +74,7 @@ Then add the hanging loop: a short length of wire or sturdy twine twisted around
 
 Hang the wreath on the inside of your front door using an over-door hook — no damage, no drilling, and it comes down cleanly in January. If you want it on the outside, check that your building allows it and that the wreath is sheltered from direct wind and rain, which will strip it faster. Either way, keep it away from radiators and direct sunlight, which dry fresh greenery out in days.
 
-Keeping it fresh is simple: mist the foliage lightly with water every two or three days, and the wreath should last three to four weeks — easily through Christmas and into the new year. Eucalyptus dries beautifully and keeps its shape, so even as the pine fades, the wreath still looks good. When January comes, compost the greenery, keep the frame and the wire for next year, and store the ribbon with your other decorations. Next December, the whole project takes half the time, because you already know you can do it.
+Keeping it fresh is simple: mist the foliage lightly with water every two or three days, and the wreath should last three to four weeks — easily through Christmas and into the new year. Eucalyptus dries beautifully and keeps its shape, so even as the pine fades, the wreath still looks good. When January comes, compost the greenery, keep the frame and the wire for next year, and [store the ribbon with your other decorations](/christmas-decor-storage-ideas-renters/). Next December, the whole project takes half the time, because you already know you can do it.
 
 ## A Wreath You Made Yourself
 

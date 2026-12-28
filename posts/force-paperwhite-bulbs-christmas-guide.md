@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🌸
 ---
 
-Paperwhites are the easiest Christmas flower there is, and the most forgiving. Unlike tulips and hyacinths, they need no chilling period — no weeks in the fridge, no cold frame, no guessing. Plant them in late October or November, give them water and light, and they bloom in four to six weeks, filling a room with white flowers and a scent that divides households into devotees and dissenters. For a renter, they are perfect: they grow in a bowl of pebbles, need no soil, no garden and no tools, and the whole display costs less than a supermarket bouquet.
+Paperwhites are the [easiest Christmas flower](/winter-flowering-houseplants-small-apartments-under-25/) there is, and the most forgiving. Unlike tulips and hyacinths, they need no chilling period — no weeks in the fridge, no cold frame, no guessing. Plant them in late October or November, give them water and light, and they bloom in four to six weeks, filling a room with white flowers and a scent that divides households into devotees and dissenters. For a renter, they are perfect: they grow in a bowl of pebbles, need no soil, no garden and no tools, and the whole display costs less than a supermarket bouquet.
 
 Timing is the only thing you need to plan. Count back from when you want flowers: paperwhites take four to six weeks from planting to bloom, so bulbs planted in the first week of November bloom in early to mid-December, and bulbs planted in mid-November bloom just in time for Christmas week. Plant in two batches a fortnight apart and you get a [succession of flowers](/christmas-plants-bloom-all-winter-ideas/) rather than a single flush.
 
@@ -42,7 +42,7 @@ In pebbles, set the bulbs on a 3–4 cm layer of stones, pack more stones around
 
 Water is where paperwhite forcing most often goes wrong, and the rule is precise: the water level should sit just below the base of the bulbs, touching the roots but not submerging the bulbs themselves. Bulbs sitting in water rot quickly, and a rotted bulb smells terrible and blooms never.
 
-In pebbles, add water until it reaches the bottom of the bulbs, then top it up as it evaporates — check every couple of days, because a pebble bowl dries faster than you expect in a heated room. In soil, water until the compost is moist but not soggy, and let the top dry slightly between waterings. Then, for the first two weeks, keep the bowl in a cool, darkish spot — a cool hallway, a north-facing room, or a cupboard you open daily. This encourages strong roots before the shoots race upward, which is the secret to sturdy stems later.
+In pebbles, add water until it reaches the bottom of the bulbs, then top it up as it evaporates — check every couple of days, because a pebble bowl dries faster than you expect in a heated room. In soil, water until the compost is moist but not soggy, and let the top dry slightly between waterings. Then, for the first two weeks, keep the bowl in a cool, darkish spot — a cool hallway, a [north-facing room](/indoor-plants-north-facing-window-winter/), or a cupboard you open daily. This encourages strong roots before the shoots race upward, which is the secret to sturdy stems later.
 
 ## Step 5: Move them into light once shoots appear
 
@@ -64,7 +64,7 @@ There is also a famous trick for keeping paperwhites shorter and sturdier: once 
 
 ![Paperwhite bulbs in full white bloom on a windowsill at Christmas](/assets/force-paperwhite-bulbs-christmas-guide/idea-07.jpg)
 
-Flowers open from the bottom of each cluster upward, and a bowl in full bloom lasts one to two weeks, longer in a cool room. The scent is strong — wonderful to some, overwhelming to others — so if you are sensitive, put the bowl in a larger room or a hallway rather than a small bedroom, and open a window for an hour a day to keep the air fresh.
+Flowers open from the bottom of each cluster upward, and a bowl in full bloom lasts one to two weeks, longer in a cool room. [The scent is strong](/fragrant-houseplants-small-apartments/) — wonderful to some, overwhelming to others — so if you are sensitive, put the bowl in a larger room or a hallway rather than a small bedroom, and open a window for an hour a day to keep the air fresh.
 
 When flowering finishes, the honest news is that forced paperwhites rarely bloom well again. Forcing exhausts the bulb, and in most climates they cannot rebuild enough energy outdoors. Compost the spent bulbs without guilt — they gave you six weeks of flowers for the price of a coffee — and buy fresh bulbs next autumn. If you live somewhere with mild winters, you can try planting them outside after flowering, but treat any second bloom as a bonus, not a plan. For next Christmas, plant a fresh batch in November and enjoy the ritual all over again.
 

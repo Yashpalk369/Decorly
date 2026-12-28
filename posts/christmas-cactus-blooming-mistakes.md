@@ -18,7 +18,7 @@ Christmas cactus (Schlumbergera) is not a desert cactus at all. It comes from th
 
 Why it stops blooms: Christmas cactus evolved in dappled forest shade, and direct sun scorches its segments, turning them red or purple and stressing the plant so badly it puts all its energy into survival instead of flowers. A sunburned cactus rarely blooms well, because it is spending the autumn repairing damage rather than setting buds.
 
-What to do instead: give it bright indirect light — a north- or east-facing [windowsill](/winter-windowsill-garden-guide/), or a spot a metre back from a south-facing window with a sheer curtain. Red or purple segments are the plant telling you it is getting too much sun; move it, and the green usually returns within weeks. In winter, when the sun is weak, a little more light is fine, but never a full day of direct midday sun.
+What to do instead: give it [bright indirect light](/low-light-indoor-plants-dark-apartments/) — a north- or east-facing [windowsill](/winter-windowsill-garden-guide/), or a spot a metre back from a south-facing window with a sheer curtain. Red or purple segments are the plant telling you it is getting too much sun; move it, and the green usually returns within weeks. In winter, when the sun is weak, a little more light is fine, but never a full day of direct midday sun.
 
 ## 2. Watering it like a desert cactus
 
@@ -50,7 +50,7 @@ What to do instead: from September, make sure the plant gets true darkness from 
 
 Why it stops blooms: Christmas cactus blooms best when slightly root-bound, and it hates being disturbed. Repotting in autumn, just as buds should be forming, shocks the roots and the plant aborts its flowering plans for the year. Repotting every year has the same effect — the plant never settles long enough to bloom.
 
-What to do instead: repot only every two to three years, in spring after flowering finishes, and only into a pot one size larger. Use a free-draining mix — ordinary potting compost with added perlite or orchid bark — and a pot with drainage holes. A snug pot is not neglect; for this plant, it is the condition that triggers the best flowering.
+What to do instead: repot only every two to three years, in spring [after flowering finishes](/keep-christmas-plants-alive-after-holidays-guide/), and only into a pot one size larger. Use a free-draining mix — ordinary potting compost with added perlite or orchid bark — and a pot with drainage holes. A snug pot is not neglect; for this plant, it is the condition that triggers the best flowering.
 
 ## 6. Feeding it at the wrong time of year
 
@@ -58,7 +58,7 @@ What to do instead: repot only every two to three years, in spring after floweri
 
 Why it stops blooms: feeding in autumn and winter, when the plant should be resting and setting buds, pushes soft leafy growth instead of flowers. Feeding a stressed or dry plant burns the roots. And never feeding at all leaves the plant without the energy to flower, especially an older plant in the same compost for years.
 
-What to do instead: feed lightly — half-strength balanced liquid feed — every two to four weeks from spring through early summer, when the plant is actively growing. Stop feeding by late summer, and do not feed again until flowering finishes. This rhythm — feed for growth, rest for buds — matches the plant's natural cycle and gives it both the energy and the signal it needs.
+What to do instead: feed lightly — half-strength [balanced liquid feed](/christmas-cactus-care-essentials-under-20/) — every two to four weeks from spring through early summer, when the plant is actively growing. Stop feeding by late summer, and do not feed again until flowering finishes. This rhythm — feed for growth, rest for buds — matches the plant's natural cycle and gives it both the energy and the signal it needs.
 
 ## 7. Moving it once buds have formed
 

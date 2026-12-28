@@ -18,13 +18,13 @@ This guide covers the whole job, from choosing lights to taking them down in Jan
 
 Before you buy anything, check two things: your lease, and your lights. Most leases ban nails and screws in walls but say nothing about adhesive clips or freestanding lights — and knowing that distinction saves an argument later. If your lease is silent, adhesive methods are still the safe choice, because they leave nothing to argue about at move-out.
 
-Choose LED lights, not old incandescent strings. LEDs run cool, which matters when lights sit against curtains, plants or adhesive clips; they use far less electricity, so a long run will not trip a breaker; and they come in battery and plug-in versions, which decides where you can hang them. Battery lights go anywhere — windows, banisters, balconies without an outdoor socket — while plug-in lights suit long indoor runs near a socket.
+Choose LED lights, not old incandescent strings. LEDs run cool, which matters when lights sit against curtains, plants or adhesive clips; they use far less electricity, so a long run will not trip a breaker; and they come in battery and plug-in versions, which decides where you can hang them. [Battery lights go anywhere](/battery-christmas-lights-rentals-under-20/) — windows, banisters, balconies without an outdoor socket — while plug-in lights suit long indoor runs near a socket.
 
 ## Step 2: Measure your route before you buy
 
 ![Measuring a window frame with a tape measure before hanging Christmas lights](/assets/hang-christmas-lights-rental-guide/idea-02.jpg)
 
-The most common Christmas lights mistake is buying a string that is too short, then joining two strings with a sagging connector in the middle of the display. Measure every surface you plan to light — window frames, the length of a wall, the balcony rail — and add 20% for swags and drapes, because a light string that hangs in gentle curves uses more length than one pulled taut.
+The most common Christmas lights mistake is buying a string that is too short, then joining two strings with a sagging connector in the middle of the display. Measure every surface you plan to light — window frames, the length of a wall, the [balcony rail](/renter-friendly-christmas-balcony-decor-ideas/) — and add 20% for swags and drapes, because a light string that hangs in gentle curves uses more length than one pulled taut.
 
 A taut string looks worse anyway. Lights look best with a slight drape, which catches the light and reads as festive rather than clinical. Write your measurements down, buy one string per run where possible, and keep the receipt — an unopened spare string is easy to return, a too-short display is not easy to fix on Christmas Eve.
 
@@ -66,7 +66,7 @@ The power question matters most on a balcony. If you have no outdoor socket, bat
 
 Takedown is where deposits are lost, so take it slowly. For adhesive clips, pull the tab slowly downward, parallel to the wall — never yank the clip outward, which is what pulls paint off. For suction cups, lift one edge to break the seal rather than pulling straight off. For zip ties, cut them, do not yank them, so the rail is not scratched.
 
-Then store the lights properly, because you will buy them again next year if you do not. Wrap each string around a piece of cardboard or a purpose-made reel, rather than stuffing it in a bag where it tangles into a knot that takes an hour to undo. Keep the clips with the lights in the same box, labelled by room, and next December the whole job takes half the time — which is the real gift of doing it properly this year.
+Then [store the lights properly](/christmas-decor-storage-ideas-renters/), because you will buy them again next year if you do not. Wrap each string around a piece of cardboard or a purpose-made reel, rather than stuffing it in a bag where it tangles into a knot that takes an hour to undo. Keep the clips with the lights in the same box, labelled by room, and next December the whole job takes half the time — which is the real gift of doing it properly this year.
 
 ## Shop this look: hanging lights without damage
 

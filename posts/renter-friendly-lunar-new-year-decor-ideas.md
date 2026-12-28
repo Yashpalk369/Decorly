@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🧧
 ---
 
-Lunar New Year is a celebration of renewal, family, good fortune, and fresh beginnings — and you do not need a big house, a permanent renovation, or a large budget to mark it beautifully in a small rental. The most welcoming spaces lean on a few meaningful symbols, warm light, fresh greenery and fruit, and the classic pairing of red for luck and happiness with gold for prosperity. In a compact apartment, that actually works in your favour: one glowing corner, a dressed dining table, or a festive entryway can set the tone for the whole home without crowding every surface.
+Lunar New Year is a celebration of renewal, family, good fortune, and fresh beginnings — and you do not need a big house, a permanent renovation, or a large budget to mark it beautifully in a small rental. The most welcoming spaces lean on a few meaningful symbols, warm light, fresh greenery and fruit, and the classic pairing of red for luck and happiness with gold for prosperity. In a compact apartment, that actually works in your favour: one glowing corner, a dressed dining table, or a [festive entryway](/renter-friendly-entryway-ideas-small-apartments/) can set the tone for the whole home without crowding every surface.
 
 Every idea below is renter-friendly and no-damage by design — command hooks, removable adhesive dots, window clings, tension and leaning tricks, and textiles you can fold away afterwards. Most cost under $25, several use things you may already own, and all of them pack down flat for next year. If your living room is still recovering from December, start with our [after-Christmas living room refresh ideas](/after-christmas-living-room-refresh-ideas-small-apartments/), then borrow the no-hole hanging tricks from these [command hook decor ideas for renters](/command-hook-christmas-decor-renters-under-20/) and adapt them for red and gold.
 
@@ -64,7 +64,7 @@ The reunion dinner on Lunar New Year's Eve is the heart of the celebration for m
 
 ![Warm LED candles and fairy lights glowing in a cozy rental living room with red accents](/assets/renter-friendly-lunar-new-year-decor-ideas/idea-07.jpg)
 
-Warm light is what makes red and gold decor feel rich rather than harsh, and it is also the easiest upgrade for a rental because nothing needs to be wired or installed. Battery LED candles in cream or red holders, a strand of warm-white fairy lights draped along a bookshelf or around a mirror, and the glow from your paper lanterns together create the layered, cosy lighting small apartments rarely get from a single overhead fixture. Choose warm white around 2700K rather than cool blue-white, and prefer flickering LED candles with timers so they switch on for the evening and off by themselves. Keep cords and battery packs tucked behind furniture, and never leave real candles unattended — many leases restrict open flames anyway, so flameless is both safer and deposit-friendly. This is also the idea guests notice most: soft light flatters the food, the room, and everyone's photos.
+Warm light is what makes red and gold decor feel rich rather than harsh, and it is also the easiest upgrade for a rental because nothing needs to be wired or installed. Battery LED candles in cream or red holders, a strand of [warm-white fairy lights](/renter-friendly-winter-lighting-ideas/) draped along a bookshelf or around a mirror, and the glow from your paper lanterns together create the layered, cosy lighting small apartments rarely get from a single overhead fixture. Choose warm white around 2700K rather than cool blue-white, and prefer flickering LED candles with timers so they switch on for the evening and off by themselves. Keep cords and battery packs tucked behind furniture, and never leave real candles unattended — many leases restrict open flames anyway, so flameless is both safer and deposit-friendly. This is also the idea guests notice most: soft light flatters the food, the room, and everyone's photos.
 
 [Shop flameless LED candles with timer](https://www.amazon.com/s?k=flameless+led+candles+timer+warm+white&tag={{AMAZON_TAG}})
 
@@ -96,7 +96,7 @@ Paper cutting, known as jianzhi in Chinese tradition, is a centuries-old folk ar
 
 ### When is Lunar New Year, and how long do decorations stay up?
 
-Lunar New Year falls on a different date each year, usually between late January and mid-February, because it follows the lunisolar calendar. Celebrations traditionally last about fifteen days, ending with the Lantern Festival, so it is perfectly normal to keep decorations up for two weeks or more. Many households put decor up a few days before New Year's Eve, after a thorough clean of the home to sweep away the old year and make room for good fortune.
+Lunar New Year falls on a different date each year, usually between late January and mid-February, because it follows the lunisolar calendar. Celebrations traditionally last about fifteen days, ending with the Lantern Festival, so it is perfectly normal to keep decorations up for two weeks or more. Many households put decor up a few days before New Year's Eve, after a [thorough clean of the home](/january-reset-ideas-small-apartments/) to sweep away the old year and make room for good fortune.
 
 ### What colours should I use for Lunar New Year decor?
 

@@ -16,7 +16,7 @@ The best part? Bedroom plant styling doesn't require a green thumb or a big budg
 
 ![Start with one statement plant](/assets/bedroom-plant-styling-ideas/idea-01.jpg)
 
-If you do nothing else, buy one large plant and give it the best corner in the room. A single bird of paradise, fiddle-leaf fig, or tall snake plant in a nice pot instantly anchors a bedroom the way a piece of art would — except it's alive.
+If you do nothing else, buy one large plant and give it the best corner in the room. A single [bird of paradise](/bird-of-paradise-indoors-winter-care-guide/), fiddle-leaf fig, or tall snake plant in a nice pot instantly anchors a bedroom the way a piece of art would — except it's alive.
 
 Place it in the corner diagonally opposite your bed so you see it first thing when you walk in. One $25–40 plant in a $15 basket planter outperforms five tiny sad succulents scattered around.
 
@@ -24,7 +24,7 @@ Place it in the corner diagonally opposite your bed so you see it first thing wh
 
 ![Hang plants from a tension rod in the window](/assets/bedroom-plant-styling-ideas/idea-02.jpg)
 
-No drilling needed. A shower-style tension rod wedged inside a deep window frame holds 2–3 hanging planters with trailing pothos or philodendron. They get the best light in the room, they're off your surfaces, and trailing vines framing a window look straight out of a design magazine.
+No drilling needed. A shower-style tension rod wedged inside a deep window frame holds 2–3 hanging planters with [trailing pothos](/pothos-care-ideas-small-apartments/) or philodendron. They get the best light in the room, they're off your surfaces, and trailing vines framing a window look straight out of a design magazine.
 
 Check the rod monthly — soil gets heavy after watering. [Tension rods rated for 20+ lbs](https://www.amazon.com/s?k=heavy+duty+tension+rod+window&tag={{AMAZON_TAG}}) are worth the few extra dollars.
 
@@ -80,7 +80,7 @@ This "plant corner" trick is what makes rooms look professionally styled. The gr
 
 ![Hang a macramé planter from a removable ceiling hook](/assets/bedroom-plant-styling-ideas/idea-09.jpg)
 
-Adhesive ceiling hooks rated for 5+ lbs hold a lightweight macramé hanger with a small pothos beautifully — no drilling, no damage. Hang it in a corner near the window, not directly over the bed (soil + sleep don't mix).
+Adhesive ceiling hooks rated for 5+ lbs hold a lightweight [macramé hanger](/macrame-plant-hangers-small-apartments-under-25/) with a small pothos beautifully — no drilling, no damage. Hang it in a corner near the window, not directly over the bed (soil + sleep don't mix).
 
 Macramé hangers cost under $15 for a set of three, and they add texture even before the plant fills in.
 

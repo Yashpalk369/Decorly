@@ -10,7 +10,7 @@ motif: 🍁
 
 A small apartment table has one job on Thanksgiving: seat everyone, hold the food, and still look like a celebration. That is a harder brief than a big dining room gets, because every decorative object competes with a serving dish, a water glass and somebody's elbows. The finds below are chosen for that reality. Each one costs under $25, earns its square inches, and either folds flat, stacks away or gets eaten by the end of the night — so your table looks generous, not cluttered, and your cupboard is not full of holiday clutter on Friday morning.
 
-The rule for a tiny Thanksgiving table is simple: one long, low [centrepiece](/renter-friendly-christmas-centerpiece-ideas/), candlelight instead of height, and colour in the linens rather than in bulky objects. Shop with that rule and almost anything on this list works together; break it with a tall floral arrangement and a forest of candlesticks, and nobody across the table can see each other, let alone pass the gravy.
+The rule for a [tiny Thanksgiving table](/decorate-small-apartment-thanksgiving-guide/) is simple: one long, low [centrepiece](/renter-friendly-christmas-centerpiece-ideas/), candlelight instead of height, and colour in the linens rather than in bulky objects. Shop with that rule and almost anything on this list works together; break it with a tall floral arrangement and a forest of candlesticks, and nobody across the table can see each other, let alone pass the gravy.
 
 ## 1. A washable linen-look table runner
 
@@ -42,7 +42,7 @@ Where it fits: one at each place setting, or a loose trail of five or six down t
 
 Why it works: paper napkins say Tuesday; cloth napkins say Thanksgiving. A set of rust, sage or mustard cloth napkins is one of the few holiday purchases that earns its keep all year — they work for dinner parties, Sunday roasts and every holiday that follows — and they cost less than a single takeaway dinner.
 
-Where it fits: folded simply at each place, with a sprig of dried eucalyptus or a cinnamon stick tucked into the fold if you want a flourish that costs nothing. Skip complicated folds; on a small table, a tall napkin fan is just another thing blocking someone's face. A simple rectangle fold with a natural accent looks intentional and takes ten seconds per setting. [Shop fall cloth napkins](https://www.amazon.com/s?k=rust+cloth+napkins+set+fall&tag={{AMAZON_TAG}})
+Where it fits: folded simply at each place, with a sprig of [dried eucalyptus](/eucalyptus-decor-winter-ideas/) or a cinnamon stick tucked into the fold if you want a flourish that costs nothing. Skip complicated folds; on a small table, a tall napkin fan is just another thing blocking someone's face. A simple rectangle fold with a natural accent looks intentional and takes ten seconds per setting. [Shop fall cloth napkins](https://www.amazon.com/s?k=rust+cloth+napkins+set+fall&tag={{AMAZON_TAG}})
 
 ## 5. A low wooden dough bowl for the centrepiece
 
@@ -80,7 +80,7 @@ Where it fits: one under each dinner plate, removed with the dinner plate when d
 
 ![Dried orange slices scattered among candles on a Thanksgiving table setting](/assets/small-apartment-thanksgiving-table-decor-under-25/idea-09.jpg)
 
-Why it works: dried orange slices are the rare decoration that is also food-adjacent, fragrant and essentially free if you make them yourself — slice oranges thin, bake low and slow until dry, and you have a scatter that looks like it came from a styling studio. They add the orange tone Thanksgiving tables need without another orange object competing for space.
+Why it works: [dried orange slices](/dried-orange-garland-ideas-renters/) are the rare decoration that is also food-adjacent, fragrant and essentially free if you make them yourself — slice oranges thin, bake low and slow until dry, and you have a scatter that looks like it came from a styling studio. They add the orange tone Thanksgiving tables need without another orange object competing for space.
 
 Where it fits: scattered on the runner between candles, tucked into napkin folds, or threaded on string as a tiny garland across a window behind the table. They keep for months in an airtight tin, so make a double batch and use the rest for Christmas. If baking them feels like one job too many in Thanksgiving week, dried slices are cheap to buy ready-made. [Shop dried orange slices decor](https://www.amazon.com/s?k=dried+orange+slices+for+decoration&tag={{AMAZON_TAG}})
 

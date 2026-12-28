@@ -18,7 +18,7 @@ That budget and renter-friendly angle is the whole point of this roundup. Nothin
 
 If you read in bed and share the room — or the bed — a clip-on book light is the most considerate $25 you will ever spend. The best versions clip directly onto your book or e-reader, bend on a flexible neck so the beam lands exactly on the page, and offer warm and amber settings that are far kinder to tired January eyes than blue-white light. Amber mode in particular feels like candlelight without the fire risk, and it is less likely to keep a partner awake or leave you wired when you finally close the book. Look for USB-C recharging, at least three brightness levels, and a clip with padded jaws so it never marks a paperback cover.
 
-Where it fits: bed, sofa, train, or a reading chair with no outlet nearby. It takes up no floor or table space at all, which makes it perfect for studio apartments and tiny bedrooms, and it folds flat into a drawer or tote bag when you are done.
+Where it fits: bed, sofa, train, or a reading chair with no outlet nearby. It takes up no floor or table space at all, which makes it perfect for [studio apartments](/studio-apartment-layout-ideas/) and [tiny bedrooms](/15-small-bedroom-ideas-under-100/), and it folds flat into a drawer or tote bag when you are done.
 
 [Shop rechargeable clip-on book lights](https://www.amazon.com/s?k=rechargeable+clip+on+book+light+warm+amber&tag={{AMAZON_TAG}})
 
@@ -118,7 +118,7 @@ Yes — every pick in this roundup is drill-free. Clip-on lights grip headboards
 
 ### How bright should a reading light be?
 
-Aim for roughly 400 to 600 lumens focused on the page, which is what most good book lights, sconces, and small table lamps deliver. Dimmable models are ideal because you can run them brighter for daytime or dense text and lower them for relaxed evening reading. Position matters as much as brightness: light over your shoulder, angled at the page, beats a brighter light shining into your eyes.
+Aim for roughly 400 to 600 lumens focused on the page, which is what most good book lights, sconces, and [small table lamp](/warm-winter-table-lamps-small-apartments-under-25/)s deliver. Dimmable models are ideal because you can run them brighter for daytime or dense text and lower them for relaxed evening reading. Position matters as much as brightness: light over your shoulder, angled at the page, beats a brighter light shining into your eyes.
 
 ### Is a floor lamp or a table lamp better for a small reading corner?
 

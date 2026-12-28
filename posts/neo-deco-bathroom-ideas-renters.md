@@ -24,7 +24,7 @@ The fastest deco transformation going: self-adhesive tile decals in fan, scallop
 
 ![Arched brass mirror hung above a rental bathroom sink](/assets/neo-deco-bathroom-ideas-renters/idea-02.jpg)
 
-The arch is Neo Deco's signature shape, and a mirror is the cheapest way to get it. An arched mirror with a slim brass frame ($25–40) hung with heavy-duty removable strips transforms a plain builder-grade vanity into something that looks designed. (Our [no-drill wall decor guide](/no-drill-wall-decor-renters/) covers hanging heavy pieces without holes.)
+The arch is Neo Deco's signature shape, and a mirror is the cheapest way to get it. An [arched mirror](/art-deco-mirrors-small-spaces-under-25/) with a slim brass frame ($25–40) hung with heavy-duty removable strips transforms a plain builder-grade vanity into something that looks designed. (Our [no-drill wall decor guide](/no-drill-wall-decor-renters/) covers hanging heavy pieces without holes.)
 
 **Renter tip:** use two sets of large removable hanging strips rated for the mirror's weight, and press for the full 30 seconds. When you move, dental floss slid behind the strip releases the adhesive cleanly.
 
@@ -72,7 +72,7 @@ Bathrooms deserve art too. Print two or three free art deco posters (public-doma
 
 ![Amber glass soap dispensers with brass pumps on a bathroom shelf](/assets/neo-deco-bathroom-ideas-renters/idea-08.jpg)
 
-Plastic pump bottles are the enemy of every styled bathroom. A set of amber glass dispensers with brass pumps ($14–22 for two or three) turns hand soap and lotion into decor. Amber glass plus brass is practically the Neo Deco colour formula in miniature.
+Plastic pump bottles are the enemy of every styled bathroom. A set of [amber glass dispensers](/renter-friendly-bathroom-organization-under-25/) with brass pumps ($14–22 for two or three) turns hand soap and lotion into decor. Amber glass plus brass is practically the Neo Deco colour formula in miniature.
 
 **Renter tip:** buy a big refill bottle of your usual soap and decant — the dispensers pay for themselves within months versus buying premium-looking individual bottles. [Shop amber glass dispenser sets](https://www.amazon.com/s?k=amber+glass+soap+dispenser+brass+pump+set&tag={{AMAZON_TAG}})
 
@@ -88,7 +88,7 @@ Your bath mat is a rug, so treat it like one. A black-and-white geometric or Gre
 
 ![Small brass vase with dried eucalyptus on a bathroom shelf](/assets/neo-deco-bathroom-ideas-renters/idea-10.jpg)
 
-Every styled bathroom needs one living (or convincingly dried) thing. A small brass bud vase ($8–14) with dried eucalyptus or pampas stems adds height, texture, and that final designed touch. Dried stems survive bathroom humidity far better than fresh flowers and last for months.
+Every styled bathroom needs one living (or convincingly dried) thing. A small brass bud vase ($8–14) with [dried eucalyptus](/eucalyptus-decor-winter-ideas/) or pampas stems adds height, texture, and that final designed touch. Dried stems survive bathroom humidity far better than fresh flowers and last for months.
 
 **Renter tip:** eucalyptus releases scent in steam, so your shower smells faintly spa-like for free. Replace the stems when they start to look dusty — about every three months.
 

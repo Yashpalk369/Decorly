@@ -8,7 +8,7 @@ hero: hero-moss
 motif: 🌱
 ---
 
-There is a particular kind of holiday guilt that only plant people know. The bags are packed, the taxi is booked, and then you look at the monstera by the window and think: will it still be alive when I get back? Most houseplants are far hardier than we give them credit for, and a week or two away does not have to mean coming home to a jungle of crispy leaves. With a little preparation the day before you leave, your plants can mostly look after themselves.
+There is a particular kind of holiday guilt that only plant people know. The bags are packed, the taxi is booked, and then you look at [the monstera by the window](/monstera-care-essentials-small-apartments-under-25/) and think: will it still be alive when I get back? Most houseplants are far hardier than we give them credit for, and a week or two away does not have to mean coming home to a jungle of crispy leaves. With a little preparation the day before you leave, your plants can mostly look after themselves.
 
 The good news for renters is that none of this requires drilling, rewiring or anything your landlord would frown at. Every trick below costs little or nothing, uses things you probably already own, and works in a flat as well as a house. Think of it as setting your plants up with everything they need, then stepping back and letting them get on with it while you enjoy your holiday.
 
@@ -24,12 +24,12 @@ Why it works is simple: dry pockets in the middle of the pot are what kill plant
 
 Once every plant is watered, gather them together in one spot, ideally in the bathroom or kitchen where the air is naturally more humid, or on a tray in a bright room. Plants grouped together create their own little microclimate: each one releases moisture through its leaves, and the group shares it, so the air around them stays damper than it would around a lone plant on a [windowsill](/winter-windowsill-garden-guide/).
 
-This trick costs nothing and it genuinely works, especially for [humidity](/humidify-houseplants-without-humidifier/) lovers like calatheas, ferns and peace lilies, which suffer first in dry, centrally heated rooms. Keep the group out of direct sun and away from radiators, and leave a little space between pots so air can still circulate. One crowded corner of happy plants beats ten isolated plants slowly drying out across the flat.
+This trick costs nothing and it genuinely works, especially for [humidity](/humidify-houseplants-without-humidifier/) lovers like calatheas, ferns and [peace lilies](/peace-lily-care/), which suffer first in dry, centrally heated rooms. Keep the group out of direct sun and away from radiators, and leave a little space between pots so air can still circulate. One crowded corner of happy plants beats ten isolated plants slowly drying out across the flat.
 
 ### 3. Set up a simple wick watering system
 ![A DIY wick watering system with a cotton wick from a jar of water into a plant pot](/assets/water-houseplants-holiday-travel-guide/idea-03.jpg)
 
-For plants that drink a lot, or holidays longer than a week, a wick system is the cheapest self-watering hack there is. Take a length of cotton string or a strip of old cotton T-shirt, push one end a few centimetres into the soil, and drop the other end into a jar or bottle of water placed slightly higher than the pot. Capillary action draws water slowly and steadily into the soil, exactly when the plant needs it.
+For plants that drink a lot, or holidays longer than a week, a wick system is the cheapest [self-watering hack](/self-watering-planters-holiday-travel-under-25/) there is. Take a length of cotton string or a strip of old cotton T-shirt, push one end a few centimetres into the soil, and drop the other end into a jar or bottle of water placed slightly higher than the pot. Capillary action draws water slowly and steadily into the soil, exactly when the plant needs it.
 
 This is a renter's dream: no gadgets, no timers, no plumbing, and the whole setup costs pennies. It works best for medium-sized pots and thirsty plants like peace lilies and ferns, and one large jar can serve a plant for a week or more. Test it for a day before you leave so you can see the soil is actually dampening — if the wick is too thin or the jar too low, it will not draw properly, and a quick test run saves a nasty surprise.
 

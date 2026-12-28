@@ -8,7 +8,7 @@ hero: hero-sage
 motif: 🧹
 ---
 
-Putting holiday decor up in a rental is the fun part. Taking it down is the part that decides whether you get your deposit back. Adhesive hooks pulled wrong, a nail hole you forgot, glitter ground into carpet — each one is a small deduction on its own and an awkward conversation with a landlord when they add up. The good news is that almost all of it is avoidable with the right removal order and about an hour of patience.
+Putting holiday decor up in a rental is the fun part. Taking it down is the part that decides whether you [get your deposit back](/protect-rental-deposit-christmas-holidays-guide/). Adhesive hooks pulled wrong, a nail hole you forgot, glitter ground into carpet — each one is a small deduction on its own and an awkward conversation with a landlord when they add up. The good news is that almost all of it is avoidable with the right removal order and about an hour of patience.
 
 The golden rule of takedown: reverse the order you put things up, work top to bottom, and never yank anything. Every adhesive, hook and fastener has a removal method it was designed for, and using it takes seconds longer than yanking — and saves you the repair.
 
@@ -26,13 +26,13 @@ Pay special attention to the spots landlords check: the wall where the wreath hu
 
 Start at the top of the tree and work down, and start with the highest wall decor and work down there too. The reason is practical: ornaments and hooks knocked loose from above land on things below, so clearing the top first means nothing falls onto a surface you have already cleaned. It also means you are not reaching over clean, empty branches to get to a forgotten angel at the top.
 
-As you go, sort into three piles right away: keep, repair and donate. Keep goes straight into storage. Repair — the ornament with a loose cap, the string of lights with one dead bulb — goes into a small bag to be fixed before it is stored, because a broken item stored is a broken item rediscovered next year. Donate goes into a bag by the door, not back into a cupboard. Takedown is the best decluttering moment of the year; use it. [Shop ornament storage boxes with dividers](https://www.amazon.com/s?k=christmas+ornament+storage+box+dividers&tag={{AMAZON_TAG}})
+As you go, sort into three piles right away: keep, repair and donate. Keep goes [straight into storage](/christmas-decor-storage-ideas-renters/). Repair — the ornament with a loose cap, the string of lights with one dead bulb — goes into a small bag to be fixed before it is stored, because a broken item stored is a broken item rediscovered next year. Donate goes into a bag by the door, not back into a cupboard. Takedown is the best decluttering moment of the year; use it. [Shop ornament storage boxes with dividers](https://www.amazon.com/s?k=christmas+ornament+storage+box+dividers&tag={{AMAZON_TAG}})
 
 ## Step 3: Remove adhesive hooks the way they were designed
 
 ![An adhesive hook being slowly pulled down along the wall to remove it without damage](/assets/remove-holiday-decor-rental-no-damage-guide/idea-03.jpg)
 
-This is the step that costs renters the most money, and it is entirely about technique. For Command-style strips, never pull outward — pull the tab slowly straight down along the wall, keeping it flat against the surface, until the whole strip releases. It feels wrong and slow, and it works. Pulling outward rips paint, and ripped paint is the classic deposit deduction.
+This is the step that costs renters the most money, and it is entirely about technique. For [Command-style strips](/command-hook-christmas-decor-renters-under-20/), never pull outward — pull the tab slowly straight down along the wall, keeping it flat against the surface, until the whole strip releases. It feels wrong and slow, and it works. Pulling outward rips paint, and ripped paint is the classic deposit deduction.
 
 If a strip snaps or a tab breaks off, do not scrape at it. Warm the remaining adhesive with a hairdryer on low for thirty seconds, then roll it off with your thumb or a plastic scraper. For other adhesive products, check the packaging — most have a specific removal method, and guessing wrong is how walls get damaged. If any paint does come off, note it immediately and photograph it; a small chip is a five-minute touch-up, not a disaster, if you deal with it now. [Shop adhesive remover for walls](https://www.amazon.com/s?k=adhesive+remover+for+walls+safe&tag={{AMAZON_TAG}})
 

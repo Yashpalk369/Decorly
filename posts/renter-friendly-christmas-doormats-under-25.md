@@ -24,7 +24,7 @@ Where it fits: outside a front door with decent clearance and a covered porch or
 
 ![A red and black buffalo plaid Christmas doormat at an apartment entrance](/assets/renter-friendly-christmas-doormats-under-25/idea-02.jpg)
 
-Why it works: buffalo plaid is Christmas shorthand — one look and the whole doorway reads festive, even before the wreath goes up. It is bold without being fussy, it hides dirt and slush marks better than any pale mat, and it pairs with almost any wreath or porch decor you already own.
+Why it works: buffalo plaid is Christmas shorthand — one look and the [whole doorway reads festive](/renter-friendly-christmas-door-decor-under-25/), even before [the wreath goes up](/make-fresh-christmas-wreath-guide/). It is bold without being fussy, it hides dirt and slush marks better than any pale mat, and it pairs with almost any wreath or porch decor you already own.
 
 Where it fits: as the base layer in a layered doorway, under a smaller festive mat, or on its own outside an apartment door. Plaid mats are usually thinner than coir, so they clear low apartment doors more easily. Choose a rubber-backed version so it stays put on smooth hallway floors. [Shop buffalo plaid Christmas doormats](https://www.amazon.com/s?k=buffalo+plaid+christmas+doormat&tag={{AMAZON_TAG}})
 
@@ -42,7 +42,7 @@ Where it fits: inside the front door as well as outside, since printed mats tend
 
 Why it works: a funny doormat is the fastest way to make guests smile before they even knock, and "wipe your paws" works for pet owners and for households that just like the joke. Humour is also a practical choice: a mat people notice is a mat people actually wipe their feet on.
 
-Where it fits: outside the door of a pet-friendly flat, or anywhere the household has a sense of humour about muddy boots. Keep the joke gentle — a mat that insults guests is funny once and awkward all season. Pair it with a plain wreath so the doorway does not have two jokes competing. [Shop funny Christmas doormats](https://www.amazon.com/s?k=funny+christmas+doormat+wipe+paws&tag={{AMAZON_TAG}})
+Where it fits: outside the door of a [pet-friendly flat](/pet-proof-christmas-decor-rental-guide/), or anywhere the household has a sense of humour about muddy boots. Keep the joke gentle — a mat that insults guests is funny once and awkward all season. Pair it with a plain wreath so the doorway does not have two jokes competing. [Shop funny Christmas doormats](https://www.amazon.com/s?k=funny+christmas+doormat+wipe+paws&tag={{AMAZON_TAG}})
 
 ## 5. The layering base: a larger outdoor rug
 
