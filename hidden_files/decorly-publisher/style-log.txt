@@ -242,3 +242,4 @@ greenery-decor: A Listicle (indoor-plants-decor-ideas, keyword calendar #3); las
 greenery-decor: A Listicle refresh (low-light-indoor-plants, keyword calendar #4); last = A
 greenery-decor: A Listicle refresh (snake-plant-care, keyword calendar #5); last = A
 greenery-decor: A Listicle (peace-lily-care, keyword calendar #6); last = A
+small-spaces: A Listicle refresh (15-small-bedroom-ideas-under-100, keyword calendar #7); last = A
