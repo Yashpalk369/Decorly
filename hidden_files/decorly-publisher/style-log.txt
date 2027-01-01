@@ -245,3 +245,4 @@ greenery-decor: A Listicle (peace-lily-care, keyword calendar #6); last = A
 small-spaces: A Listicle refresh (15-small-bedroom-ideas-under-100, keyword calendar #7); last = A
 small-spaces: A Listicle (bedroom-decor-ideas, keyword calendar #8); last = A
 small-spaces: A Listicle (living-room-decor-ideas, keyword calendar #9); last = A
+rental-friendly: A Listicle (bathroom-decor-ideas, keyword calendar #10); last = A
