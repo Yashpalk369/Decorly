@@ -8,7 +8,7 @@ hero: hero-umber
 motif: 🧺
 ---
 
-Afrohemian decor — the blend of African craft traditions and bohemian warmth — is Pinterest's fastest-growing home trend of 2026, with searches up 220%. Mudcloth textiles, woven seagrass baskets, carved wood, and rich earthy palettes: it's bold, soulful, and surprisingly easy to do on a budget.
+Afrohemian decor — the blend of African craft traditions and bohemian warmth — is one of Pinterest's fastest-growing home trends, with searches up 220%. Mudcloth textiles, woven seagrass baskets, carved wood, and rich earthy palettes: it's bold, soulful, and surprisingly easy to do on a budget.
 
 The best part for renters in small apartments? Afrohemian style is built from small, portable pieces. No renovation, no heavy furniture, no commitment — just textiles, baskets, and wood accents that move with you. Here are nine finds, all under $25, that bring the look home — and if your whole home is one room, our [studio apartment layout guide](/studio-apartment-layout-ideas/) shows how to zone it.
 
@@ -112,7 +112,7 @@ Keep the palette tight: black, cream, terracotta, natural wood, and green from p
 
 ### What is Afrohemian decor?
 
-Afrohemian blends African craft traditions (mudcloth textiles, woven baskets, carved wood, tribal patterns) with bohemian warmth (layered textures, plants, earthy colors). Pinterest named it a top 2026 trend with searches up 220%, driven by its rich, collected-over-time look that works in any size home.
+Afrohemian blends African craft traditions (mudcloth textiles, woven baskets, carved wood, tribal patterns) with bohemian warmth (layered textures, plants, earthy colors). Pinterest named it a top trend with searches up 220%, driven by its rich, collected-over-time look that works in any size home.
 
 ### Is Afrohemian decor expensive?
 

@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 💡
 ---
 
-Brass is having its biggest moment in years — searches for brass accents are up 35%, and the [Neo Deco wave](/neo-deco-bedroom-ideas-renters/) has pushed warm metals from "grandma's chandelier" to the defining finish of 2026 interiors. The best part for small-space dwellers: brass reads as jewelry for a room. A little goes a long way, which means one $30 fixture can make a whole studio feel considered.
+Brass is having its biggest moment in years — searches for brass accents are up 35%, and the [Neo Deco wave](/neo-deco-bedroom-ideas-renters/) has pushed warm metals from "grandma's chandelier" to a defining finish in current interiors. The best part for small-space dwellers: brass reads as jewelry for a room. A little goes a long way, which means one $30 fixture can make a whole studio feel considered.
 
 Every pick below costs under $40, suits a small footprint, and — critically for renters — needs no hardwiring. Plug-in, battery, or simple swap: your deposit stays exactly where it is.
 
@@ -46,7 +46,7 @@ Swag pendants hang from a ceiling hook on a long cord that drapes to the nearest
 
 ![Brass table lamp with a natural linen drum shade on a wooden nightstand](/assets/brass-light-fixtures-small-spaces/idea-04.jpg)
 
-The workhorse: a simple brass table lamp ($25–40) with a natural linen drum shade. Linen diffuses light into a soft warm wash instead of a harsh cone, and the brass stem adds that glint of 2026 polish to a nightstand, console, or desk.
+The workhorse: a simple brass table lamp ($25–40) with a natural linen drum shade. Linen diffuses light into a soft warm wash instead of a harsh cone, and the brass stem adds that glint of polish to a nightstand, console, or desk.
 
 **Why it works:** every small room needs at least one light source below eye level — it's what makes a space feel cozy rather than interrogated. Brass plus linen is the can't-miss combination: the metal gives structure, the fabric gives softness, and together they flatter every wall colour from rental beige to deep green.
 
@@ -106,7 +106,7 @@ The mushroom lamp is the silhouette of the moment, and brass versions ($20–35)
 
 ### Is brass still in style, or is it on the way out?
 
-Brass is firmly in — it's the anchor metal of the Neo Deco revival driving 2026 interiors, with brass-accent searches up 35%. The current look is brushed or antiqued brass (warm, soft sheen), not the lacquered shiny brass of the 1980s. Mixed with natural textures like linen, wood, and rattan, it reads modern, not dated.
+Brass is firmly in — it's the anchor metal of the Neo Deco revival in current interiors, with brass-accent searches up 35%. The current look is brushed or antiqued brass (warm, soft sheen), not the lacquered shiny brass of the 1980s. Mixed with natural textures like linen, wood, and rattan, it reads modern, not dated.
 
 ### Can renters really install light fixtures?
 

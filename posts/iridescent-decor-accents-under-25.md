@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🫧
 ---
 
-There's a quiet trick that small-space designers have used forever: reflective surfaces bounce light around a room, and bounced light makes a room feel bigger. [Iridescent and opalescent finishes](/iridescent-decor-accents-small-apartments/) take that trick and make it beautiful — glass, ceramic and metal that shift between pearl, blush and aqua as the light moves. It's the "celestial" trend Pinterest flagged for 2026 (searches for opalescent finishes are up 115%), and it happens to be perfect for rentals, because every piece below is portable, affordable, and needs no tools.
+There's a quiet trick that small-space designers have used forever: reflective surfaces bounce light around a room, and bounced light makes a room feel bigger. [Iridescent and opalescent finishes](/iridescent-decor-accents-small-apartments/) take that trick and make it beautiful — glass, ceramic and metal that shift between pearl, blush and aqua as the light moves. It's the "celestial" trend Pinterest flagged (searches for opalescent finishes are up 115%), and it happens to be perfect for rentals, because every piece below is portable, affordable, and needs no tools.
 
 Each pick is under $25, suits a small flat's tight surfaces, and comes with a where-it-fits note so you buy with a plan, not a hope.
 

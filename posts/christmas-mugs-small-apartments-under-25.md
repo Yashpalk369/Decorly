@@ -18,7 +18,7 @@ This roundup is built for small spaces and small budgets. Every mug below costs 
 
 ![Classic red and cream candy cane ceramic Christmas mug with steaming hot cocoa](/assets/christmas-mugs-small-apartments-under-25/idea-01.jpg)
 
-Some mugs never go out of style, and the candy cane ceramic is one of them. The red-and-cream stripe reads Christmas from across the room, the generous 11 oz size holds a proper serving of cocoa, and the sturdy ceramic keeps your drink warm while you wrap presents or watch the snow fall outside a very small window. At around $12.99, it is the kind of cheerful classic you will reach for every December without a second thought.
+Some mugs never go out of style, and the candy cane ceramic is one of them. The red-and-cream stripe reads Christmas from across the room, the generous 11 oz size holds a proper serving of cocoa, and the sturdy ceramic keeps your drink warm while you wrap presents or watch the snow fall outside a very small window. At around $13, it is the kind of cheerful classic you will reach for every December without a second thought.
 
 In a small apartment, this mug earns its keep as everyday decor. Park it on an open shelf with a sprig of pine tucked inside, or hang it from a mug hook under your kitchen cabinet so the stripe becomes part of your holiday display. It stacks neatly with your everyday mugs, it is dishwasher-safe for busy weeknights, and it pairs beautifully with a simple red tea towel for an instant festive kitchen corner.
 
@@ -28,7 +28,7 @@ In a small apartment, this mug earns its keep as everyday decor. Park it on an o
 
 ![Speckled cream stoneware Christmas mug with a pine tree design](/assets/christmas-mugs-small-apartments-under-25/idea-02.jpg)
 
-Speckled stoneware is the quiet luxury of the Christmas mug world. The creamy glaze, the hand-thrown feel, and a single understated pine tree make this mug feel far more expensive than its roughly $14.95 price tag. Stoneware is also thicker than standard ceramic, so your tea stays hot longer — a small mercy on cold mornings when you are lingering over breakfast in a chilly rental.
+Speckled stoneware is the quiet luxury of the Christmas mug world. The creamy glaze, the hand-thrown feel, and a single understated pine tree make this mug feel far more expensive than its roughly $15 price tag. Stoneware is also thicker than standard ceramic, so your tea stays hot longer — a small mercy on cold mornings when you are lingering over breakfast in a chilly rental.
 
 Where it fits in a small apartment is almost anywhere. The neutral cream palette blends with terracotta, sage, and wood tones, so it looks at home on a windowsill, a bedside table for a slow Sunday coffee, or a tiny dining table dressed with a linen napkin and a cinnamon stick. It is the mug to buy if you want Christmas cheer that still matches your everyday decor.
 
@@ -38,7 +38,7 @@ Where it fits in a small apartment is almost anywhere. The neutral cream palette
 
 ![Red enamel camping style Christmas mug with white rim and holly design](/assets/christmas-mugs-small-apartments-under-25/idea-03.jpg)
 
-Enamel mugs are the lightest, toughest option on this list, and at about $11.99 they are also one of the cheapest. The classic red body with a white rim and a small holly sprig gives off cosy cabin energy, and because enamel is nearly unbreakable, this is the mug to hand to guests, kids, or anyone prone to knocking things off a crowded countertop.
+Enamel mugs are the lightest, toughest option on this list, and at about $12 they are also one of the cheapest. The classic red body with a white rim and a small holly sprig gives off cosy cabin energy, and because enamel is nearly unbreakable, this is the mug to hand to guests, kids, or anyone prone to knocking things off a crowded countertop.
 
 For small apartments, the real win is weight and storage. Enamel mugs are feather-light, so they hang happily from adhesive hooks or a tension rod under a cabinet — no drilling, no damage, no landlord drama. Stack two or three together on a shelf and they take up barely more room than one. They also travel well, so the same mug can go from your kitchen to a winter picnic or a friend's balcony cocoa night.
 
@@ -48,7 +48,7 @@ For small apartments, the real win is weight and storage. Enamel mugs are feathe
 
 ![Red and green plaid Christmas mug with a chunky knit cozy sleeve](/assets/christmas-mugs-small-apartments-under-25/idea-04.jpg)
 
-Nothing says December quite like plaid, and this mug doubles down with a removable knit cozy in a chunky cable pattern. The cozy keeps your hands comfortable and your drink warm, and when you slide it off, you have a classic red-and-green plaid mug underneath — two looks for one price, around $13.50. It is the closest thing to wearing a Christmas jumper, for your cocoa.
+Nothing says December quite like plaid, and this mug doubles down with a removable knit cozy in a chunky cable pattern. The cozy keeps your hands comfortable and your drink warm, and when you slide it off, you have a classic red-and-green plaid mug underneath — two looks for one price, around $14. It is the closest thing to wearing a Christmas jumper, for your cocoa.
 
 In a small apartment, the knit cozy does double duty as texture. Set the mug on your coffee table next to a folded [throw blanket](/cozy-throw-blankets-renters-under-25/) and it instantly makes a plain corner look styled for the season. The cozy also means you can hold a very hot drink without a handle burn, which matters when your sofa is two steps from your kitchen and you are carrying cocoa across the room.
 
@@ -58,7 +58,7 @@ In a small apartment, the knit cozy does double duty as texture. Set the mug on 
 
 ![Cheerful reindeer face Christmas mug with antler shaped handle](/assets/christmas-mugs-small-apartments-under-25/idea-05.jpg)
 
-The reindeer mug is pure joy. A friendly face on the front, antlers curving up into the handle, and a warm brown glaze that looks wonderful against cream and sage. At roughly $15.99, it is the pick that makes guests smile before they have even taken a sip, and it is a natural favourite with kids, who will fight over who gets the reindeer at breakfast.
+The reindeer mug is pure joy. A friendly face on the front, antlers curving up into the handle, and a warm brown glaze that looks wonderful against cream and sage. At roughly $16, it is the pick that makes guests smile before they have even taken a sip, and it is a natural favourite with kids, who will fight over who gets the reindeer at breakfast.
 
 Where it fits best is right out in the open. This is not a mug to hide in a cupboard — perch it on an open shelf, a mantel-free sideboard, or the top of a small bookcase where the antlers peek out between your plants. It is also a brilliant budget gift: pair it with a bag of cocoa mix and a candy cane, wrap it in tissue, and you have a thoughtful present for under $20 total.
 
@@ -68,7 +68,7 @@ Where it fits best is right out in the open. This is not a mug to hide in a cupb
 
 ![Cute snowman face Christmas mug with carrot nose and scarf design](/assets/christmas-mugs-small-apartments-under-25/idea-06.jpg)
 
-If the reindeer is the life of the party, the snowman is the cosy one. This mug wears a painted carrot nose, coal-button smile, and a little scarf wrapped around its base, and it practically begs to be filled with cocoa and topped with marshmallows. At about $12.49, it is one of the most affordable character mugs you will find, and it holds a generous 12 oz — plenty of room for whipped cream.
+If the reindeer is the life of the party, the snowman is the cosy one. This mug wears a painted carrot nose, coal-button smile, and a little scarf wrapped around its base, and it practically begs to be filled with cocoa and topped with marshmallows. At about $12, it is one of the most affordable character mugs you will find, and it holds a generous 12 oz — plenty of room for whipped cream.
 
 In a small apartment, the snowman mug works as a tiny centrepiece. Set it on a tray with a jar of marshmallows and a small candle, and you have a [hot cocoa station](/host-christmas-eve-small-rental-guide/) that fits on a single shelf or the corner of a kitchen counter. When the season ends, it nests inside your other mugs, and its cheerful face makes it the one you will miss most in January.
 
@@ -78,7 +78,7 @@ In a small apartment, the snowman mug works as a tiny centrepiece. Set it on a t
 
 ![Minimalist matte sage green ceramic Christmas mug with a small gold star detail](/assets/christmas-mugs-small-apartments-under-25/idea-07.jpg)
 
-Not everyone wants a reindeer staring back at them at 7am, and that is exactly why the minimalist sage mug exists. Matte sage glaze, clean lines, and a single small gold star — that is the whole design, and it is perfect. At around $16.99, it is the most grown-up mug on this list, and the one most likely to stay in your cupboard long after the decorations come down.
+Not everyone wants a reindeer staring back at them at 7am, and that is exactly why the minimalist sage mug exists. Matte sage glaze, clean lines, and a single small gold star — that is the whole design, and it is perfect. At around $17, it is the most grown-up mug on this list, and the one most likely to stay in your cupboard long after the decorations come down.
 
 This mug fits a small apartment like it was made for it. Sage is one of the easiest colours to live with in a rental: it flatters wood, cream, and terracotta, it photographs beautifully, and it never clashes with the rest of your kitchen. Use it for morning coffee all winter, then keep it as an everyday mug in January — no storage needed, because it never has to leave the shelf.
 
@@ -88,7 +88,7 @@ This mug fits a small apartment like it was made for it. Sage is one of the easi
 
 ![Hand-painted folk-art Christmas mug with red berries and pine branches](/assets/christmas-mugs-small-apartments-under-25/idea-08.jpg)
 
-Hand-painted mugs have a warmth that printed designs cannot match. Each one carries slightly different brushstrokes — red berries, pine branches, a little folk-art flourish — so yours feels genuinely one of a kind. At about $19.95, it is the priciest pick here, but it still sits comfortably under $25, and it doubles as a small piece of art for your kitchen.
+Hand-painted mugs have a warmth that printed designs cannot match. Each one carries slightly different brushstrokes — red berries, pine branches, a little folk-art flourish — so yours feels genuinely one of a kind. At about $20, it is the priciest pick here, but it still sits comfortably under $25, and it doubles as a small piece of art for your kitchen.
 
 For renters, this is the mug that makes an open shelf look curated rather than cluttered. Display it with a trailing plant and a wooden spoon jar, and the whole shelf reads as intentional. It also makes a lovely housewarming or Secret Santa gift for a friend in a small space: beautiful, useful, and small enough that nobody has to find room for it.
 
@@ -98,7 +98,7 @@ For renters, this is the mug that makes an open shelf look curated rather than c
 
 ![Oversized chunky ceramic cocoa mug piled high with whipped cream and marshmallows](/assets/christmas-mugs-small-apartments-under-25/idea-09.jpg)
 
-Some December evenings call for a normal mug. Others call for a bowl with a handle. This oversized 16 oz mug is for the second kind of evening — the kind with a blanket, a film, and cocoa piled high with whipped cream and marshmallows. At roughly $17.99, it costs less than two takeaway hot chocolates and will serve you all winter long.
+Some December evenings call for a normal mug. Others call for a bowl with a handle. This oversized 16 oz mug is for the second kind of evening — the kind with a blanket, a film, and cocoa piled high with whipped cream and marshmallows. At roughly $18, it costs less than two takeaway hot chocolates and will serve you all winter long.
 
 In a small apartment, one oversized mug beats three small ones. It replaces the need for a separate soup bowl on cold nights, it is big enough for a proper serving of mulled cider at a tiny holiday gathering, and it looks wonderfully generous sitting on a coffee table. Just be warned: once you have drunk cocoa from a mug this size, the regular ones will feel like espresso cups.
 

@@ -8,7 +8,7 @@ hero: hero-gold
 motif: 🛁
 ---
 
-Neo Deco is Pinterest's 2026 answer to boring bathrooms: the glamour of 1920s art deco — brass, geometry, jewel tones, arches — translated for real life and real budgets. And here's the good news for renters: deco style is almost entirely surface-level. Mirrors, textiles, hardware swaps, and [peel-and-stick finishes](/temporary-wallpaper-renters/) deliver the whole look without touching a single tile or pipe.
+Neo Deco is the answer to boring bathrooms: the glamour of 1920s art deco — brass, geometry, jewel tones, arches — translated for real life and real budgets. And here's the good news for renters: deco style is almost entirely surface-level. Mirrors, textiles, hardware swaps, and [peel-and-stick finishes](/temporary-wallpaper-renters/) deliver the whole look without touching a single tile or pipe.
 
 Every idea below is fully removable, costs under $40, and takes an afternoon at most. When the lease ends, the bathroom goes back to beige and your deposit stays intact.
 
@@ -96,7 +96,7 @@ Every styled bathroom needs one living (or convincingly dried) thing. A small br
 
 ### What exactly is Neo Deco style?
 
-Neo Deco is 2026's revival of 1920s art deco — geometric patterns, arches, brass and gold finishes, jewel tones, and symmetrical glamour — updated with modern restraint. Think The Great Gatsby meets a calm, liveable flat. Pinterest reports searches for antique bar carts up 100% and brass accents up 35% this year.
+Neo Deco is a revival of 1920s art deco — geometric patterns, arches, brass and gold finishes, jewel tones, and symmetrical glamour — updated with modern restraint. Think The Great Gatsby meets a calm, liveable flat. Pinterest reports searches for antique bar carts up 100% and brass accents up 35% this year.
 
 ### Can I really do art deco in a rental bathroom?
 

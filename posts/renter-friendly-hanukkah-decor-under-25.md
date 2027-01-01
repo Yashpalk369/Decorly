@@ -8,7 +8,7 @@ hero: hero-umber
 motif: 🕎
 ---
 
-Hanukkah 2026 runs from the evening of 14 December to the evening of 22 December, which gives you a full month to plan a display that feels festive without putting your deposit at risk. A rental flat is actually a lovely place to celebrate the Festival of Lights: eight nights of candles, blue and silver everywhere, and a room that glows a little warmer each evening as you add another flame. The trick is choosing decorations that come down in January without leaving a mark, a hole or a puddle of wax on the windowsill.
+Hanukkah 2027 runs from the evening of Friday 24 December to nightfall on Saturday 1 January 2028, which gives you a full month to plan a display that feels festive without putting your deposit at risk. A rental flat is actually a lovely place to celebrate the Festival of Lights: eight nights of candles, blue and silver everywhere, and a room that glows a little warmer each evening as you add another flame. The trick is choosing decorations that come down in January without leaving a mark, a hole or a puddle of wax on the windowsill.
 
 Everything in this roundup costs under $25, and most of it costs well under that. None of it needs nails, screws or drilling. Flameless candles replace real flames, removable hooks and clings replace pins and tape, and every piece is easy to put up, easy to take down and easy to pack away for next year. Budget around $60 to $80 for the whole look — or pick three or four favourites and have a beautiful, complete display for under $50.
 
@@ -114,9 +114,9 @@ It depends on your tenancy agreement, and you should check it before lighting an
 
 Use removable adhesive hooks and static-cling decorations, and avoid nails, screws, pins and strong tape. Small adhesive hooks hold lightweight garlands and fairy lights and peel off cleanly when warmed gently with a hairdryer. Window clings use static, not glue, so they leave nothing behind. Test any adhesive in a hidden spot first.
 
-### When should I put up Hanukkah decorations in 2026?
+### When should I put up Hanukkah decorations in 2027?
 
-Hanukkah 2026 begins on the evening of Monday 14 December and ends on the evening of Tuesday 22 December. Most people decorate in the first week of December, so the display is ready well before the first night. Put up the longer-lasting pieces — the garland, the window clings, the wall decals and the pillow covers — in early December, and save the table dressing and the gelt jars for the day before the festival starts, so everything feels fresh on night one.
+Hanukkah 2027 begins on the evening of Friday 24 December and ends at nightfall on Saturday 1 January 2028. Most people decorate in the first week of December, so the display is ready well before the first night. Put up the longer-lasting pieces — the garland, the window clings, the wall decals and the pillow covers — in early December, and save the table dressing and the gelt jars for the day before the festival starts, so everything feels fresh on night one.
 
 ### What is the cheapest way to decorate for Hanukkah in a rental?
 

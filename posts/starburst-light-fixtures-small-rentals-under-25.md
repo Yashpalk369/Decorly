@@ -8,7 +8,7 @@ hero: hero-umber
 motif: 💡
 ---
 
-There is a particular kind of magic that happens when a plain rental ceiling gets a starburst light. The room does not just get brighter — it gets a focal point, a little mid-century drama, a constellation you can switch on. Starburst and sputnik fixtures are the centrepiece of the celestial lighting trend Pinterest flagged for 2026, and they suit small rentals beautifully: they draw the eye upward, they make a low ceiling feel intentional, and — crucially for renters — most of the affordable ones need no hardwiring at all.
+There is a particular kind of magic that happens when a plain rental ceiling gets a starburst light. The room does not just get brighter — it gets a focal point, a little mid-century drama, a constellation you can switch on. Starburst and sputnik fixtures are the centrepiece of the celestial lighting trend Pinterest flagged, and they suit small rentals beautifully: they draw the eye upward, they make a low ceiling feel intentional, and — crucially for renters — most of the affordable ones need no hardwiring at all.
 
 Every pick below costs under $25, hangs or sits without an electrician, and comes back down again without a trace when you move. Plug-in cords, battery power, clip-on shades and simple bulb swaps: that is the whole toolkit. Each pick includes a why-it-works note and a where-it-fits note, so you buy with a plan rather than a hope. If you are already thinking about warm metals in your space, our [brass light fixtures for small spaces](/brass-light-fixtures-small-spaces/) pair well with everything here — brass and starburst are natural partners.
 

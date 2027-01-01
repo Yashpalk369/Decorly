@@ -8,7 +8,7 @@ hero: hero-gold
 motif: ✨
 ---
 
-Neo Deco is having a serious moment. Pinterest's 2026 trend report flags antique bar cart searches up 100% and brass accents up 35%, and the whole Neo Deco look — gilded, geometric, unapologetically glamorous — is spilling out of fancy hotel lobbies and into ordinary bedrooms. Here's the brilliant part for renters: Neo Deco is a *surface* style. It's textiles, mirrors, metallic finishes, and hardware, not renovations. Every single idea below is removable, renter-safe, and costs under $40 — most well under. No paint, no drilling, no landlord negotiations. Just jewel tones, brass gleam, and those delicious fan-and-sunburst geometries that make a plain rental bedroom feel like the penthouse suite. Pick two or three ideas to start, and you'll see the difference by tonight.
+Neo Deco is having a serious moment. Pinterest's trend report flags antique bar cart searches up 100% and brass accents up 35%, and the whole Neo Deco look — gilded, geometric, unapologetically glamorous — is spilling out of fancy hotel lobbies and into ordinary bedrooms. Here's the brilliant part for renters: Neo Deco is a *surface* style. It's textiles, mirrors, metallic finishes, and hardware, not renovations. Every single idea below is removable, renter-safe, and costs under $40 — most well under. No paint, no drilling, no landlord negotiations. Just jewel tones, brass gleam, and those delicious fan-and-sunburst geometries that make a plain rental bedroom feel like the penthouse suite. Pick two or three ideas to start, and you'll see the difference by tonight.
 
 ### 1. Peel-and-Stick Art Deco Wallpaper Accent Wall
 

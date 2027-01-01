@@ -8,7 +8,7 @@ hero: hero-clay
 motif: 🎨
 ---
 
-Grey-beige minimalism had a good run, but your nervous system is bored of it. Dopamine decor — the joyful, colour-drenched, more-is-more style driving Pinterest's 2026 FunHaus maximalism trend — is built for small living rooms. Big colour makes small rooms feel intentional instead of cramped, and nearly every idea here is renter-friendly: removable, reversible, and cheap enough to try this weekend.
+Grey-beige minimalism had a good run, but your nervous system is bored of it. Dopamine decor — the joyful, colour-drenched, more-is-more style behind Pinterest's FunHaus maximalism trend — is built for small living rooms. Big colour makes small rooms feel intentional instead of cramped, and nearly every idea here is renter-friendly: removable, reversible, and cheap enough to try this weekend.
 
 The golden rule of dopamine decorating in a small space: commit to colour in layers, not in square metres. One bold wall beats four timid ones. Ten small joyful things beat one expensive "statement piece" you don't actually love. Here's where to start.
 
@@ -26,7 +26,7 @@ Pick the wall your sofa sits against or the one you see first when you walk in. 
 
 ![Cosy living room with a striped ceiling in warm colours](/assets/dopamine-decor-small-living-rooms/idea-02.jpg)
 
-Pinterest's 2026 data shows searches for striped ceilings up 40%, and it's the cleverest dopamine trick for small rooms: colour on the ceiling draws the eye upward, which makes low ceilings feel taller, not shorter. In a rental, skip the paint and use removable striped decals or wide washi tape in two or three warm tones — terracotta and cream, sage and mustard, blush and rust.
+Pinterest data shows searches for striped ceilings up 40%, and it's the cleverest dopamine trick for small rooms: colour on the ceiling draws the eye upward, which makes low ceilings feel taller, not shorter. In a rental, skip the paint and use removable striped decals or wide washi tape in two or three warm tones — terracotta and cream, sage and mustard, blush and rust.
 
 Keep the stripes generous (15–20 cm wide reads calmer than pinstripes) and run them in the longest direction of the room. You don't need to cover the whole ceiling — striping just the area above the seating zone creates a "colour canopy" that makes the sofa area feel like its own joyful room-within-a-room.
 
@@ -124,7 +124,7 @@ Keep every bulb warm (2700K) — cool white light makes bold colours look harsh 
 
 ### What is dopamine decor exactly?
 
-Dopamine decor is a joyful, maximalist decorating style built around colour, pattern, and objects that make you happy — the opposite of restrained beige minimalism. Pinterest's 2026 trend data backs the shift: searches for expressive, colourful interiors like "circus interior" are up 130% as people decorate for joy rather than resale value. Another 2026 breakout, [Afrohemian decor](/afrohemian-decor-finds-under-25/), rides the same wave with earthy crafts and bold textiles.
+Dopamine decor is a joyful, maximalist decorating style built around colour, pattern, and objects that make you happy — the opposite of restrained beige minimalism. Pinterest trend data backs the shift: searches for expressive, colourful interiors like "circus interior" are up 130% as people decorate for joy rather than resale value. Another breakout, [Afrohemian decor](/afrohemian-decor-finds-under-25/), rides the same wave with earthy crafts and bold textiles.
 
 ### Won't bold colours make my small living room feel smaller?
 

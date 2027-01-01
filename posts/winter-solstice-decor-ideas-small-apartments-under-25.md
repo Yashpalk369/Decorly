@@ -158,9 +158,9 @@ Keep the display up as long as you like. Solstice decor has no expiry date the w
 
 ## Frequently Asked Questions
 
-### When is the winter solstice in 2026?
+### When is the winter solstice in 2027?
 
-The winter solstice falls on 21 December 2026. It's the shortest day and the longest night of the year in the Northern Hemisphere, and from the day after, the daylight starts getting longer again — by just a minute or two at first, but it adds up fast.
+The winter solstice falls on 21 December 2027 in US time zones (22 December in UTC). It's the shortest day and the longest night of the year in the Northern Hemisphere, and from the day after, the daylight starts getting longer again — by just a minute or two at first, but it adds up fast.
 
 ### Is winter solstice decor the same as Christmas decor?
 
