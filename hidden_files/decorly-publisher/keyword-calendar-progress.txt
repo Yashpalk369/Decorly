@@ -9,3 +9,4 @@
 8 | bedroom-decor-ideas | 2026-12-30
 9 | living-room-decor-ideas | 2026-12-31
 10 | bathroom-decor-ideas | 2027-01-01
+11 | vintage-home-decor-ideas | 2027-01-02
